@@ -7,14 +7,19 @@ struct RootView: View {
     @ObservedObject private var safety = SafetyMonitor.shared
     @AppStorage("onboardingDone") private var onboardingDone = false
     @ObservedObject private var fleet = FleetSync.shared
+    @ObservedObject private var news = NewsStore.shared
 
     var body: some View {
         ZStack {
+        NewsTranslator()
         TabView {
             ContentView()
                 .tabItem { Label("Roue", systemImage: "gauge.with.dots.needle.67percent") }
             TripsView()
                 .tabItem { Label("Trajets", systemImage: "map") }
+            NewsView()
+                .tabItem { Label("News", systemImage: "newspaper") }
+                .badge(news.unread)
             SettingsView()
                 .tabItem { Label("Réglages", systemImage: "gearshape") }
         }

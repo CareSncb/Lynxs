@@ -4,13 +4,17 @@
 "Accepter et partager" = "Accept and share";
 "Accessoires" = "Accessories";
 "Accessoires : radar, bouton guidon, volume, Siri" = "Accessories: radar, handlebar button, volume, Siri";
+"Actu" = "News";
 "Actualiser" = "Refresh";
 "Actualiser le classement" = "Refresh leaderboard";
 "Actuelle" = "Current";
 "Adresse" = "Address";
+"Adresse du flux RSS" = "RSS feed address";
 "Adresse ou lieu" = "Address or place";
 "Affichées (glisse pour réordonner)" = "Shown (drag to reorder)";
 "Ajouter" = "Add";
+"Ajouter la source" = "Add source";
+"Ajouter un flux" = "Add a feed";
 "Ajouter un profil" = "Add a profile";
 "Ajouter une ligne" = "Add a line";
 "Ajouter une prise à ma position" = "Add an outlet at my location";
@@ -48,6 +52,7 @@
 "Aucun trajet enregistré cette année." = "No rides recorded this year.";
 "Aucun trajet pour l'instant" = "No rides yet";
 "Aucune demande. Les clients envoient leur demande depuis LynxDash (Réglages de la roue › Rendez-vous) ; ouvre le lien reçu pour l'ajouter ici." = "No requests. Customers send their request from LynxDash (Wheel settings › Appointment); open the link you receive to add it here.";
+"Aucune news pour l'instant. Tire vers le bas pour actualiser." = "No news yet. Pull down to refresh.";
 "Aucune roue enregistrée" = "No saved wheels";
 "Autoriser la position" = "Allow location";
 "Autoriser les notifications" = "Allow notifications";
@@ -93,6 +98,7 @@
 "Changer de lien" = "Change link";
 "Chaque participant entre le même code (ex. ride-bruxelles-0612). La position, la vitesse et la batterie sont partagées toutes les 10 s via le service gratuit ntfy.sh, tant que la sortie est active. Choisis un code difficile à deviner." = "Every participant enters the same code (e.g. ride-brussels-0612). Location, speed and battery are shared every 10 s through the free ntfy.sh service while the ride is active. Pick a code that's hard to guess.";
 "Charge et coût" = "Charging and cost";
+"Chargement des news…" = "Loading news…";
 "Chercher ma roue" = "Find my wheel";
 "Chercher une roue" = "Search for a wheel";
 "Choisir la roue" = "Choose the wheel";
@@ -260,7 +266,9 @@
 "Le total des kilomètres de tous les membres ce mois-ci." = "Total kilometers of all members this month.";
 "Leaperkim/Nosfet, Begode et Kingsong sont reconnues automatiquement. Déconnecte d'abord toute autre appli, comme EUC World." = "Leaperkim/Nosfet, Begode and Kingsong are recognized automatically. First disconnect any other app, such as EUC World.";
 "Les infos de la roue (batterie, firmware, erreurs) seront jointes" = "The wheel's info (battery, firmware, errors) will be attached";
+"Les news sont vérifiées à l'ouverture, toutes les 30 minutes quand une roue est connectée, et quelques fois par heure en arrière-plan quand iOS le permet." = "News is checked when the app opens, every 30 minutes while a wheel is connected, and a few times an hour in the background when iOS allows it.";
 "Les réglages et fichiers de la sauvegarde remplacent ceux de cet iPhone." = "The backup's settings and files replace those on this iPhone.";
+"Les titres et résumés sont traduits en français sur ton iPhone. L'article complet s'ouvre sur le site d'origine : touche « aA » dans la barre d'adresse puis « Traduire en français »." = "Titles and summaries are translated on your iPhone. The full article opens on the original site: tap « aA » in the address bar, then « Translate ».";
 "Les trajets démarrent tout seuls au-dessus de 3 km/h et s'arrêtent après 5 minutes d'arrêt." = "Rides start on their own above 3 km/h and stop after 5 minutes stopped.";
 "Lien de suivi" = "Tracking link";
 "Ligne libre" = "Custom line";
@@ -286,6 +294,7 @@
 "Motif" = "Reason";
 "Ne pas toucher" = "Don't change";
 "Ne plus être suivi par l'atelier" = "Stop being tracked by the workshop";
+"News" = "News";
 "Nom" = "Name";
 "Nom (ex. Café du Parc)" = "Name (e.g. Café du Parc)";
 "Nom (ex. centre-ville)" = "Name (e.g. city center)";
@@ -296,8 +305,10 @@
 "Nom du défi" = "Challenge name";
 "Normale" = "Normal";
 "Notification Brider / Débrider" = "Limit / Unlock notification";
+"Notifications des nouveautés" = "New item notifications";
 "Nouveau code (4 à 6 chiffres)" = "New code (4 to 6 digits)";
 "Nouveau devis" = "New quote";
+"Nouveau modèle" = "New model";
 "Nouveau prêt" = "New loan";
 "Nouveautés" = "What's new";
 "Nouvelle facture" = "New invoice";
@@ -356,6 +367,7 @@
 "Prix du kWh" = "Price per kWh";
 "Prochaine révision" = "Next service";
 "Profils de conduite" = "Riding profiles";
+"Promo" = "Deal";
 "Prénom et nom" = "First and last name";
 "Préparer la demande" = "Prepare the request";
 "Prêts de roue" = "Wheel loans";
@@ -381,6 +393,7 @@
 "Remarques" = "Notes";
 "Remarques (circonstances, témoins…)" = "Notes (circumstances, witnesses…)";
 "Remettre la vitesse max à zéro" = "Reset max speed";
+"Remettre les sources par défaut" = "Restore default sources";
 "Remplacer les données actuelles ?" = "Replace the current data?";
 "Rendez-vous" = "Appointment";
 "Reporter d'1 mois" = "Postpone 1 month";
@@ -403,6 +416,7 @@
 "Roues suivies" = "Tracked wheels";
 "Roule quelques minutes avec des accélérations franches pour obtenir une mesure." = "Ride for a few minutes with firm accelerations to get a reading.";
 "Roule à vitesse stable (au moins 12 km/h), en ligne droite, à ciel ouvert, pendant 2 à 3 minutes. La mesure se fait toute seule et s'affine à chaque sortie. Le bridage n'est jamais réglé au-dessus de 25 km/h." = "Ride at a steady speed (at least 12 km/h), in a straight line, under open sky, for 2 to 3 minutes. The measurement is automatic and improves with every ride. The limit is never set above 25 km/h.";
+"Rumeur" = "Rumour";
 "Réglages" = "Settings";
 "Réglages avancés" = "Advanced settings";
 "Réglages avancés (montre, alarmes, diagnostic)" = "Advanced settings (watch, alarms, diagnostics)";
@@ -429,6 +443,8 @@
 "Son moteur virtuel" = "Virtual engine sound";
 "Sortie audio actuelle" = "Current audio output";
 "Sortie de groupe" = "Group ride";
+"Sources" = "Sources";
+"Sources et alertes" = "Sources and alerts";
 "Style" = "Style";
 "Suivi par l'atelier" = "Workshop tracking";
 "Sujet ntfy (envoi automatique)" = "ntfy topic (automatic sending)";
@@ -461,7 +477,11 @@
 "Touche la carte pour placer une zone. En y entrant, la roue est bridée à 25 km/h au prochain arrêt. En sortant, elle retrouve sa limite habituelle au prochain arrêt." = "Tap the map to place a zone. When you enter it, the wheel is limited to 25 km/h at the next stop. When you leave, it gets its usual limit back at the next stop.";
 "Touche pour voir les nouveautés" = "Tap to see what's new";
 "Toucher deux fois pour quitter" = "Tap twice to quit";
+"Tout" = "All";
+"Tout marquer comme lu" = "Mark all as read";
+"Toutes les news (sinon rumeurs et nouveaux modèles)" = "All news (otherwise rumours and new models)";
 "Tracé GPS" = "GPS track";
+"Traduction en cours…" = "Translating…";
 "Trajets" = "Rides";
 "Trajets de référence" = "Baseline rides";
 "Trajets récents" = "Recent rides";
@@ -479,6 +499,7 @@
 "Téléphone seulement" = "Phone only";
 "Un code personnel s'ajoute au code atelier (les deux fonctionnent). Il protège le débridage, l'antivol et la vitesse maximale. Stocké dans le trousseau sécurisé de l'iPhone." = "A personal code adds to the workshop code (both work). It protects unlocking, the anti-theft and the max speed. Stored in the iPhone's secure keychain.";
 "Un gros choc en roulant (nid-de-poule, bordure) est ajouté sur la carte. En approchant d'un danger connu, l'appli te prévient à voix haute. Les dangers sont partagés avec ton club (ou avec tous les utilisateurs de l'appli sans club), sans ton nom, et s'effacent après 3 semaines." = "A hard impact while riding (pothole, kerb) is added to the map. When you approach a known hazard, the app warns you out loud. Hazards are shared with your club (or with all users without a club), without your name, and expire after 3 weeks.";
+"Une chaîne YouTube : https://www.youtube.com/feeds/videos.xml?channel_id=… — un sujet du forum ou un blog de marque : son adresse RSS." = "A YouTube channel: https://www.youtube.com/feeds/videos.xml?channel_id=… — a forum thread or brand blog: its RSS address.";
 "Une résistance qui grimpe au fil des semaines signale des cellules qui vieillissent ou un connecteur qui chauffe." = "A resistance that climbs over the weeks points to aging cells or a connector heating up.";
 "Usure" = "Wear";
 "Usure (moteur, pneu, roulements)" = "Wear (motor, tyre, bearings)";

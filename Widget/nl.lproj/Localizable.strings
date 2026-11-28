@@ -4,13 +4,17 @@
 "Accepter et partager" = "Accepteren en delen";
 "Accessoires" = "Accessoires";
 "Accessoires : radar, bouton guidon, volume, Siri" = "Accessoires: radar, stuurknop, volume, Siri";
+"Actu" = "Nieuws";
 "Actualiser" = "Vernieuwen";
 "Actualiser le classement" = "Klassement vernieuwen";
 "Actuelle" = "Huidig";
 "Adresse" = "Adres";
+"Adresse du flux RSS" = "RSS-adres";
 "Adresse ou lieu" = "Adres of plaats";
 "Affichées (glisse pour réordonner)" = "Weergegeven (sleep om te herschikken)";
 "Ajouter" = "Toevoegen";
+"Ajouter la source" = "Bron toevoegen";
+"Ajouter un flux" = "Feed toevoegen";
 "Ajouter un profil" = "Profiel toevoegen";
 "Ajouter une ligne" = "Regel toevoegen";
 "Ajouter une prise à ma position" = "Stopcontact toevoegen op mijn locatie";
@@ -48,6 +52,7 @@
 "Aucun trajet enregistré cette année." = "Dit jaar geen ritten opgenomen.";
 "Aucun trajet pour l'instant" = "Nog geen ritten";
 "Aucune demande. Les clients envoient leur demande depuis LynxDash (Réglages de la roue › Rendez-vous) ; ouvre le lien reçu pour l'ajouter ici." = "Geen aanvragen. Klanten sturen hun aanvraag vanuit LynxDash (Wielinstellingen › Afspraak); open de ontvangen link om ze hier toe te voegen.";
+"Aucune news pour l'instant. Tire vers le bas pour actualiser." = "Nog geen nieuws. Trek naar beneden om te vernieuwen.";
 "Aucune roue enregistrée" = "Geen wielen opgeslagen";
 "Autoriser la position" = "Locatie toestaan";
 "Autoriser les notifications" = "Meldingen toestaan";
@@ -93,6 +98,7 @@
 "Changer de lien" = "Link wijzigen";
 "Chaque participant entre le même code (ex. ride-bruxelles-0612). La position, la vitesse et la batterie sont partagées toutes les 10 s via le service gratuit ntfy.sh, tant que la sortie est active. Choisis un code difficile à deviner." = "Elke deelnemer voert dezelfde code in (bv. ride-brussel-0612). Locatie, snelheid en batterij worden elke 10 s gedeeld via de gratis dienst ntfy.sh zolang de rit actief is. Kies een moeilijk te raden code.";
 "Charge et coût" = "Opladen en kosten";
+"Chargement des news…" = "Nieuws laden…";
 "Chercher ma roue" = "Mijn wiel zoeken";
 "Chercher une roue" = "Een wiel zoeken";
 "Choisir la roue" = "Wiel kiezen";
@@ -260,7 +266,9 @@
 "Le total des kilomètres de tous les membres ce mois-ci." = "Het totaal aan kilometers van alle leden deze maand.";
 "Leaperkim/Nosfet, Begode et Kingsong sont reconnues automatiquement. Déconnecte d'abord toute autre appli, comme EUC World." = "Leaperkim/Nosfet, Begode en Kingsong worden automatisch herkend. Verbreek eerst elke andere app, zoals EUC World.";
 "Les infos de la roue (batterie, firmware, erreurs) seront jointes" = "De gegevens van het wiel (batterij, firmware, fouten) worden toegevoegd";
+"Les news sont vérifiées à l'ouverture, toutes les 30 minutes quand une roue est connectée, et quelques fois par heure en arrière-plan quand iOS le permet." = "Het nieuws wordt gecontroleerd bij het openen, elke 30 minuten als een wiel verbonden is, en enkele keren per uur op de achtergrond als iOS dat toelaat.";
 "Les réglages et fichiers de la sauvegarde remplacent ceux de cet iPhone." = "De instellingen en bestanden van de back-up vervangen die van deze iPhone.";
+"Les titres et résumés sont traduits en français sur ton iPhone. L'article complet s'ouvre sur le site d'origine : touche « aA » dans la barre d'adresse puis « Traduire en français »." = "Titels en samenvattingen worden op je iPhone vertaald. Het volledige artikel opent op de oorspronkelijke site: tik op « aA » in de adresbalk en dan op « Vertalen ».";
 "Les trajets démarrent tout seuls au-dessus de 3 km/h et s'arrêtent après 5 minutes d'arrêt." = "Ritten starten vanzelf boven 3 km/u en stoppen na 5 minuten stilstand.";
 "Lien de suivi" = "Volglink";
 "Ligne libre" = "Vrije regel";
@@ -286,6 +294,7 @@
 "Motif" = "Reden";
 "Ne pas toucher" = "Niet wijzigen";
 "Ne plus être suivi par l'atelier" = "Niet meer gevolgd worden door de werkplaats";
+"News" = "Nieuws";
 "Nom" = "Naam";
 "Nom (ex. Café du Parc)" = "Naam (bv. Café du Parc)";
 "Nom (ex. centre-ville)" = "Naam (bv. centrum)";
@@ -296,8 +305,10 @@
 "Nom du défi" = "Naam van de uitdaging";
 "Normale" = "Normaal";
 "Notification Brider / Débrider" = "Melding Begrenzen / Ontgrendelen";
+"Notifications des nouveautés" = "Meldingen bij nieuwigheden";
 "Nouveau code (4 à 6 chiffres)" = "Nieuwe code (4 tot 6 cijfers)";
 "Nouveau devis" = "Nieuwe offerte";
+"Nouveau modèle" = "Nieuw model";
 "Nouveau prêt" = "Nieuwe uitlening";
 "Nouveautés" = "Nieuw";
 "Nouvelle facture" = "Nieuwe factuur";
@@ -356,6 +367,7 @@
 "Prix du kWh" = "kWh-prijs";
 "Prochaine révision" = "Volgende onderhoudsbeurt";
 "Profils de conduite" = "Rijprofielen";
+"Promo" = "Promo";
 "Prénom et nom" = "Voor- en achternaam";
 "Préparer la demande" = "Aanvraag voorbereiden";
 "Prêts de roue" = "Uitleningen van wielen";
@@ -381,6 +393,7 @@
 "Remarques" = "Opmerkingen";
 "Remarques (circonstances, témoins…)" = "Opmerkingen (omstandigheden, getuigen…)";
 "Remettre la vitesse max à zéro" = "Topsnelheid resetten";
+"Remettre les sources par défaut" = "Standaardbronnen herstellen";
 "Remplacer les données actuelles ?" = "Huidige gegevens vervangen?";
 "Rendez-vous" = "Afspraak";
 "Reporter d'1 mois" = "1 maand uitstellen";
@@ -403,6 +416,7 @@
 "Roues suivies" = "Opgevolgde wielen";
 "Roule quelques minutes avec des accélérations franches pour obtenir une mesure." = "Rij enkele minuten met stevige versnellingen om een meting te krijgen.";
 "Roule à vitesse stable (au moins 12 km/h), en ligne droite, à ciel ouvert, pendant 2 à 3 minutes. La mesure se fait toute seule et s'affine à chaque sortie. Le bridage n'est jamais réglé au-dessus de 25 km/h." = "Rij 2 à 3 minuten aan constante snelheid (minstens 12 km/u), rechtdoor, onder open hemel. De meting gebeurt vanzelf en wordt bij elke rit nauwkeuriger. De begrenzing wordt nooit boven 25 km/u ingesteld.";
+"Rumeur" = "Gerucht";
 "Réglages" = "Instellingen";
 "Réglages avancés" = "Geavanceerde instellingen";
 "Réglages avancés (montre, alarmes, diagnostic)" = "Geavanceerde instellingen (watch, alarmen, diagnose)";
@@ -429,6 +443,8 @@
 "Son moteur virtuel" = "Virtueel motorgeluid";
 "Sortie audio actuelle" = "Huidige audio-uitgang";
 "Sortie de groupe" = "Groepsrit";
+"Sources" = "Bronnen";
+"Sources et alertes" = "Bronnen en meldingen";
 "Style" = "Stijl";
 "Suivi par l'atelier" = "Opvolging door de werkplaats";
 "Sujet ntfy (envoi automatique)" = "ntfy-onderwerp (automatisch verzenden)";
@@ -461,7 +477,11 @@
 "Touche la carte pour placer une zone. En y entrant, la roue est bridée à 25 km/h au prochain arrêt. En sortant, elle retrouve sa limite habituelle au prochain arrêt." = "Tik op de kaart om een zone te plaatsen. Bij het binnenrijden wordt het wiel bij de volgende stop begrensd op 25 km/u. Bij het buitenrijden krijgt het bij de volgende stop zijn gewone limiet terug.";
 "Touche pour voir les nouveautés" = "Tik om de nieuwigheden te zien";
 "Toucher deux fois pour quitter" = "Tik twee keer om te verlaten";
+"Tout" = "Alles";
+"Tout marquer comme lu" = "Alles als gelezen markeren";
+"Toutes les news (sinon rumeurs et nouveaux modèles)" = "Al het nieuws (anders geruchten en nieuwe modellen)";
 "Tracé GPS" = "Gps-spoor";
+"Traduction en cours…" = "Bezig met vertalen…";
 "Trajets" = "Ritten";
 "Trajets de référence" = "Referentieritten";
 "Trajets récents" = "Recente ritten";
@@ -479,6 +499,7 @@
 "Téléphone seulement" = "Alleen telefoon";
 "Un code personnel s'ajoute au code atelier (les deux fonctionnent). Il protège le débridage, l'antivol et la vitesse maximale. Stocké dans le trousseau sécurisé de l'iPhone." = "Een persoonlijke code komt bovenop de werkplaatscode (beide werken). Ze beschermt het ontgrendelen, de antidiefstal en de maximumsnelheid. Bewaard in de beveiligde sleutelhanger van de iPhone.";
 "Un gros choc en roulant (nid-de-poule, bordure) est ajouté sur la carte. En approchant d'un danger connu, l'appli te prévient à voix haute. Les dangers sont partagés avec ton club (ou avec tous les utilisateurs de l'appli sans club), sans ton nom, et s'effacent après 3 semaines." = "Een harde schok tijdens het rijden (put, stoeprand) wordt op de kaart gezet. Als je een gekend gevaar nadert, waarschuwt de app je hardop. Gevaren worden gedeeld met je club (of met alle gebruikers zonder club), zonder je naam, en verdwijnen na 3 weken.";
+"Une chaîne YouTube : https://www.youtube.com/feeds/videos.xml?channel_id=… — un sujet du forum ou un blog de marque : son adresse RSS." = "Een YouTube-kanaal: https://www.youtube.com/feeds/videos.xml?channel_id=… — een forumtopic of merkblog: het RSS-adres.";
 "Une résistance qui grimpe au fil des semaines signale des cellules qui vieillissent ou un connecteur qui chauffe." = "Een weerstand die over de weken stijgt wijst op verouderende cellen of een connector die opwarmt.";
 "Usure" = "Slijtage";
 "Usure (moteur, pneu, roulements)" = "Slijtage (motor, band, lagers)";

@@ -13,6 +13,8 @@ struct LynxDashApp: App {
         TripRecorder.shared.requestPermission()
         _ = TripStore.shared
         VariaRadar.shared.start()
+        NewsStore.registerBackground()
+        NewsStore.schedule()
         HazardReporter.shared.start()
     }
 

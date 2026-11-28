@@ -34,6 +34,9 @@ targets:
           - bluetooth-central
           - location
           - audio
+          - fetch
+        BGTaskSchedulerPermittedIdentifiers:
+          - be.gyrocare.lynxdash.news
         NSSupportsLiveActivities: true
         NSLocationWhenInUseUsageDescription: "LynxDash enregistre le tracé GPS de tes trajets, gère les zones de bridage et envoie ta position à ton contact en cas de chute."
         NSLocationAlwaysAndWhenInUseUsageDescription: "Permet d'enregistrer tes trajets, de gérer les zones de bridage et de détecter une chute même téléphone verrouillé."

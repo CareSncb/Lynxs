@@ -60,6 +60,7 @@ final class TelemetryHub {
         BatteryHealth.shared.ingest(d, manager: manager)
         SpeedCalibration.shared.ingest(d, manager: manager)
         HazardReporter.shared.ingest(d)
+        NewsStore.shared.tick()
         SafetyAlarms.shared.ingest(d, manager: manager)
         ChargeAssistant.shared.ingest(d)
         AutoLight.shared.ingest(manager: manager)
