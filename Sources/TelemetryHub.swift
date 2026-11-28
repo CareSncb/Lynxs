@@ -92,6 +92,7 @@ final class TelemetryHub {
         AutoLight.shared.wheelDisconnected()
         EngineSound.shared.wheelDisconnected()
         TripRecorder.shared.wheelDisconnected()
+        DispatchQueue.main.asyncAfter(deadline: .now() + 3) { Trophies.checkNew() }
         SafetyMonitor.shared.wheelDisconnected()
         LiveActivityController.shared.end()
         PhoneWatchBridge.shared.pushDisconnected()

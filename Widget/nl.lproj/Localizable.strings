@@ -153,6 +153,7 @@
 "Documents" = "Documenten";
 "Dureté" = "Hardheid";
 "Dès qu'une de ces roues s'allume, l'iPhone s'y connecte tout seul, même appli fermée ou téléphone verrouillé (sauf si tu as fermé l'appli en la balayant). La montre reçoit les données via l'iPhone : une roue n'accepte qu'une seule connexion Bluetooth." = "Zodra een van deze wielen aangaat, verbindt de iPhone automatisch, zelfs met de app gesloten of de telefoon vergrendeld (behalve als je de app hebt weggeveegd). De watch krijgt de gegevens via de iPhone: een wiel aanvaardt maar één Bluetooth-verbinding.";
+"Débloqué ✓" = "Ontgrendeld ✓";
 "Débridage par casque (cet iPhone)" = "Ontgrendelen via helm (deze iPhone)";
 "Débridages détectés" = "Gedetecteerde ontgrendelingen";
 "Débrider" = "Ontgrendelen";
@@ -460,6 +461,7 @@
 "Trajets, roues, réglages, boîte noire, fiches atelier, factures et rendez-vous dans un seul fichier. À faire avant de réinstaller l'appli ou de changer de certificat de signature." = "Ritten, wielen, instellingen, zwarte doos, werkplaatsfiches, facturen en afspraken in één bestand. Doe dit vóór je de app opnieuw installeert of van ondertekeningscertificaat wisselt.";
 "Transformer en facture" = "Omzetten naar factuur";
 "Travaux réalisés" = "Uitgevoerde werken";
+"Trophées" = "Trofeeën";
 "Tu recevras une notification le jour venu, et le client apparaîtra dans « Relances clients »." = "Je krijgt een melding op de dag zelf, en de klant verschijnt bij « Klantherinneringen ».";
 "Télécharger la nouvelle version (.ipa)" = "Nieuwe versie downloaden (.ipa)";
 "Télécharger le journal de la roue" = "Logboek van het wiel downloaden";
@@ -499,6 +501,7 @@
 "iPhone de l'atelier" = "iPhone van de werkplaats";
 "incident" = "incident";
 "km/h" = "km/u";
+"trophées débloqués" = "trofeeën ontgrendeld";
 "« Dis Siri, allume le phare avec LynxDash »" = "« Hé Siri, allume le phare avec LynxDash »";
 "« Dis Siri, batterie de la roue avec LynxDash »" = "« Hé Siri, batterie de la roue avec LynxDash »";
 "« Dis Siri, klaxonne avec LynxDash »" = "« Hé Siri, klaxonne avec LynxDash »";

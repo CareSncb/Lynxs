@@ -153,6 +153,7 @@
 "Documents" = "Documents";
 "Dureté" = "Firmness";
 "Dès qu'une de ces roues s'allume, l'iPhone s'y connecte tout seul, même appli fermée ou téléphone verrouillé (sauf si tu as fermé l'appli en la balayant). La montre reçoit les données via l'iPhone : une roue n'accepte qu'une seule connexion Bluetooth." = "As soon as one of these wheels turns on, the iPhone connects to it automatically, even with the app closed or the phone locked (unless you swiped the app away). The watch gets the data through the iPhone: a wheel accepts only one Bluetooth connection.";
+"Débloqué ✓" = "Unlocked ✓";
 "Débridage par casque (cet iPhone)" = "Unlock with helmet (this iPhone)";
 "Débridages détectés" = "Detected unlocks";
 "Débrider" = "Unlock";
@@ -460,6 +461,7 @@
 "Trajets, roues, réglages, boîte noire, fiches atelier, factures et rendez-vous dans un seul fichier. À faire avant de réinstaller l'appli ou de changer de certificat de signature." = "Rides, wheels, settings, black box, workshop reports, invoices and appointments in a single file. Do this before reinstalling the app or changing signing certificate.";
 "Transformer en facture" = "Convert to invoice";
 "Travaux réalisés" = "Work done";
+"Trophées" = "Trophies";
 "Tu recevras une notification le jour venu, et le client apparaîtra dans « Relances clients »." = "You'll get a notification on the day, and the customer will appear in « Customer reminders ».";
 "Télécharger la nouvelle version (.ipa)" = "Download the new version (.ipa)";
 "Télécharger le journal de la roue" = "Download the wheel's log";
@@ -499,6 +501,7 @@
 "iPhone de l'atelier" = "Workshop iPhone";
 "incident" = "incident";
 "km/h" = "km/h";
+"trophées débloqués" = "trophies unlocked";
 "« Dis Siri, allume le phare avec LynxDash »" = "« Hey Siri, allume le phare avec LynxDash »";
 "« Dis Siri, batterie de la roue avec LynxDash »" = "« Hey Siri, batterie de la roue avec LynxDash »";
 "« Dis Siri, klaxonne avec LynxDash »" = "« Hey Siri, klaxonne avec LynxDash »";

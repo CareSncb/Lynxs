@@ -49,6 +49,9 @@ struct TripsView: View {
                     NavigationLink { HazardMapView() } label: {
                         Label("Dangers signalés", systemImage: "exclamationmark.triangle.fill")
                     }
+                    NavigationLink { TrophiesView() } label: {
+                        Label("Trophées", systemImage: "trophy")
+                    }
                     NavigationLink { YearRecapView() } label: {
                         Label("Ton année en gyroroue", systemImage: "sparkles")
                     }
