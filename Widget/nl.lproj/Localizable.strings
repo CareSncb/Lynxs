@@ -10,6 +10,7 @@
 "Actuelle" = "Huidig";
 "Adresse" = "Adres";
 "Adresse du flux RSS" = "RSS-adres";
+"Adresse du robot (https://lynxdash-news….workers.dev)" = "Adres van de robot (https://lynxdash-news….workers.dev)";
 "Adresse ou lieu" = "Adres of plaats";
 "Affichées (glisse pour réordonner)" = "Weergegeven (sleep om te herschikken)";
 "Ajouter" = "Toevoegen";
@@ -133,6 +134,7 @@
 "Consommation récente" = "Recent verbruik";
 "Coordonnées" = "Contactgegevens";
 "Coordonnées de l'atelier" = "Gegevens van de werkplaats";
+"Copier le sujet ntfy" = "ntfy-onderwerp kopiëren";
 "Couper la sirène" = "Sirene uitzetten";
 "Courant de phase max" = "Max. fasestroom";
 "Coût moyen" = "Gemiddelde kosten";
@@ -237,6 +239,7 @@
 "Incidents" = "Incidenten";
 "Infos (horaires, consommation…)" = "Info (openingsuren, consumptie…)";
 "Installe-la ensuite comme d'habitude (Signulous, Sideloadly…). Tes réglages et trajets sont conservés." = "Installeer ze daarna zoals gewoonlijk (Signulous, Sideloadly…). Je instellingen en ritten blijven bewaard.";
+"Installer l'appli ntfy" = "ntfy-app installeren";
 "Interventions" = "Interventies";
 "Itinéraire" = "Route";
 "Itinéraire à pied" = "Wandelroute";
@@ -262,6 +265,7 @@
 "Le plus régulier" = "De meest regelmatige";
 "Le problème" = "Het probleem";
 "Le rappel prévient si la roue reste 2 semaines sans rouler à plus de 75 % ou moins de 35 % : stockée vers 50–60 %, la batterie vieillit moins vite." = "De herinnering waarschuwt als het wiel 2 weken niet rijdt met meer dan 75 % of minder dan 35 %: opgeslagen rond 50–60 % veroudert de batterij trager.";
+"Le robot sur Cloudflare lit toutes les sources toutes les 5 minutes et traduit en français. Pour recevoir les alertes à la seconde, abonne-toi à son sujet dans l'appli gratuite ntfy. Sans robot, l'appli lit les sources ci-dessous elle-même." = "De robot op Cloudflare leest alle bronnen elke 5 minuten en vertaalt naar het Frans. Abonneer je in de gratis ntfy-app op zijn onderwerp voor directe meldingen. Zonder robot leest de app de bronnen hieronder zelf.";
 "Le score tient compte des accélérations et freinages brusques, du temps passé près de la limite de puissance (PWM) et des dépassements de vitesse, rapportés à la durée du trajet." = "De score houdt rekening met bruusk optrekken en remmen, tijd dicht bij de vermogensgrens (PWM) en snelheidsoverschrijdingen, in verhouding tot de ritduur.";
 "Le total des kilomètres de tous les membres ce mois-ci." = "Het totaal aan kilometers van alle leden deze maand.";
 "Leaperkim/Nosfet, Begode et Kingsong sont reconnues automatiquement. Déconnecte d'abord toute autre appli, comme EUC World." = "Leaperkim/Nosfet, Begode en Kingsong worden automatisch herkend. Verbreek eerst elke andere app, zoals EUC World.";
@@ -403,6 +407,7 @@
 "Retour" = "Terug";
 "Revenir à la disposition d'origine" = "Terug naar de oorspronkelijke indeling";
 "Revoir le guide de démarrage" = "Startgids opnieuw bekijken";
+"Robot News (alertes instantanées)" = "Nieuwsrobot (directe meldingen)";
 "Roue" = "Wiel";
 "Roue + téléphone" = "Wiel + telefoon";
 "Roue connectée" = "Wiel verbonden";
@@ -447,6 +452,7 @@
 "Sources et alertes" = "Bronnen en meldingen";
 "Style" = "Stijl";
 "Suivi par l'atelier" = "Opvolging door de werkplaats";
+"Sujet ntfy" = "ntfy-onderwerp";
 "Sujet ntfy (envoi automatique)" = "ntfy-onderwerp (automatisch verzenden)";
 "Supprimer" = "Verwijderen";
 "Supprimer le code personnel" = "Persoonlijke code verwijderen";

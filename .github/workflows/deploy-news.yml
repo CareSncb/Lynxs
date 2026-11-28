@@ -1,0 +1,49 @@
+name: Robot News (Cloudflare)
+
+on:
+  push:
+    branches: [main]
+    paths: ["news-worker/**"]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    name: Déployer le robot News
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: news-worker
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Vérifier les secrets
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::Ajoute les secrets CLOUDFLARE_API_TOKEN et CLOUDFLARE_ACCOUNT_ID dans GitHub (Settings → Secrets → Actions)"
+            exit 1
+          fi
+
+      - name: Stockage KV (créé une seule fois)
+        run: |
+          ID=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/storage/kv/namespaces?per_page=100" \
+            | jq -r '.result[] | select(.title=="lynxdash-news") | .id' | head -1)
+          if [ -z "$ID" ]; then
+            ID=$(curl -s -X POST -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" \
+              -d '{"title":"lynxdash-news"}' \
+              "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/storage/kv/namespaces" | jq -r '.result.id')
+          fi
+          echo "KV : $ID"
+          [ -n "$ID" ] && [ "$ID" != "null" ] || { echo "::error::Impossible de créer le stockage KV (droits du jeton ?)"; exit 1; }
+          sed -i "s/KV_ID_A_REMPLACER/$ID/" wrangler.toml
+
+      - name: Déployer et premier passage
+        run: |
+          npx --yes wrangler@3 deploy 2>&1 | tee deploy.log
+          URL=$(grep -o 'https://[a-z0-9.-]*workers\.dev' deploy.log | head -1)
+          echo "### Robot News en ligne : $URL/news.json" >> $GITHUB_STEP_SUMMARY
+          sleep 8
+          curl -s "$URL/run" || true

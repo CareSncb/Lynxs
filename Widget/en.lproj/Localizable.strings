@@ -10,6 +10,7 @@
 "Actuelle" = "Current";
 "Adresse" = "Address";
 "Adresse du flux RSS" = "RSS feed address";
+"Adresse du robot (https://lynxdash-news….workers.dev)" = "Robot address (https://lynxdash-news….workers.dev)";
 "Adresse ou lieu" = "Address or place";
 "Affichées (glisse pour réordonner)" = "Shown (drag to reorder)";
 "Ajouter" = "Add";
@@ -133,6 +134,7 @@
 "Consommation récente" = "Recent consumption";
 "Coordonnées" = "Contact details";
 "Coordonnées de l'atelier" = "Workshop details";
+"Copier le sujet ntfy" = "Copy ntfy topic";
 "Couper la sirène" = "Stop the siren";
 "Courant de phase max" = "Max phase current";
 "Coût moyen" = "Average cost";
@@ -237,6 +239,7 @@
 "Incidents" = "Incidents";
 "Infos (horaires, consommation…)" = "Info (opening hours, food & drinks…)";
 "Installe-la ensuite comme d'habitude (Signulous, Sideloadly…). Tes réglages et trajets sont conservés." = "Then install it as usual (Signulous, Sideloadly…). Your settings and rides are kept.";
+"Installer l'appli ntfy" = "Install the ntfy app";
 "Interventions" = "Repairs";
 "Itinéraire" = "Directions";
 "Itinéraire à pied" = "Walking directions";
@@ -262,6 +265,7 @@
 "Le plus régulier" = "Most consistent";
 "Le problème" = "The problem";
 "Le rappel prévient si la roue reste 2 semaines sans rouler à plus de 75 % ou moins de 35 % : stockée vers 50–60 %, la batterie vieillit moins vite." = "The reminder warns if the wheel sits for 2 weeks above 75 % or below 35 %: stored around 50–60 %, the battery ages more slowly.";
+"Le robot sur Cloudflare lit toutes les sources toutes les 5 minutes et traduit en français. Pour recevoir les alertes à la seconde, abonne-toi à son sujet dans l'appli gratuite ntfy. Sans robot, l'appli lit les sources ci-dessous elle-même." = "The robot on Cloudflare reads all sources every 5 minutes and translates them into French. Subscribe to its topic in the free ntfy app for instant alerts. Without the robot, the app reads the sources below itself.";
 "Le score tient compte des accélérations et freinages brusques, du temps passé près de la limite de puissance (PWM) et des dépassements de vitesse, rapportés à la durée du trajet." = "The score accounts for harsh acceleration and braking, time spent near the power limit (PWM) and speeding, relative to ride duration.";
 "Le total des kilomètres de tous les membres ce mois-ci." = "Total kilometers of all members this month.";
 "Leaperkim/Nosfet, Begode et Kingsong sont reconnues automatiquement. Déconnecte d'abord toute autre appli, comme EUC World." = "Leaperkim/Nosfet, Begode and Kingsong are recognized automatically. First disconnect any other app, such as EUC World.";
@@ -403,6 +407,7 @@
 "Retour" = "Back";
 "Revenir à la disposition d'origine" = "Restore the original layout";
 "Revoir le guide de démarrage" = "See the getting-started guide again";
+"Robot News (alertes instantanées)" = "News robot (instant alerts)";
 "Roue" = "Wheel";
 "Roue + téléphone" = "Wheel + phone";
 "Roue connectée" = "Wheel connected";
@@ -447,6 +452,7 @@
 "Sources et alertes" = "Sources and alerts";
 "Style" = "Style";
 "Suivi par l'atelier" = "Workshop tracking";
+"Sujet ntfy" = "ntfy topic";
 "Sujet ntfy (envoi automatique)" = "ntfy topic (automatic sending)";
 "Supprimer" = "Delete";
 "Supprimer le code personnel" = "Remove the personal code";

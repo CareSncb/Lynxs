@@ -117,6 +117,9 @@ final class NewsStore: ObservableObject {
     @Published private(set) var lastUpdate: Date?
     @AppStorage("newsNotify") var notify = true
     @AppStorage("newsNotifyAll") var notifyAll = false
+    /// Robot News Cloudflare (ex. https://lynxdash-news.xxx.workers.dev) : sources lues toutes les 5 min, déjà traduites.
+    @AppStorage("newsServer") var server = ""
+    @Published private(set) var serverTopic: String?
 
     var unread: Int { items.filter { !$0.read }.count }
 
@@ -218,13 +221,19 @@ final class NewsStore: ObservableObject {
         loading = true
         lastFetch = Date()
         let active = sources.filter(\.enabled)
+        let srv = server.trimmingCharacters(in: .whitespaces).trimmingCharacters(in: CharacterSet(charactersIn: "/"))
         Task {
             var fetched: [NewsItem] = []
-            await withTaskGroup(of: [NewsItem].self) { group in
-                for src in active {
-                    group.addTask { await Self.fetch(src) }
+            if !srv.isEmpty, let r = await Self.fetchServer(srv) {
+                fetched = r.items
+                await MainActor.run { self.serverTopic = r.topic }
+            } else {
+                await withTaskGroup(of: [NewsItem].self) { group in
+                    for src in active {
+                        group.addTask { await Self.fetch(src) }
+                    }
+                    for await list in group { fetched += list }
                 }
-                for await list in group { fetched += list }
             }
             await MainActor.run {
                 self.merge(fetched)
@@ -233,6 +242,24 @@ final class NewsStore: ObservableObject {
                 completion?()
             }
         }
+    }
+
+    private struct ServerItem: Decodable {
+        var id: String; var title: String; var summary: String?; var source: String; var date: Double
+        var tag: String; var brand: String?; var titleFR: String?; var summaryFR: String?
+    }
+    private struct ServerFeed: Decodable { var topic: String?; var items: [ServerItem] }
+
+    private static func fetchServer(_ base: String) async -> (items: [NewsItem], topic: String?)? {
+        guard let url = URL(string: base + "/news.json"),
+              let (data, _) = try? await URLSession.shared.data(for: URLRequest(url: url, timeoutInterval: 12)),
+              let feed = try? JSONDecoder().decode(ServerFeed.self, from: data) else { return nil }
+        let items = feed.items.map { s in
+            NewsItem(id: s.id, title: s.title, summary: s.summary ?? "", source: s.source,
+                     date: Date(timeIntervalSince1970: s.date), tag: NewsItem.Tag(rawValue: s.tag) ?? .other, brand: s.brand,
+                     titleFR: s.titleFR, summaryFR: s.summaryFR)
+        }
+        return (items, feed.topic)
     }
 
     private static func fetch(_ src: NewsSource) async -> [NewsItem] {
@@ -493,6 +520,21 @@ struct NewsSettingsView: View {
                 }
             } footer: {
                 Text("Les news sont vérifiées à l'ouverture, toutes les 30 minutes quand une roue est connectée, et quelques fois par heure en arrière-plan quand iOS le permet.")
+            }
+            Section {
+                TextField("Adresse du robot (https://lynxdash-news….workers.dev)", text: $store.server)
+                    .keyboardType(.URL).textInputAutocapitalization(.never).autocorrectionDisabled()
+                if let topic = store.serverTopic {
+                    LabeledContent("Sujet ntfy", value: topic)
+                    Button("Copier le sujet ntfy", systemImage: "doc.on.doc") { UIPasteboard.general.string = topic }
+                    Link(destination: URL(string: "https://apps.apple.com/app/ntfy/id1625396347")!) {
+                        Label("Installer l'appli ntfy", systemImage: "app.badge")
+                    }
+                }
+            } header: {
+                Text("Robot News (alertes instantanées)")
+            } footer: {
+                Text("Le robot sur Cloudflare lit toutes les sources toutes les 5 minutes et traduit en français. Pour recevoir les alertes à la seconde, abonne-toi à son sujet dans l'appli gratuite ntfy. Sans robot, l'appli lit les sources ci-dessous elle-même.")
             }
             Section("Sources") {
                 ForEach($store.sources) { $s in

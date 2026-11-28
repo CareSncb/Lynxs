@@ -545,3 +545,9 @@ Ajouter la source	Bron toevoegen	Add source
 Remettre les sources par défaut	Standaardbronnen herstellen	Restore default sources
 Ajouter un flux	Feed toevoegen	Add a feed
 Une chaîne YouTube : https://www.youtube.com/feeds/videos.xml?channel_id=… — un sujet du forum ou un blog de marque : son adresse RSS.	Een YouTube-kanaal: https://www.youtube.com/feeds/videos.xml?channel_id=… — een forumtopic of merkblog: het RSS-adres.	A YouTube channel: https://www.youtube.com/feeds/videos.xml?channel_id=… — a forum thread or brand blog: its RSS address.
+Adresse du robot (https://lynxdash-news….workers.dev)	Adres van de robot (https://lynxdash-news….workers.dev)	Robot address (https://lynxdash-news….workers.dev)
+Sujet ntfy	ntfy-onderwerp	ntfy topic
+Copier le sujet ntfy	ntfy-onderwerp kopiëren	Copy ntfy topic
+Installer l'appli ntfy	ntfy-app installeren	Install the ntfy app
+Robot News (alertes instantanées)	Nieuwsrobot (directe meldingen)	News robot (instant alerts)
+Le robot sur Cloudflare lit toutes les sources toutes les 5 minutes et traduit en français. Pour recevoir les alertes à la seconde, abonne-toi à son sujet dans l'appli gratuite ntfy. Sans robot, l'appli lit les sources ci-dessous elle-même.	De robot op Cloudflare leest alle bronnen elke 5 minuten en vertaalt naar het Frans. Abonneer je in de gratis ntfy-app op zijn onderwerp voor directe meldingen. Zonder robot leest de app de bronnen hieronder zelf.	The robot on Cloudflare reads all sources every 5 minutes and translates them into French. Subscribe to its topic in the free ntfy app for instant alerts. Without the robot, the app reads the sources below itself.
