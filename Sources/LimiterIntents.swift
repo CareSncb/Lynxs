@@ -89,7 +89,7 @@ struct PhareIntent: AppIntent {
         guard ble.state == .connected else { return .result(dialog: "Aucune roue connectée") }
         guard ble.supportsLight else { return .result(dialog: "Cette roue ne permet pas de commander le phare") }
         ble.setLight(on ? .on : .off)
-        return .result(dialog: on ? "Phare allumé" : "Phare éteint")
+        return .result(dialog: on ? IntentDialog("Phare allumé") : IntentDialog("Phare éteint"))
     }
 }
 
@@ -117,7 +117,7 @@ struct SignalerDangerIntent: AppIntent {
     @MainActor
     func perform() async throws -> some IntentResult & ProvidesDialog {
         let ok = HazardReporter.shared.report(kind: .manual)
-        return .result(dialog: ok ? "Danger signalé ✓" : "Position GPS indisponible")
+        return .result(dialog: ok ? IntentDialog("Danger signalé ✓") : IntentDialog("Position GPS indisponible"))
     }
 }
 
