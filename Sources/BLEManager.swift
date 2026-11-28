@@ -25,6 +25,15 @@ final class BLEManager: NSObject, ObservableObject {
     /// Vitesse de bridage.
     static let restrictedLimit = 25
 
+    /// Limite envoyée à la roue pour obtenir 25 km/h RÉELS (calibrage GPS). Si la roue
+    /// sous-estime sa vitesse (gros pneu, pneu neuf…), on envoie un peu moins. Jamais plus de 25.
+    var restrictedTarget: Int {
+        guard let id = currentWheelID, let f = ProfileStore.shared.profile(id)?.speedFactor, f > 1.005 else {
+            return BLEManager.restrictedLimit
+        }
+        return max(20, min(BLEManager.restrictedLimit, Int((Double(BLEManager.restrictedLimit) / f).rounded(.down))))
+    }
+
     // Service UART BLE commun aux roues Leaperkim, Begode et Kingsong
     static let serviceUUID = CBUUID(string: "FFE0")
     static let characteristicUUID = CBUUID(string: "FFE1")
@@ -127,12 +136,12 @@ final class BLEManager: NSObject, ObservableObject {
         if activeBrand == .inmotion {
             if slowEnough, now.timeIntervalSince(lastBlindReassert) > 15 {
                 lastBlindReassert = now
-                send(p.speedLimitCommands(kmh: BLEManager.restrictedLimit))
+                send(p.speedLimitCommands(kmh: restrictedTarget))
             }
             return
         }
 
-        let tooHigh = d.speedLimitKnown && d.speedLimit > Double(BLEManager.restrictedLimit) + 0.5
+        let tooHigh = d.speedLimitKnown && d.speedLimit > Double(restrictedTarget) + 0.5
         let unknownOnce = !d.speedLimitKnown && !engagedThisConnection
         guard tooHigh || unknownOnce else { return }
 
@@ -148,7 +157,7 @@ final class BLEManager: NSObject, ObservableObject {
         lastPermanentEnforce = now
         engagedThisConnection = true
         scheduledLimit = nil
-        send(p.speedLimitCommands(kmh: BLEManager.restrictedLimit))
+        send(p.speedLimitCommands(kmh: restrictedTarget))
         limiterMessage = PinLock.lockedMessage
         if tooHigh, now.timeIntervalSince(lastEnforceNotice) > 60 {
             lastEnforceNotice = now
@@ -165,7 +174,7 @@ final class BLEManager: NSObject, ObservableObject {
     /// Vrai quand la roue confirme une limite de 25 km/h.
     var isLimited: Bool {
         state == .connected && data.speedLimitKnown
-            && abs(data.speedLimit - Double(BLEManager.restrictedLimit)) < 0.5
+            && abs(data.speedLimit - Double(restrictedTarget)) < 0.5
     }
 
     private enum Keys {
@@ -661,7 +670,7 @@ final class BLEManager: NSObject, ObservableObject {
             pendingAction = nil
             return .applied
         }
-        guard let target = normalLimit, target != BLEManager.restrictedLimit else {
+        guard let target = normalLimit, target != restrictedTarget else {
             return .failed("Limite d'origine inconnue : règle-la dans Réglages")
         }
         if let reason = connectionBlockReason { return .failed(reason) }
@@ -686,8 +695,8 @@ final class BLEManager: NSObject, ObservableObject {
     @MainActor
     func applyLimitNowOrLater(_ requested: Int) async -> String {
         // Verrou : jamais au-dessus de 25 km/h (sauf mode test casque)
-        let kmh = isPermanentlyLimited && (requested == 0 || requested > BLEManager.restrictedLimit)
-            ? BLEManager.restrictedLimit : requested
+        let kmh = isPermanentlyLimited && (requested == 0 || requested > restrictedTarget)
+            ? restrictedTarget : requested
         if connectionBlockReason == nil && abs(data.speed) < BLEManager.stopSpeed {
             if let error = await setSpeedLimit(kmh) {
                 scheduledLimit = kmh
@@ -715,7 +724,7 @@ final class BLEManager: NSObject, ObservableObject {
         guard data.speedLimitKnown else { return }
         let current = Int(data.speedLimit.rounded())
         // On ne mémorise que des vraies vitesses de route (pas 25, ni le 10 km/h de l'antivol)
-        if current > BLEManager.restrictedLimit || (current == 0 && activeBrand == .begode) {
+        if current > restrictedTarget || (current == 0 && activeBrand == .begode) {
             // 0 = tiltback désactivé (Begode) : on le mémorise aussi pour le restaurer
             normalLimit = current
         }
@@ -727,7 +736,7 @@ final class BLEManager: NSObject, ObservableObject {
         switch action {
         case .engage:
             rememberNormalLimit()
-            error = await setSpeedLimit(BLEManager.restrictedLimit)
+            error = await setSpeedLimit(restrictedTarget)
         case .release:
             guard let target = normalLimit else { return .failed("Limite d'origine inconnue") }
             if target == 0 && activeBrand == .begode {
@@ -753,8 +762,8 @@ final class BLEManager: NSObject, ObservableObject {
             stoppedSince = nil
         }
         // Limite programmée (antivol désarmé en roulant, vitesse max…)
-        if isPermanentlyLimited, let t = scheduledLimit, t == 0 || t > BLEManager.restrictedLimit {
-            scheduledLimit = BLEManager.restrictedLimit
+        if isPermanentlyLimited, let t = scheduledLimit, t == 0 || t > restrictedTarget {
+            scheduledLimit = restrictedTarget
         }
         if pendingAction == nil, let target = scheduledLimit, !limiterBusy,
            let since = stoppedSince, Date().timeIntervalSince(since) >= BLEManager.stopDelay,

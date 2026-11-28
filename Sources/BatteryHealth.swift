@@ -31,8 +31,8 @@ final class BatteryHealth: ObservableObject {
     private var wheelID: String?
 
     /// Seuils d'alerte (V par cellule).
-    private static let lowUnderLoad = 3.30
-    private static let sagWarning = 0.35
+    private static let lowUnderLoad = 3.15
+    private var lowSince: Date?
 
     func ingest(_ d: WheelData, manager: BLEManager) {
         guard d.voltage > 0, manager.cellCount > 0 else { return }
@@ -57,21 +57,24 @@ final class BatteryHealth: ObservableObject {
         // Chute de tension par rapport au repos (valable 10 min)
         if let rest = restVoltage, now.timeIntervalSince(rest.0) < 600, iBatt > 5 {
             let sag = max(0, (rest.1 - d.voltage) / cells)
+            // Mémorisée pour l'affichage seulement : une forte chute en côte ou en pleine accélération
+            // est NORMALE sur les roues puissantes (100 A et plus). Pas d'alerte sur ce seul chiffre :
+            // la santé de la batterie se juge sur la résistance interne, comparée à l'historique de la roue.
             if sag > sessionSag { sessionSag = sag }
-            if sag >= Self.sagWarning, d.batteryPercent > 30, now.timeIntervalSince(lastSagAlert) > 300 {
-                lastSagAlert = now
-                warn(String(format: "Forte chute de tension sous effort (%.2f V par cellule) : batterie fatiguée ou connexion à vérifier", sag),
-                     blackBox: "Chute de tension anormale")
-            }
         }
 
-        // Cellules trop basses sous charge alors que la batterie n'est pas vide : risque de coupure
+        // Danger réel uniquement : cellules sous 3,15 V pendant au moins 2 s, batterie pas vide
+        // (proche du seuil de coupure de la roue).
         let perCell = d.voltage / cells
-        if perCell < Self.lowUnderLoad, d.batteryPercent > 20, abs(d.speed) > 10,
-           now.timeIntervalSince(lastLowAlert) > 120 {
-            lastLowAlert = now
-            warn(String(format: "Tension basse sous effort : %.2f V par cellule. Ralentis, risque de coupure.", perCell),
-                 blackBox: "Tension basse sous effort", speak: true)
+        if perCell < Self.lowUnderLoad, d.batteryPercent > 25, abs(d.speed) > 10 {
+            if lowSince == nil { lowSince = now }
+            if let since = lowSince, now.timeIntervalSince(since) >= 2, now.timeIntervalSince(lastLowAlert) > 300 {
+                lastLowAlert = now
+                warn(String(format: "Tension très basse sous effort : %.2f V par cellule. Ralentis, risque de coupure.", perCell),
+                     blackBox: "Tension très basse sous effort", speak: true)
+            }
+        } else {
+            lowSince = nil
         }
 
         estimateResistance(now: now)
@@ -104,7 +107,7 @@ final class BatteryHealth: ObservableObject {
     /// Fin de session : enregistre la mesure et compare aux précédentes.
     func wheelDisconnected() {
         defer { reset() }
-        guard let id = wheelID, let r = sessionResistance, estimates.count >= 5 else { return }
+        guard let id = wheelID, let r = sessionResistance, estimates.count >= 10 else { return }
         let km = BLEManager.shared.data.totalDistance
         var history: [ResistancePoint] = []
         ProfileStore.shared.update(id) { p in
@@ -114,11 +117,11 @@ final class BatteryHealth: ObservableObject {
             p.batteryHistory = h
             history = h
         }
-        // Tendance : +30 % par rapport à la moyenne des 5 sessions précédentes
-        let previous = history.dropLast().suffix(5).map(\.milliohm)
-        if previous.count >= 3 {
+        // Tendance : +40 % par rapport à la moyenne des 8 sessions précédentes (au moins 5)
+        let previous = history.dropLast().suffix(8).map(\.milliohm)
+        if previous.count >= 5 {
             let avg = previous.reduce(0, +) / Double(previous.count)
-            if r > avg * 1.3 {
+            if r > avg * 1.4 {
                 SafetyMonitor.shared.notify(
                     title: "Santé de la batterie",
                     body: String(format: "Résistance interne en hausse (%.0f mΩ contre %.0f mΩ habituellement). Fais contrôler la batterie et les connecteurs.", r, avg))

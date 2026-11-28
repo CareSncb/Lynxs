@@ -31,6 +31,9 @@ struct WheelProfile: Codable {
     var batteryHistory: [ResistancePoint]?
     /// Bridage définitif à 25 km/h posé par l'atelier.
     var permanentLimit: Bool?
+    /// Calibrage GPS : vitesse réelle / vitesse affichée par la roue.
+    var speedFactor: Double?
+    var speedFactorSamples: Int?
 }
 
 final class ProfileStore {
