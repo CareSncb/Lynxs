@@ -115,7 +115,7 @@ enum BridleCertificate {
         let qrText = """
         \(Business.name) — Certificat de bridage
         Roue : \(wheel) (\(model))
-        Limite : 25 km/h \(verified ? "vérifiée sur la roue" : "non vérifiée")
+        Limite : 25 km/h \(verified ? "vérifiée sur la roue" : "non vérifiée")\(ble.currentWheelID.flatMap { ProfileStore.shared.profile($0)?.speedFactor } != nil ? " et par GPS" : "")
         Compteur : \(Int(d.totalDistance)) km
         Date : \(df.string(from: now))
         Réf. : \(ref)
@@ -132,6 +132,11 @@ enum BridleCertificate {
             w.row("Compteur kilométrique", String(format: "%.0f km", d.totalDistance))
             w.row("Limite réglée dans la roue", d.speedLimitKnown ? String(format: "%.0f km/h", d.speedLimit) : "non communiquée par la roue")
             w.row("Vérification", verified ? "Limite de 25 km/h lue sur la roue ✓" : "Roue non connectée ou limite non lisible")
+            if let id = ble.currentWheelID, let f = ProfileStore.shared.profile(id)?.speedFactor {
+                w.row("Vitesse réelle", String(format: "vérifiée par GPS (écart roue %+.1f %%) — limite envoyée %d km/h pour 25 km/h réels ✓", (f - 1) * 100, ble.restrictedTarget))
+            } else {
+                w.row("Vitesse réelle", "calibrage GPS pas encore effectué")
+            }
             w.row("Date et heure", df.string(from: now))
             w.row("Référence", ref)
             w.line()

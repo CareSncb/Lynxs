@@ -62,6 +62,65 @@ enum LimiterToggle {
     }
 }
 
+// MARK: - Commandes vocales (Siri, montre, casque)
+
+struct KlaxonIntent: AppIntent {
+    static var title: LocalizedStringResource = "Klaxonner"
+    static var description = IntentDescription("Fait klaxonner la roue et / ou le téléphone.")
+    static var openAppWhenRun: Bool = false
+
+    @MainActor
+    func perform() async throws -> some IntentResult {
+        HornPlayer.shared.horn()
+        return .result()
+    }
+}
+
+struct PhareIntent: AppIntent {
+    static var title: LocalizedStringResource = "Phare de la roue"
+    static var description = IntentDescription("Allume ou éteint le phare de la roue connectée.")
+    static var openAppWhenRun: Bool = false
+
+    @Parameter(title: "Allumer", default: true) var on: Bool
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ProvidesDialog {
+        let ble = BLEManager.shared
+        guard ble.state == .connected else { return .result(dialog: "Aucune roue connectée") }
+        guard ble.supportsLight else { return .result(dialog: "Cette roue ne permet pas de commander le phare") }
+        ble.setLight(on ? .on : .off)
+        return .result(dialog: on ? "Phare allumé" : "Phare éteint")
+    }
+}
+
+struct BatterieIntent: AppIntent {
+    static var title: LocalizedStringResource = "Batterie de la roue"
+    static var description = IntentDescription("Annonce la batterie et la tension de la roue connectée.")
+    static var openAppWhenRun: Bool = false
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ProvidesDialog {
+        let ble = BLEManager.shared
+        await ble.waitForTelemetry(timeout: 8)
+        guard ble.state == .connected else { return .result(dialog: "Aucune roue connectée") }
+        let d = ble.data
+        let text = String(format: "Batterie à %.0f %%, %.0f volts, %.0f degrés", d.batteryPercent, d.voltage, d.temperature)
+        return .result(dialog: IntentDialog(LocalizedStringResource(stringLiteral: text)))
+    }
+}
+
+struct SignalerDangerIntent: AppIntent {
+    static var title: LocalizedStringResource = "Signaler un danger"
+    static var description = IntentDescription("Marque l'endroit où tu es comme dangereux (nid-de-poule, travaux, sol glissant) pour les membres du club.")
+    static var openAppWhenRun: Bool = false
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ProvidesDialog {
+        let ok = HazardReporter.shared.report(kind: .manual)
+        return .result(dialog: ok ? "Danger signalé ✓" : "Position GPS indisponible")
+    }
+}
+
 struct LynxShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(intent: BriderIntent(),
@@ -78,5 +137,21 @@ struct LynxShortcuts: AppShortcutsProvider {
                     phrases: ["Basculer le bridage avec \(.applicationName)"],
                     shortTitle: "Basculer le bridage",
                     systemImageName: "lock.rotation")
+        AppShortcut(intent: KlaxonIntent(),
+                    phrases: ["Klaxonne avec \(.applicationName)", "Klaxon \(.applicationName)"],
+                    shortTitle: "Klaxonner",
+                    systemImageName: "speaker.wave.3.fill")
+        AppShortcut(intent: PhareIntent(),
+                    phrases: ["Allume le phare avec \(.applicationName)", "Phare \(.applicationName)"],
+                    shortTitle: "Phare",
+                    systemImageName: "lightbulb.fill")
+        AppShortcut(intent: BatterieIntent(),
+                    phrases: ["Batterie de la roue avec \(.applicationName)", "Batterie \(.applicationName)"],
+                    shortTitle: "Batterie",
+                    systemImageName: "battery.75percent")
+        AppShortcut(intent: SignalerDangerIntent(),
+                    phrases: ["Signale un danger avec \(.applicationName)", "Danger \(.applicationName)"],
+                    shortTitle: "Signaler un danger",
+                    systemImageName: "exclamationmark.triangle.fill")
     }
 }

@@ -55,6 +55,7 @@ final class VoiceAnnouncer: NSObject, AVSpeechSynthesizerDelegate {
                                      options: [.duckOthers, .interruptSpokenAudioAndMixWithOthers])
         }
         try? session.setActive(true)
+        if Thread.isMainThread { MainActor.assumeIsolated { AutoVolume.beforeAnnouncement() } }
         let utterance = AVSpeechUtterance(string: text)
         utterance.voice = AVSpeechSynthesisVoice(language: "fr-FR")
         utterance.rate = AVSpeechUtteranceDefaultSpeechRate * 1.05

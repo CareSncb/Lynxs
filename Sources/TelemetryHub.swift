@@ -58,6 +58,8 @@ final class TelemetryHub {
         HelmetTrigger.shared.poll()
         FleetSync.shared.publishIfNeeded()
         BatteryHealth.shared.ingest(d, manager: manager)
+        SpeedCalibration.shared.ingest(d, manager: manager)
+        HazardReporter.shared.ingest(d)
         SafetyAlarms.shared.ingest(d, manager: manager)
         ChargeAssistant.shared.ingest(d)
         AutoLight.shared.ingest(manager: manager)
@@ -79,6 +81,7 @@ final class TelemetryHub {
         sessionStarted = false
         BlackBox.shared.wheelDisconnected()
         BatteryHealth.shared.wheelDisconnected()
+        WearMonitor.check(wheelName: BLEManager.shared.connectedName)
         FleetSync.shared.publishIfNeeded(force: true)
         LiveShare.shared.wheelDisconnected()
         HelmetTrigger.shared.wheelDisconnected()

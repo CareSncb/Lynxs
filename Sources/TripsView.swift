@@ -40,6 +40,18 @@ struct TripsView: View {
                     NavigationLink { RangeCheckView() } label: {
                         Label("Est-ce que j'y arrive ?", systemImage: "fuelpump.fill")
                     }
+                    NavigationLink { DrivingScoreView() } label: {
+                        Label("Score de conduite", systemImage: "steeringwheel")
+                    }
+                    NavigationLink { RideMapView() } label: {
+                        Label("Carte de mes trajets et radar de pluie", systemImage: "map.fill")
+                    }
+                    NavigationLink { HazardMapView() } label: {
+                        Label("Dangers signalés", systemImage: "exclamationmark.triangle.fill")
+                    }
+                    NavigationLink { YearRecapView() } label: {
+                        Label("Ton année en gyroroue", systemImage: "sparkles")
+                    }
                     NavigationLink { LeaderboardView() } label: {
                         Label("Classement et défis entre amis", systemImage: "trophy.fill")
                     }

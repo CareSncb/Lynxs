@@ -12,6 +12,8 @@ struct LynxDashApp: App {
         SafetyMonitor.shared.requestNotificationPermission()
         TripRecorder.shared.requestPermission()
         _ = TripStore.shared
+        VariaRadar.shared.start()
+        HazardReporter.shared.start()
     }
 
     var body: some Scene {
@@ -19,6 +21,7 @@ struct LynxDashApp: App {
             RootView()
                 .environmentObject(ble)
                 .preferredColorScheme(.dark)
+                .onAppear { HandlebarButton.shared.start() }
                 .onOpenURL { url in
                     // lynxdash://brider · lynxdash://debrider · lynxdash://basculer
                     Task { @MainActor in

@@ -455,3 +455,61 @@ Suivi par l'atelier	Opvolging door de werkplaats	Workshop tracking
 Trajets, roues, réglages, boîte noire, fiches atelier, factures et rendez-vous dans un seul fichier. À faire avant de réinstaller l'appli ou de changer de certificat de signature.	Ritten, wielen, instellingen, zwarte doos, werkplaatsfiches, facturen en afspraken in één bestand. Doe dit vóór je de app opnieuw installeert of van ondertekeningscertificaat wisselt.	Rides, wheels, settings, black box, workshop reports, invoices and appointments in a single file. Do this before reinstalling the app or changing signing certificate.
 Vérification de la limite…	Limiet controleren…	Checking the limit…
 Écran Contrôle (police)	Controlescherm (politie)	Control screen (police)
+% vs référence	% t.o.v. referentie	% vs baseline
+Accessoires	Accessoires	Accessories
+Année	Jaar	Year
+Aucun trajet enregistré cette année.	Dit jaar geen ritten opgenomen.	No rides recorded this year.
+Bouton au guidon	Stuurknop	Handlebar button
+Bouton guidon	Stuurknop	Handlebar button
+Bridage envoyé à la roue	Begrenzing naar het wiel gestuurd	Limit sent to the wheel
+CO₂ évité	Vermeden CO₂	CO₂ avoided
+Calibrage GPS	GPS-kalibratie	GPS calibration
+Carnet de santé pour la revente (PDF)	Gezondheidsrapport voor verkoop (PDF)	Health report for resale (PDF)
+Carte des trajets	Rittenkaart	Ride map
+Causes possibles d'une hausse : pneu sous-gonflé (le plus fréquent), pneu usé, roulement fatigué, moteur qui frotte, ou batterie fatiguée. Le froid et le vent augmentent aussi la consommation pendant quelques trajets : seule une hausse qui dure compte.	Mogelijke oorzaken van een stijging: te lage bandenspanning (meest voorkomend), versleten band, vermoeid lager, schurende motor of vermoeide batterij. Kou en wind verhogen het verbruik ook tijdelijk: enkel een blijvende stijging telt.	Possible causes of an increase: under-inflated tyre (most common), worn tyre, tired bearing, rubbing motor or tired battery. Cold and wind also raise consumption for a few rides: only a lasting increase counts.
+Commandes Siri	Siri-opdrachten	Siri commands
+Consommation récente	Recent verbruik	Recent consumption
+Dangers signalés	Gemelde gevaren	Reported hazards
+Dernier appui	Laatste druk	Last press
+Détecter les chocs automatiquement	Schokken automatisch detecteren	Detect impacts automatically
+Effacer	Wissen	Delete
+Fais quelques trajets de plus de 500 m pour obtenir ton score de conduite.	Maak een paar ritten van meer dan 500 m om je rijscore te krijgen.	Do a few rides longer than 500 m to get your riding score.
+Fixe une télécommande selfie Bluetooth au guidon et associe-la dans Réglages → Bluetooth. 1 appui = klaxon, 2 appuis rapides = phare. Bouton Flic : dans l'appli Flic, choisis l'action Raccourcis puis « Klaxonner » ou « Phare ».	Bevestig een Bluetooth-selfieknop aan het stuur en koppel hem in Instellingen → Bluetooth. 1 druk = claxon, 2 snelle drukken = koplamp. Flic-knop: kies in de Flic-app de actie Opdrachten en dan « Klaxonner » of « Phare ».	Mount a Bluetooth selfie remote on the handlebar and pair it in Settings → Bluetooth. 1 press = horn, 2 quick presses = headlight. Flic button: in the Flic app, choose the Shortcuts action then « Klaxonner » or « Phare ».
+Fonctionne aussi depuis l'Apple Watch et les AirPods / le casque, sans toucher le téléphone.	Werkt ook vanaf de Apple Watch en AirPods / de helm, zonder de telefoon aan te raken.	Also works from the Apple Watch and AirPods / the helmet, without touching the phone.
+Heure	Uur	Time
+Images à partager	Afbeeldingen om te delen	Images to share
+Jours roulés	Gereden dagen	Days ridden
+Le score tient compte des accélérations et freinages brusques, du temps passé près de la limite de puissance (PWM) et des dépassements de vitesse, rapportés à la durée du trajet.	De score houdt rekening met bruusk optrekken en remmen, tijd dicht bij de vermogensgrens (PWM) en snelheidsoverschrijdingen, in verhouding tot de ritduur.	The score accounts for harsh acceleration and braking, time spent near the power limit (PWM) and speeding, relative to ride duration.
+Mesure en cours	Meting bezig	Measuring
+Partager le carnet de santé (PDF)	Gezondheidsrapport delen (PDF)	Share health report (PDF)
+Pas encore de calibrage pour cette roue.	Nog geen kalibratie voor dit wiel.	No calibration for this wheel yet.
+Plus longue série	Langste reeks	Longest streak
+Plus tu roules vite, plus les annonces vocales sont fortes pour couvrir le vent (le volume n'est jamais baissé).	Hoe sneller je rijdt, hoe luider de gesproken meldingen om de wind te overstemmen (het volume wordt nooit verlaagd).	The faster you ride, the louder the voice announcements to cover the wind (volume is never lowered).
+Quand un véhicule arrive par l'arrière : 2 bips, annonce vocale et alerte sur la montre. Bip aigu s'il est à moins de 20 m. Le radar ne doit pas être connecté en même temps à un compteur Garmin.	Als er een voertuig van achteren komt: 2 piepjes, gesproken melding en waarschuwing op het horloge. Hoge piep als het op minder dan 20 m is. De radar mag niet tegelijk met een Garmin-teller verbonden zijn.	When a vehicle approaches from behind: 2 beeps, voice announcement and a watch alert. High beep if it is closer than 20 m. The radar must not be connected to a Garmin computer at the same time.
+Radar	Radar	Radar
+Radar arrière Garmin Varia	Garmin Varia-achterradar	Garmin Varia rear radar
+Radar de pluie	Regenradar	Rain radar
+Recommencer le calibrage	Kalibratie opnieuw starten	Restart calibration
+Roule à vitesse stable (au moins 12 km/h), en ligne droite, à ciel ouvert, pendant 2 à 3 minutes. La mesure se fait toute seule et s'affine à chaque sortie. Le bridage n'est jamais réglé au-dessus de 25 km/h.	Rij 2 à 3 minuten aan constante snelheid (minstens 12 km/u), rechtdoor, onder open hemel. De meting gebeurt vanzelf en wordt bij elke rit nauwkeuriger. De begrenzing wordt nooit boven 25 km/u ingesteld.	Ride at a steady speed (at least 12 km/h), in a straight line, under open sky, for 2 to 3 minutes. The measurement is automatic and improves with every ride. The limit is never set above 25 km/h.
+Score de conduite	Rijscore	Riding score
+Score moyen	Gemiddelde score	Average score
+Signaler un danger ici	Hier een gevaar melden	Report a hazard here
+Ton année	Jouw jaar	Your year
+Trajets de référence	Referentieritten	Baseline rides
+Trajets récents	Recente ritten	Recent rides
+Un gros choc en roulant (nid-de-poule, bordure) est ajouté sur la carte. En approchant d'un danger connu, l'appli te prévient à voix haute. Les dangers sont partagés avec ton club (ou avec tous les utilisateurs de l'appli sans club), sans ton nom, et s'effacent après 3 semaines.	Een harde schok tijdens het rijden (put, stoeprand) wordt op de kaart gezet. Als je een gekend gevaar nadert, waarschuwt de app je hardop. Gevaren worden gedeeld met je club (of met alle gebruikers zonder club), zonder je naam, en verdwijnen na 3 weken.	A hard impact while riding (pothole, kerb) is added to the map. When you approach a known hazard, the app warns you out loud. Hazards are shared with your club (or with all users without a club), without your name, and expire after 3 weeks.
+Usure	Slijtage	Wear
+Volume des annonces selon la vitesse	Volume van meldingen volgens snelheid	Announcement volume by speed
+« Dis Siri, allume le phare avec LynxDash »	« Hé Siri, allume le phare avec LynxDash »	« Hey Siri, allume le phare avec LynxDash »
+« Dis Siri, batterie de la roue avec LynxDash »	« Hé Siri, batterie de la roue avec LynxDash »	« Hey Siri, batterie de la roue avec LynxDash »
+« Dis Siri, klaxonne avec LynxDash »	« Hé Siri, klaxonne avec LynxDash »	« Hey Siri, klaxonne avec LynxDash »
+« Dis Siri, signale un danger avec LynxDash »	« Hé Siri, signale un danger avec LynxDash »	« Hey Siri, signale un danger avec LynxDash »
+Écart mesuré	Gemeten afwijking	Measured deviation
+Énergie par km (à vitesse égale)	Energie per km (bij gelijke snelheid)	Energy per km (at equal speed)
+▸ = prévision	▸ = voorspelling	▸ = forecast
+Accessoires : radar, bouton guidon, volume, Siri	Accessoires: radar, stuurknop, volume, Siri	Accessories: radar, handlebar button, volume, Siri
+Carte de mes trajets et radar de pluie	Kaart van mijn ritten en regenradar	Map of my rides and rain radar
+Ton année en gyroroue	Jouw jaar op de monowiel	Your year on the unicycle
+Usure (moteur, pneu, roulements)	Slijtage (motor, band, lagers)	Wear (motor, tyre, bearings)
+Calibrage GPS de la vitesse (25 km/h réels)	GPS-snelheidskalibratie (echte 25 km/u)	GPS speed calibration (true 25 km/h)
+Normale	Normaal	Normal

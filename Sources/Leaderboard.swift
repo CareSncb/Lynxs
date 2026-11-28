@@ -18,6 +18,9 @@ struct ClubStats: Codable, Identifiable, Hashable {
     var daysRidden: Int
     var rides: Int
     var updated: Double
+    /// Jours consécutifs à rouler (série en cours) et record de l'année.
+    var streak: Int?
+    var bestStreak: Int?
 }
 
 struct ClubGoal: Codable, Hashable {
@@ -171,7 +174,9 @@ final class Leaderboard: ObservableObject {
         return ClubStats(member: memberID, name: myName, wheel: wheel, month: Self.currentMonth,
                          km: trips.reduce(0) { $0 + $1.distance },
                          longestKm: trips.map(\.distance).max() ?? 0,
-                         daysRidden: days, rides: trips.count, updated: Date().timeIntervalSince1970)
+                         daysRidden: days, rides: trips.count, updated: Date().timeIntervalSince1970,
+                         streak: Streak.current(trips: TripStore.shared.trips),
+                         bestStreak: YearStats.compute(year: cal.component(.year, from: Date())).bestStreak)
     }
 
     /// Publie mes stats (message retenu). Appelé à la connexion de la roue et à l'ouverture du classement.
@@ -303,6 +308,9 @@ struct LeaderboardView: View {
                                 Text(m.name).font(.headline)
                                 Text("\(m.rides) trajet(s) · \(m.daysRidden) jour(s) · plus longue \(Int(m.longestKm)) km")
                                     .font(.caption2).foregroundStyle(.secondary)
+                                if let st = m.streak, st >= 2 {
+                                    Text("🔥 \(st) jours d'affilée").font(.caption2.bold()).foregroundStyle(Theme.gold)
+                                }
                             }
                             Spacer()
                             Text(String(format: "%.0f km", m.km))
@@ -317,6 +325,12 @@ struct LeaderboardView: View {
                     }
                     if let regular = board.members.max(by: { $0.daysRidden < $1.daysRidden }) {
                         LabeledContent("Le plus régulier", value: "\(regular.name) · \(regular.daysRidden) jours")
+                    }
+                    if let s = board.members.max(by: { ($0.streak ?? 0) < ($1.streak ?? 0) }), (s.streak ?? 0) >= 2 {
+                        LabeledContent("Série en cours 🔥", value: "\(s.name) · \(s.streak ?? 0) jours")
+                    }
+                    if let s = board.members.max(by: { ($0.bestStreak ?? 0) < ($1.bestStreak ?? 0) }), (s.bestStreak ?? 0) >= 2 {
+                        LabeledContent("Plus longue série de l'année", value: "\(s.name) · \(s.bestStreak ?? 0) jours")
                     }
                 }
             }

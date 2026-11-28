@@ -72,6 +72,9 @@ struct SettingsView: View {
                             Button("Oublier", role: .destructive) { ble.forgetWheel(id) }
                         }
                     }
+                    NavigationLink { AccessoriesView() } label: {
+                        Label("Accessoires : radar, bouton guidon, volume, Siri", systemImage: "dot.radiowaves.right")
+                    }
                 } header: {
                     Text("Mes roues")
                 } footer: {

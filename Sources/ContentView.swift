@@ -373,6 +373,8 @@ struct WheelSettingsView: View {
                 NavigationLink { BatteryCellsView() } label: { Label("Cellules de la batterie", systemImage: "battery.100percent") }
                 NavigationLink { BlackBoxListView() } label: { Label("Boîte noire", systemImage: "record.circle") }
                 CertificateButton()
+                ResalePassportButton()
+                NavigationLink { WearView() } label: { Label("Usure (moteur, pneu, roulements)", systemImage: "gearshape.2") }
                 Button { showControlScreen = true } label: { Label("Écran Contrôle (police)", systemImage: "checkmark.shield") }
                 NavigationLink { AppointmentRequestView() } label: { Label("Rendez-vous chez \(Business.name)", systemImage: "calendar.badge.plus") }
             }
@@ -847,6 +849,7 @@ struct AtelierHiddenView: View {
                     NavigationLink { TripHistoryView() } label: { Label("Historique des trajets", systemImage: "map") }
                     NavigationLink { AdvancedSettingsView() } label: { Label("Réglages avancés (montre, alarmes, diagnostic)", systemImage: "gearshape.2") }
                     NavigationLink { ZonesView() } label: { Label("Zones de bridage GPS", systemImage: "mappin.and.ellipse") }
+                    NavigationLink { SpeedCalibrationView() } label: { Label("Calibrage GPS de la vitesse (25 km/h réels)", systemImage: "location.north.line") }
                     NavigationLink { ClientFileListView() } label: { Label("Fiches clients", systemImage: "person.crop.rectangle.stack") }
                     NavigationLink { FleetView() } label: { Label("Roues des clients (suivi à distance)", systemImage: "dot.radiowaves.left.and.right") }
                     NavigationLink { TamperLogView() } label: { Label("Débridages détectés", systemImage: "exclamationmark.shield") }
