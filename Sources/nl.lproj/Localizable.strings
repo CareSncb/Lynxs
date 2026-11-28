@@ -25,6 +25,7 @@
 "Allumé" = "Aan";
 "Ambiance" = "Sfeer";
 "Améliorations et corrections" = "Verbeteringen en correcties";
+"Analyse de tes trajets…" = "Je ritten worden geanalyseerd…";
 "Annonces dans les écouteurs" = "Meldingen in je oortjes";
 "Annonces vocales" = "Gesproken meldingen";
 "Annuler" = "Annuleren";
@@ -35,6 +36,7 @@
 "Armer" = "Inschakelen";
 "Armer l'antivol ?" = "Antidiefstal inschakelen?";
 "Arrêter" = "Stoppen";
+"Arrêts où tu perds le plus de temps" = "Stops waar je het meeste tijd verliest";
 "Associer un client" = "Een klant koppelen";
 "Astuce : note l'heure de début de ta vidéo GoPro pour caler le passage. L'heure de chaque instant du trajet s'affiche ci-dessus." = "Tip: noteer het beginuur van je GoPro-video om het fragment af te stemmen. Het tijdstip van elk moment van de rit staat hierboven.";
 "Atelier" = "Werkplaats";
@@ -72,6 +74,7 @@
 "CO₂ évité" = "Vermeden CO₂";
 "Calcul de l'itinéraire…" = "Route berekenen…";
 "Calcul du temps restant…" = "Resterende tijd berekenen…";
+"Calculé uniquement sur l'iPhone, à partir de tes trajets enregistrés. Plus tu roules sur les mêmes trajets, plus c'est précis." = "Enkel op de iPhone berekend, op basis van je opgenomen ritten. Hoe vaker je dezelfde ritten maakt, hoe nauwkeuriger.";
 "Calibrage GPS" = "GPS-kalibratie";
 "Calibrage GPS de la vitesse (25 km/h réels)" = "GPS-snelheidskalibratie (echte 25 km/u)";
 "Capacité batterie" = "Batterijcapaciteit";
@@ -201,6 +204,8 @@
 "Fait" = "Klaar";
 "Fait klaxonner ta gyroroue." = "Laat je monowiel claxonneren.";
 "Fermer" = "Sluiten";
+"Feux et itinéraires" = "Lichten en routes";
+"Feux rouges et meilleur itinéraire" = "Verkeerslichten en beste route";
 "Fiche diagnostic" = "Diagnosefiche";
 "Fiche diagnostic de la roue connectée" = "Diagnosefiche van het verbonden wiel";
 "Fiches clients" = "Klantenfiches";
@@ -219,6 +224,7 @@
 "Historique des trajets" = "Rittengeschiedenis";
 "IBAN pour les paiements" = "IBAN voor betalingen";
 "Icône" = "Pictogram";
+"Il faut au moins 3 trajets avec GPS sur les mêmes rues pour repérer les feux et comparer les itinéraires." = "Er zijn minstens 3 ritten met gps op dezelfde straten nodig om lichten te herkennen en routes te vergelijken.";
 "Images à partager" = "Afbeeldingen om te delen";
 "InMotion : seule la P6 est gérée. La P6 ne communique pas sa limite actuelle : règle ta « Limite normale » ci-dessous avant le premier bridage pour pouvoir débrider ensuite." = "InMotion: alleen de P6 wordt ondersteund. De P6 geeft zijn huidige limiet niet door: stel hieronder je « Normale limiet » in vóór de eerste begrenzing om daarna te kunnen ontgrendelen.";
 "Incident" = "Incident";
@@ -336,6 +342,7 @@
 "Phare éteint" = "Koplamp uit";
 "Pièce ou prestation" = "Onderdeel of dienst";
 "Plus forte chute / cellule" = "Grootste val / cel";
+"Plus le point est gros, plus l'attente est longue. Rouge : tu y perds plus de 30 s en moyenne à chaque passage." = "Hoe groter de stip, hoe langer het wachten. Rood: je verliest er gemiddeld meer dan 30 s per passage.";
 "Plus longue sortie" = "Langste rit";
 "Plus longue série" = "Langste reeks";
 "Plus tu roules vite, plus les annonces vocales sont fortes pour couvrir le vent (le volume n'est jamais baissé)." = "Hoe sneller je rijdt, hoe luider de gesproken meldingen om de wind te overstemmen (het volume wordt nooit verlaagd).";
@@ -501,6 +508,7 @@
 "iPhone de l'atelier" = "iPhone van de werkplaats";
 "incident" = "incident";
 "km/h" = "km/u";
+"le plus rapide" = "de snelste";
 "trophées débloqués" = "trofeeën ontgrendeld";
 "« Dis Siri, allume le phare avec LynxDash »" = "« Hé Siri, allume le phare avec LynxDash »";
 "« Dis Siri, batterie de la roue avec LynxDash »" = "« Hé Siri, batterie de la roue avec LynxDash »";

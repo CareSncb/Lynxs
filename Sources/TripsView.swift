@@ -49,6 +49,9 @@ struct TripsView: View {
                     NavigationLink { HazardMapView() } label: {
                         Label("Dangers signalés", systemImage: "exclamationmark.triangle.fill")
                     }
+                    NavigationLink { StopLearningView() } label: {
+                        Label("Feux rouges et meilleur itinéraire", systemImage: "light.beacon.max.fill")
+                    }
                     NavigationLink { TrophiesView() } label: {
                         Label("Trophées", systemImage: "trophy")
                     }

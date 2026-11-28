@@ -25,6 +25,7 @@
 "Allumé" = "On";
 "Ambiance" = "Ambience";
 "Améliorations et corrections" = "Improvements and fixes";
+"Analyse de tes trajets…" = "Analysing your rides…";
 "Annonces dans les écouteurs" = "Announcements in your earphones";
 "Annonces vocales" = "Voice announcements";
 "Annuler" = "Cancel";
@@ -35,6 +36,7 @@
 "Armer" = "Arm";
 "Armer l'antivol ?" = "Arm the anti-theft?";
 "Arrêter" = "Stop";
+"Arrêts où tu perds le plus de temps" = "Stops where you lose the most time";
 "Associer un client" = "Pair a customer";
 "Astuce : note l'heure de début de ta vidéo GoPro pour caler le passage. L'heure de chaque instant du trajet s'affiche ci-dessus." = "Tip: note the start time of your GoPro video to line up the section. The time of each moment of the ride is shown above.";
 "Atelier" = "Workshop";
@@ -72,6 +74,7 @@
 "CO₂ évité" = "CO₂ avoided";
 "Calcul de l'itinéraire…" = "Calculating the route…";
 "Calcul du temps restant…" = "Calculating time remaining…";
+"Calculé uniquement sur l'iPhone, à partir de tes trajets enregistrés. Plus tu roules sur les mêmes trajets, plus c'est précis." = "Calculated only on the iPhone from your recorded rides. The more you ride the same routes, the more accurate it gets.";
 "Calibrage GPS" = "GPS calibration";
 "Calibrage GPS de la vitesse (25 km/h réels)" = "GPS speed calibration (true 25 km/h)";
 "Capacité batterie" = "Battery capacity";
@@ -201,6 +204,8 @@
 "Fait" = "Done";
 "Fait klaxonner ta gyroroue." = "Makes your wheel honk.";
 "Fermer" = "Close";
+"Feux et itinéraires" = "Lights and routes";
+"Feux rouges et meilleur itinéraire" = "Traffic lights and best route";
 "Fiche diagnostic" = "Diagnostic report";
 "Fiche diagnostic de la roue connectée" = "Diagnostic report for the connected wheel";
 "Fiches clients" = "Customer files";
@@ -219,6 +224,7 @@
 "Historique des trajets" = "Ride history";
 "IBAN pour les paiements" = "IBAN for payments";
 "Icône" = "Icon";
+"Il faut au moins 3 trajets avec GPS sur les mêmes rues pour repérer les feux et comparer les itinéraires." = "At least 3 GPS rides on the same streets are needed to spot lights and compare routes.";
 "Images à partager" = "Images to share";
 "InMotion : seule la P6 est gérée. La P6 ne communique pas sa limite actuelle : règle ta « Limite normale » ci-dessous avant le premier bridage pour pouvoir débrider ensuite." = "InMotion: only the P6 is supported. The P6 doesn't report its current limit: set your « Normal limit » below before the first limiting so you can unlock afterwards.";
 "Incident" = "Incident";
@@ -336,6 +342,7 @@
 "Phare éteint" = "Headlight off";
 "Pièce ou prestation" = "Part or service";
 "Plus forte chute / cellule" = "Largest drop / cell";
+"Plus le point est gros, plus l'attente est longue. Rouge : tu y perds plus de 30 s en moyenne à chaque passage." = "The bigger the dot, the longer the wait. Red: you lose more than 30 s on average each time you pass.";
 "Plus longue sortie" = "Longest ride";
 "Plus longue série" = "Longest streak";
 "Plus tu roules vite, plus les annonces vocales sont fortes pour couvrir le vent (le volume n'est jamais baissé)." = "The faster you ride, the louder the voice announcements to cover the wind (volume is never lowered).";
@@ -501,6 +508,7 @@
 "iPhone de l'atelier" = "Workshop iPhone";
 "incident" = "incident";
 "km/h" = "km/h";
+"le plus rapide" = "fastest";
 "trophées débloqués" = "trophies unlocked";
 "« Dis Siri, allume le phare avec LynxDash »" = "« Hey Siri, allume le phare avec LynxDash »";
 "« Dis Siri, batterie de la roue avec LynxDash »" = "« Hey Siri, batterie de la roue avec LynxDash »";
