@@ -477,6 +477,8 @@ struct RiderExtrasView: View {
     @ObservedObject private var tire = TirePressure.shared
     @AppStorage("offPeakReminder") private var offPeak = true
     @AppStorage("offPeakStart") private var offPeakStart = 22
+    @AppStorage("tunnelLight") private var tunnel = true
+    @AppStorage("groupGap") private var groupGap = 400.0
     @State private var inflated = false
 
     var body: some View {
@@ -511,6 +513,15 @@ struct RiderExtrasView: View {
                 Text("Pression des pneus")
             } footer: {
                 Text("Un pneu perd environ 0,1 bar quand la température baisse de 10 °C. L'appli te prévient quand l'écart devient important.")
+            }
+            Section {
+                Toggle("Phare automatique en tunnel", isOn: $tunnel)
+                VStack(alignment: .leading) {
+                    Text("Sortie de groupe : prévenir au-delà de \(Int(groupGap)) m d'écart")
+                    Slider(value: $groupGap, in: 200...1000, step: 50)
+                }
+            } footer: {
+                Text("Tunnel : en journée, si le GPS décroche d'un coup en roulant, le phare s'allume, puis s'éteint 5 s après la sortie. Groupe : pendant une sortie de groupe en direct, celui de devant entend « Karim est à 400 m derrière, ralentis » et celui qui décroche entend la direction prise par le groupe.")
             }
             Section {
                 Toggle("Rappel de charge en heures creuses", isOn: $offPeak)

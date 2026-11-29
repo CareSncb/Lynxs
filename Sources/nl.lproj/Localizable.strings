@@ -213,6 +213,7 @@
 "Demandes de rendez-vous" = "Afspraakaanvragen";
 "Depuis" = "Sinds";
 "Dernier appui" = "Laatste druk";
+"Dernier message" = "Laatste bericht";
 "Dernière roue volée croisée" = "Laatst gekruiste gestolen wiel";
 "Dernière vérification" = "Laatste controle";
 "Devis et factures" = "Offertes en facturen";
@@ -238,6 +239,7 @@
 "Déconnecter" = "Verbreken";
 "Défi collectif" = "Gezamenlijke uitdaging";
 "Défi réussi ! 🎉" = "Uitdaging gehaald! 🎉";
+"Définis d'abord ta maison dans « Retour à la maison »" = "Stel eerst je huis in bij « Terug naar huis »";
 "Démarre ou arrête le partage de position en direct." = "Start of stopt het live delen van je locatie.";
 "Démarrer le test (60 s)" = "Test starten (60 s)";
 "Démarrer un trajet maintenant" = "Nu een rit starten";
@@ -492,6 +494,7 @@
 "Phare" = "Koplamp";
 "Phare : allumé 10 min avant le coucher du soleil, éteint après le lever (calculé selon ta position). Un réglage manuel est respecté jusqu'au prochain changement jour/nuit." = "Koplamp: aan 10 min vóór zonsondergang, uit na zonsopgang (berekend volgens je locatie). Een handmatige instelling blijft gelden tot de volgende dag/nacht-wissel.";
 "Phare automatique (coucher du soleil)" = "Automatische koplamp (zonsondergang)";
+"Phare automatique en tunnel" = "Automatische koplamp in tunnels";
 "Phare éteint" = "Koplamp uit";
 "Pièce ou prestation" = "Onderdeel of dienst";
 "Place-toi à la distance voulue (5 à 10 m) et regarde le signal actuel : règle le seuil juste au-dessus." = "Ga op de gewenste afstand staan (5 à 10 m) en kijk naar het signaal: stel de drempel net erboven in.";
@@ -519,6 +522,7 @@
 "Promo" = "Promo";
 "Prénom et nom" = "Voor- en achternaam";
 "Préparer la demande" = "Aanvraag voorbereiden";
+"Prévenir quand je rentre" = "Verwittigen als ik naar huis kom";
 "Prévenir si je ne peux pas rentrer" = "Waarschuwen als ik niet thuis geraak";
 "Prévenir si la charge est lourde" = "Waarschuwen bij zware last";
 "Prêts de roue" = "Uitleningen van wielen";
@@ -529,6 +533,7 @@
 "Pédales souples sous la pluie (à l'arrêt)" = "Zachte pedalen bij regen (bij stilstand)";
 "Pédales sur route lisse" = "Pedalen op glad wegdek";
 "Quand" = "Wanneer";
+"Quand l'appli voit que tu te rapproches de la maison (au moins 400 m en 3 minutes, à plus d'1 km), elle envoie l'heure d'arrivée à ton proche par l'appli gratuite ntfy, puis une mise à jour en cas de retard de plus de 5 min, et « bien arrivé » à la fin. Ton proche s'abonne au sujet dans ntfy." = "Als de app ziet dat je dichter bij huis komt (minstens 400 m in 3 minuten, op meer dan 1 km), stuurt ze je aankomsttijd naar je naaste via de gratis app ntfy, daarna een update bij meer dan 5 min vertraging, en « goed aangekomen » op het einde. Je naaste abonneert zich op het onderwerp in ntfy.";
 "Quand le radar détecte de la pluie à ta position : annonce, alarmes avancées de 8 points, et pédales souples au prochain arrêt (jamais en roulant). Fin après 30 min sans pluie." = "Als de radar regen op je positie ziet: melding, alarmen 8 punten vroeger en zachte pedalen bij de volgende stop (nooit tijdens het rijden). Stopt na 30 min zonder regen.";
 "Quand tu gares la roue loin de chez toi, l'appli calcule le trajet du retour et le compare à l'autonomie restante (avec 15 % de marge). Si ça ne suffit pas : notification et annonce vocale pour recharger avant de repartir." = "Als je het wiel ver van huis parkeert, berekent de app de terugweg en vergelijkt die met het resterende bereik (met 15 % marge). Is dat niet genoeg: melding en gesproken waarschuwing om eerst te laden.";
 "Quand tu gares la roue à la maison le soir avec moins de 70 %, rappel à l'heure des heures creuses (tarif bi-horaire). Le week-end, c'est heures creuses toute la journée. Définis ta maison dans « Retour à la maison »." = "Als je het wiel 's avonds thuis parkeert met minder dan 70 %, herinnering bij het begin van de daluren (tweevoudig tarief). In het weekend is het de hele dag daltarief. Stel je huis in bij « Terug naar huis ».";
@@ -636,6 +641,7 @@
 "Suivi par l'atelier" = "Opvolging door de werkplaats";
 "Sujet ntfy" = "ntfy-onderwerp";
 "Sujet ntfy (envoi automatique)" = "ntfy-onderwerp (automatisch verzenden)";
+"Sujet ntfy du proche (vide = contact d'urgence)" = "ntfy-onderwerp van je naaste (leeg = noodcontact)";
 "Supprimer" = "Verwijderen";
 "Supprimer le code personnel" = "Persoonlijke code verwijderen";
 "Sur la P6, seuls la limite de vitesse et la télémétrie sont confirmés. Les autres réglages de l'appli InMotion (phares, son, pédales, verrouillage…) arriveront après une capture Bluetooth de l'appli officielle." = "Op de P6 zijn enkel de snelheidslimiet en de telemetrie bevestigd. De andere instellingen van de InMotion-app (lichten, geluid, pedalen, vergrendeling…) volgen na een Bluetooth-opname van de officiële app.";
@@ -668,6 +674,7 @@
 "Ton iPhone écoute les roues allumées autour de toi. Si l'une d'elles a été déclarée volée, sa position est envoyée à son propriétaire, chiffrée et sans ton nom. Tu ne vois rien, et ça consomme très peu de batterie." = "Je iPhone luistert naar ingeschakelde wielen rondom je. Als er een als gestolen is gemeld, wordt de positie versleuteld en zonder je naam naar de eigenaar gestuurd. Je merkt er niets van en het verbruikt heel weinig batterij.";
 "Ton prénom" = "Je voornaam";
 "Ton prénom (affiché sur la carte)" = "Je voornaam (getoond op de kaart)";
+"Ton prénom (dans le message)" = "Je voornaam (in het bericht)";
 "Total HTVA" = "Totaal excl. btw";
 "Total TVAC" = "Totaal incl. btw";
 "Touche la carte pour placer une zone. En y entrant, la roue est bridée à 25 km/h au prochain arrêt. En sortant, elle retrouve sa limite habituelle au prochain arrêt." = "Tik op de kaart om een zone te plaatsen. Bij het binnenrijden wordt het wiel bij de volgende stop begrensd op 25 km/u. Bij het buitenrijden krijgt het bij de volgende stop zijn gewone limiet terug.";
@@ -690,6 +697,7 @@
 "Travaux réalisés" = "Uitgevoerde werken";
 "Trophées" = "Trofeeën";
 "Tu recevras une notification le jour venu, et le client apparaîtra dans « Relances clients »." = "Je krijgt een melding op de dag zelf, en de klant verschijnt bij « Klantherinneringen ».";
+"Tunnel : en journée, si le GPS décroche d'un coup en roulant, le phare s'allume, puis s'éteint 5 s après la sortie. Groupe : pendant une sortie de groupe en direct, celui de devant entend « Karim est à 400 m derrière, ralentis » et celui qui décroche entend la direction prise par le groupe." = "Tunnel: overdag gaat de koplamp aan als de gps plots wegvalt tijdens het rijden, en 5 s na de uitgang weer uit. Groep: tijdens een live groepsrit hoort de voorste « Karim is 400 m achter, vertraag » en hoort wie achterop raakt welke richting de groep uitgaat.";
 "Télécharger la nouvelle version (.ipa)" = "Nieuwe versie downloaden (.ipa)";
 "Télécharger le journal de la roue" = "Logboek van het wiel downloaden";
 "Télécommande « À l'écoute »" = "Afstandsbediening « Speelt nu »";
@@ -746,6 +754,8 @@
 "« Dis Siri, batterie de la roue avec LynxDash »" = "« Hé Siri, batterie de la roue avec LynxDash »";
 "« Dis Siri, klaxonne avec LynxDash »" = "« Hé Siri, klaxonne avec LynxDash »";
 "« Dis Siri, signale un danger avec LynxDash »" = "« Hé Siri, signale un danger avec LynxDash »";
+"« Je rentre »" = "« Ik kom naar huis »";
+"« Je rentre » : prévenir un proche" = "« Ik kom naar huis »: iemand verwittigen";
 "« Partager dès que je roule » : le partage démarre tout seul quand la roue dépasse 3 km/h, et s'arrête tout seul 1 minute après la déconnexion de la roue. Le lien reste le même d'un trajet à l'autre : envoie-le une fois à ta femme et garde-le en favori. Elle voit ta position, ton tracé, ta vitesse et ta batterie, mises à jour toutes les 5 secondes, uniquement quand le partage est actif." = "« Delen zodra ik rijd »: het delen start vanzelf als het wiel sneller gaat dan 3 km/u en stopt vanzelf 1 minuut nadat het wiel de verbinding verbreekt. De link blijft dezelfde van rit tot rit: stuur hem één keer door en bewaar hem als favoriet. Je ziet locatie, spoor, snelheid en batterij, elke 5 seconden bijgewerkt, alleen wanneer het delen actief is.";
 "À prévoir" = "Mee te nemen";
 "À surveiller" = "Op te volgen";

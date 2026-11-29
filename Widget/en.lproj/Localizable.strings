@@ -213,6 +213,7 @@
 "Demandes de rendez-vous" = "Appointment requests";
 "Depuis" = "Since";
 "Dernier appui" = "Last press";
+"Dernier message" = "Last message";
 "Dernière roue volée croisée" = "Last stolen wheel passed";
 "Dernière vérification" = "Last check";
 "Devis et factures" = "Quotes and invoices";
@@ -238,6 +239,7 @@
 "Déconnecter" = "Disconnect";
 "Défi collectif" = "Group challenge";
 "Défi réussi ! 🎉" = "Challenge completed! 🎉";
+"Définis d'abord ta maison dans « Retour à la maison »" = "First set your home in « Back home »";
 "Démarre ou arrête le partage de position en direct." = "Starts or stops live location sharing.";
 "Démarrer le test (60 s)" = "Start the test (60 s)";
 "Démarrer un trajet maintenant" = "Start a ride now";
@@ -492,6 +494,7 @@
 "Phare" = "Headlight";
 "Phare : allumé 10 min avant le coucher du soleil, éteint après le lever (calculé selon ta position). Un réglage manuel est respecté jusqu'au prochain changement jour/nuit." = "Headlight: on 10 min before sunset, off after sunrise (calculated from your location). A manual setting is kept until the next day/night change.";
 "Phare automatique (coucher du soleil)" = "Automatic headlight (sunset)";
+"Phare automatique en tunnel" = "Automatic headlight in tunnels";
 "Phare éteint" = "Headlight off";
 "Pièce ou prestation" = "Part or service";
 "Place-toi à la distance voulue (5 à 10 m) et regarde le signal actuel : règle le seuil juste au-dessus." = "Stand at the desired distance (5 to 10 m) and check the current signal: set the threshold just above it.";
@@ -519,6 +522,7 @@
 "Promo" = "Deal";
 "Prénom et nom" = "First and last name";
 "Préparer la demande" = "Prepare the request";
+"Prévenir quand je rentre" = "Notify when I'm heading home";
 "Prévenir si je ne peux pas rentrer" = "Warn me if I can't get home";
 "Prévenir si la charge est lourde" = "Warn if the load is heavy";
 "Prêts de roue" = "Wheel loans";
@@ -529,6 +533,7 @@
 "Pédales souples sous la pluie (à l'arrêt)" = "Soft pedals in the rain (when stopped)";
 "Pédales sur route lisse" = "Pedals on smooth roads";
 "Quand" = "When";
+"Quand l'appli voit que tu te rapproches de la maison (au moins 400 m en 3 minutes, à plus d'1 km), elle envoie l'heure d'arrivée à ton proche par l'appli gratuite ntfy, puis une mise à jour en cas de retard de plus de 5 min, et « bien arrivé » à la fin. Ton proche s'abonne au sujet dans ntfy." = "When the app sees you getting closer to home (at least 400 m in 3 minutes, more than 1 km away), it sends your arrival time to your loved one via the free ntfy app, then an update if you're more than 5 min late, and « arrived safely » at the end. Your loved one subscribes to the topic in ntfy.";
 "Quand le radar détecte de la pluie à ta position : annonce, alarmes avancées de 8 points, et pédales souples au prochain arrêt (jamais en roulant). Fin après 30 min sans pluie." = "When the radar detects rain at your position: announcement, alarms 8 points earlier, and soft pedals at the next stop (never while riding). Ends after 30 min without rain.";
 "Quand tu gares la roue loin de chez toi, l'appli calcule le trajet du retour et le compare à l'autonomie restante (avec 15 % de marge). Si ça ne suffit pas : notification et annonce vocale pour recharger avant de repartir." = "When you park the wheel far from home, the app calculates the way back and compares it with the remaining range (with a 15 % margin). If it's not enough: a notification and voice warning to charge before leaving.";
 "Quand tu gares la roue à la maison le soir avec moins de 70 %, rappel à l'heure des heures creuses (tarif bi-horaire). Le week-end, c'est heures creuses toute la journée. Définis ta maison dans « Retour à la maison »." = "When you park the wheel at home in the evening with less than 70 %, a reminder at the start of off-peak hours (dual tariff). At weekends it's off-peak all day. Set your home in « Back home ».";
@@ -636,6 +641,7 @@
 "Suivi par l'atelier" = "Workshop tracking";
 "Sujet ntfy" = "ntfy topic";
 "Sujet ntfy (envoi automatique)" = "ntfy topic (automatic sending)";
+"Sujet ntfy du proche (vide = contact d'urgence)" = "Loved one's ntfy topic (empty = emergency contact)";
 "Supprimer" = "Delete";
 "Supprimer le code personnel" = "Remove the personal code";
 "Sur la P6, seuls la limite de vitesse et la télémétrie sont confirmés. Les autres réglages de l'appli InMotion (phares, son, pédales, verrouillage…) arriveront après une capture Bluetooth de l'appli officielle." = "On the P6, only the speed limit and telemetry are confirmed. The InMotion app's other settings (lights, sound, pedals, lock…) will come after a Bluetooth capture of the official app.";
@@ -668,6 +674,7 @@
 "Ton iPhone écoute les roues allumées autour de toi. Si l'une d'elles a été déclarée volée, sa position est envoyée à son propriétaire, chiffrée et sans ton nom. Tu ne vois rien, et ça consomme très peu de batterie." = "Your iPhone listens for powered-on wheels around you. If one has been reported stolen, its position is sent to the owner, encrypted and without your name. You see nothing, and it uses very little battery.";
 "Ton prénom" = "Your first name";
 "Ton prénom (affiché sur la carte)" = "Your first name (shown on the map)";
+"Ton prénom (dans le message)" = "Your first name (in the message)";
 "Total HTVA" = "Total excl. VAT";
 "Total TVAC" = "Total incl. VAT";
 "Touche la carte pour placer une zone. En y entrant, la roue est bridée à 25 km/h au prochain arrêt. En sortant, elle retrouve sa limite habituelle au prochain arrêt." = "Tap the map to place a zone. When you enter it, the wheel is limited to 25 km/h at the next stop. When you leave, it gets its usual limit back at the next stop.";
@@ -690,6 +697,7 @@
 "Travaux réalisés" = "Work done";
 "Trophées" = "Trophies";
 "Tu recevras une notification le jour venu, et le client apparaîtra dans « Relances clients »." = "You'll get a notification on the day, and the customer will appear in « Customer reminders ».";
+"Tunnel : en journée, si le GPS décroche d'un coup en roulant, le phare s'allume, puis s'éteint 5 s après la sortie. Groupe : pendant une sortie de groupe en direct, celui de devant entend « Karim est à 400 m derrière, ralentis » et celui qui décroche entend la direction prise par le groupe." = "Tunnel: in daytime, if the GPS suddenly drops while riding, the headlight turns on, then off 5 s after the exit. Group: during a live group ride, the rider in front hears « Karim is 400 m behind, slow down » and whoever falls behind hears which direction the group took.";
 "Télécharger la nouvelle version (.ipa)" = "Download the new version (.ipa)";
 "Télécharger le journal de la roue" = "Download the wheel's log";
 "Télécommande « À l'écoute »" = "« Now Playing » remote";
@@ -746,6 +754,8 @@
 "« Dis Siri, batterie de la roue avec LynxDash »" = "« Hey Siri, batterie de la roue avec LynxDash »";
 "« Dis Siri, klaxonne avec LynxDash »" = "« Hey Siri, klaxonne avec LynxDash »";
 "« Dis Siri, signale un danger avec LynxDash »" = "« Hey Siri, signale un danger avec LynxDash »";
+"« Je rentre »" = "« Heading home »";
+"« Je rentre » : prévenir un proche" = "« Heading home »: notify someone";
 "« Partager dès que je roule » : le partage démarre tout seul quand la roue dépasse 3 km/h, et s'arrête tout seul 1 minute après la déconnexion de la roue. Le lien reste le même d'un trajet à l'autre : envoie-le une fois à ta femme et garde-le en favori. Elle voit ta position, ton tracé, ta vitesse et ta batterie, mises à jour toutes les 5 secondes, uniquement quand le partage est actif." = "« Share as soon as I ride »: sharing starts on its own when the wheel goes above 3 km/h, and stops on its own 1 minute after the wheel disconnects. The link stays the same from ride to ride: send it once and keep it as a favorite. It shows your location, track, speed and battery, updated every 5 seconds, only while sharing is on.";
 "À prévoir" = "To bring";
 "À surveiller" = "Keep an eye on";

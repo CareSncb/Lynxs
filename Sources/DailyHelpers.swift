@@ -257,6 +257,7 @@ struct ReturnHomeView: View {
                 .disabled(address.isEmpty)
                 if let message { Text(message).font(.caption).foregroundStyle(.secondary) }
                 if let c = r.lastCheck { LabeledContent("Dernière vérification", value: c) }
+                NavigationLink { HeadingHomeView() } label: { Label("« Je rentre » : prévenir un proche", systemImage: "message.badge.fill") }
             } footer: {
                 Text("Quand tu gares la roue loin de chez toi, l'appli calcule le trajet du retour et le compare à l'autonomie restante (avec 15 % de marge). Si ça ne suffit pas : notification et annonce vocale pour recharger avant de repartir.")
             }

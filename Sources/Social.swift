@@ -216,6 +216,7 @@ final class GroupRide: ObservableObject {
             }
             DispatchQueue.main.async {
                 self.members = latest.values.sorted { $0.name < $1.name }
+                GroupStretch.shared.evaluate(self.members)
                 self.status = error != nil ? "Pas de réseau" : "\(self.members.count) ami(s) visible(s)"
             }
         }.resume()
