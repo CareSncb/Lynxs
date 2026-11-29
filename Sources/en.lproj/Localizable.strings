@@ -1,6 +1,7 @@
 "% vs référence" = "% vs baseline";
 "0 s = moment de l'incident. Les valeurs négatives sont avant, les positives après." = "0 s = moment of the incident. Negative values are before, positive values after.";
 "3 h" = "3 h";
+"A puis B" = "A then B";
 "Accepter et partager" = "Accept and share";
 "Accessoires" = "Accessories";
 "Accessoires : radar, bouton guidon, volume, Siri" = "Accessories: radar, handlebar button, volume, Siri";
@@ -31,6 +32,7 @@
 "Ambiance" = "Ambience";
 "Améliorations et corrections" = "Improvements and fixes";
 "Analyse de tes trajets…" = "Analysing your rides…";
+"Ancienne commande texte" = "Old text command";
 "Annonces dans les écouteurs" = "Announcements in your earphones";
 "Annonces vocales" = "Voice announcements";
 "Annuler" = "Cancel";
@@ -55,6 +57,7 @@
 "Aucune demande. Les clients envoient leur demande depuis LynxDash (Réglages de la roue › Rendez-vous) ; ouvre le lien reçu pour l'ajouter ici." = "No requests. Customers send their request from LynxDash (Wheel settings › Appointment); open the link you receive to add it here.";
 "Aucune news pour l'instant. Tire vers le bas pour actualiser." = "No news yet. Pull down to refresh.";
 "Aucune roue enregistrée" = "No saved wheels";
+"Automatique" = "Automatic";
 "Autoriser la position" = "Allow location";
 "Autoriser les notifications" = "Allow notifications";
 "Batterie" = "Battery";
@@ -118,6 +121,8 @@
 "Code incorrect" = "Wrong code";
 "Code personnel (facultatif)" = "Personal code (optional)";
 "Codes de débridage" = "Unlock codes";
+"Commande A" = "Command A";
+"Commande B" = "Command B";
 "Commandes" = "Controls";
 "Commandes Siri" = "Siri commands";
 "Compteur" = "Odometer";
@@ -125,6 +130,7 @@
 "Confirmer" = "Confirm";
 "Connecte la roue de prêt pour démarrer ou clôturer un prêt." = "Connect the loan wheel to start or close a loan.";
 "Connecte la roue du client pour créer une fiche." = "Connect the customer's wheel to create a report.";
+"Connecte la roue pour tester." = "Connect the wheel to test.";
 "Connecte la roue pour voir son entretien." = "Connect the wheel to see its maintenance.";
 "Connecte ta roue pour comparer avec ta batterie actuelle." = "Connect your wheel to compare with your current battery.";
 "Connecte ta roue pour joindre son diagnostic automatiquement" = "Connect your wheel to attach its diagnostics automatically";
@@ -207,6 +213,7 @@
 "Exporter en CSV" = "Export as CSV";
 "Facturation" = "Billing";
 "Facultatif, modifiable plus tard dans Réglages." = "Optional, you can change it later in Settings.";
+"Faire biper la roue" = "Make the wheel beep";
 "Fais quelques trajets de plus de 500 m pour obtenir ton score de conduite." = "Do a few rides longer than 500 m to get your riding score.";
 "Fais quelques trajets pour que l'appli connaisse ta consommation." = "Do a few rides so the app learns your consumption.";
 "Fait" = "Done";
@@ -258,6 +265,7 @@
 "La roue doit rester connectée à l'iPhone pendant la charge. L'alerte température prévient aussi quand la température monte vite." = "The wheel must stay connected to the iPhone while charging. The temperature alert also warns when the temperature rises quickly.";
 "Lancer" = "Start";
 "Lancer un défi collectif pour ce mois" = "Start a group challenge for this month";
+"Le choix est enregistré pour cette roue et utilisé par le klaxon, la montre, Siri et le bouton guidon." = "The choice is saved for this wheel and used by the horn, the watch, Siri and the handlebar button.";
 "Le client scanne ce QR code avec l'appareil photo de son iPhone (ou ouvre le lien), puis accepte. Son appli envoie ensuite l'état de sa roue, chiffré : seul cet iPhone peut le lire." = "The customer scans this QR code with their iPhone camera (or opens the link), then accepts. Their app then sends the wheel's status, encrypted: only this iPhone can read it.";
 "Le compteur et la batterie sont relevés au départ. Au retour, reconnecte la roue : l'appli calcule les km parcourus et relève les erreurs enregistrées par la roue pendant le prêt." = "Odometer and battery are noted at departure. On return, reconnect the wheel: the app calculates the km ridden and lists the errors the wheel logged during the loan.";
 "Le dernier test de batterie sera ajouté à la fiche" = "The latest battery test will be added to the report";
@@ -269,6 +277,7 @@
 "Le score tient compte des accélérations et freinages brusques, du temps passé près de la limite de puissance (PWM) et des dépassements de vitesse, rapportés à la durée du trajet." = "The score accounts for harsh acceleration and braking, time spent near the power limit (PWM) and speeding, relative to ride duration.";
 "Le total des kilomètres de tous les membres ce mois-ci." = "Total kilometers of all members this month.";
 "Leaperkim/Nosfet, Begode et Kingsong sont reconnues automatiquement. Déconnecte d'abord toute autre appli, comme EUC World." = "Leaperkim/Nosfet, Begode and Kingsong are recognized automatically. First disconnect any other app, such as EUC World.";
+"Les deux à la suite" = "Both in a row";
 "Les infos de la roue (batterie, firmware, erreurs) seront jointes" = "The wheel's info (battery, firmware, errors) will be attached";
 "Les news sont vérifiées à l'ouverture, toutes les 30 minutes quand une roue est connectée, et quelques fois par heure en arrière-plan quand iOS le permet." = "News is checked when the app opens, every 30 minutes while a wheel is connected, and a few times an hour in the background when iOS allows it.";
 "Les réglages et fichiers de la sauvegarde remplacent ceux de cet iPhone." = "The backup's settings and files replace those on this iPhone.";
@@ -294,6 +303,7 @@
 "Mode autorisé sur la voie publique en Belgique (engin de déplacement motorisé)" = "Mode allowed on public roads in Belgium (personal light electric vehicle)";
 "Modifier le défi" = "Edit the challenge";
 "Modèle" = "Model";
+"Modèle (firmware)" = "Model (firmware)";
 "Modèle, kilométrage, batterie, cellules, erreurs et débridages détectés, chiffrés. Jamais ta position." = "Model, mileage, battery, cells, errors and detected unlocks, encrypted. Never your location.";
 "Motif" = "Reason";
 "Ne pas toucher" = "Don't change";
@@ -315,6 +325,7 @@
 "Nouveau modèle" = "New model";
 "Nouveau prêt" = "New loan";
 "Nouveautés" = "What's new";
+"Nouvelle commande (Lynx, Sherman S, Patton…)" = "New command (Lynx, Sherman S, Patton…)";
 "Nouvelle facture" = "New invoice";
 "Nouvelle prise" = "New outlet";
 "Nouvelle version disponible" = "New version available";
@@ -441,6 +452,7 @@
 "Sauvegarde" = "Backup";
 "Score de conduite" = "Riding score";
 "Score moyen" = "Average score";
+"Selon le modèle de la roue" = "Based on the wheel model";
 "Session en cours" = "Current session";
 "Signaler un danger ici" = "Report a hazard here";
 "Siri : « Appliquer un profil de conduite » dans Raccourcis, ou bouton Action › Raccourci › LynxDash." = "Siri: « Apply a riding profile » in Shortcuts, or Action button › Shortcut › LynxDash.";
@@ -469,8 +481,10 @@
 "Tension mini en charge" = "Min voltage under load";
 "Tes amis entrent le même code (ex. gyro-bxl-7421). Seuls ton prénom et tes kilomètres du mois sont partagés, chiffrés avec le code du club." = "Your friends enter the same code (e.g. gyro-bxl-7421). Only your first name and this month's kilometers are shared, encrypted with the club code.";
 "Test de batterie" = "Battery test";
+"Test du klaxon" = "Horn test";
 "Tester" = "Test";
 "Tester la connexion" = "Test the connection";
+"Tester le klaxon de la roue" = "Test the wheel horn";
 "Tester les bips" = "Test the beeps";
 "Toi" = "You";
 "Ton année" = "Your year";
@@ -482,6 +496,7 @@
 "Total TVAC" = "Total incl. VAT";
 "Touche la carte pour placer une zone. En y entrant, la roue est bridée à 25 km/h au prochain arrêt. En sortant, elle retrouve sa limite habituelle au prochain arrêt." = "Tap the map to place a zone. When you enter it, the wheel is limited to 25 km/h at the next stop. When you leave, it gets its usual limit back at the next stop.";
 "Touche pour voir les nouveautés" = "Tap to see what's new";
+"Touche ▶ pour essayer, puis choisis celle qui bipe" = "Tap ▶ to try, then pick the one that beeps";
 "Toucher deux fois pour quitter" = "Tap twice to quit";
 "Tout" = "All";
 "Tout marquer comme lu" = "Mark all as read";

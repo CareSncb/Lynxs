@@ -445,8 +445,13 @@ final class BLEManager: NSObject, ObservableObject {
 
     /// Fait biper la roue. Renvoie false si la marque ne le permet pas.
     @discardableResult
-    func wheelHorn() -> Bool {
+    func wheelHorn(variant: String? = nil) -> Bool {
         guard state == .connected, let p = proto else { return false }
+        if let vd = p as? VeteranDecoder {
+            let v = variant ?? UserDefaults.standard.string(forKey: "hornVariant.\(connectedName ?? "")") ?? "auto"
+            send(vd.hornCommands(variant: v))
+            return true
+        }
         let cmds = p.hornCommands()
         guard !cmds.isEmpty else { return false }
         send(cmds)

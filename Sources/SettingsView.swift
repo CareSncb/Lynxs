@@ -131,6 +131,7 @@ struct SettingsView: View {
                         Text("Roue seulement").tag("wheel")
                         Text("Téléphone seulement").tag("phone")
                     }
+                    NavigationLink { HornTestView() } label: { Label("Tester le klaxon de la roue", systemImage: "speaker.wave.2") }
                     Toggle("Son moteur virtuel", isOn: $engineSound)
                     if engineSound {
                         Picker("Style", selection: $engineStyle) {

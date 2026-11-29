@@ -1,6 +1,7 @@
 "% vs référence" = "% t.o.v. referentie";
 "0 s = moment de l'incident. Les valeurs négatives sont avant, les positives après." = "0 s = moment van het incident. Negatieve waarden zijn ervoor, positieve erna.";
 "3 h" = "3 u";
+"A puis B" = "A en dan B";
 "Accepter et partager" = "Accepteren en delen";
 "Accessoires" = "Accessoires";
 "Accessoires : radar, bouton guidon, volume, Siri" = "Accessoires: radar, stuurknop, volume, Siri";
@@ -31,6 +32,7 @@
 "Ambiance" = "Sfeer";
 "Améliorations et corrections" = "Verbeteringen en correcties";
 "Analyse de tes trajets…" = "Je ritten worden geanalyseerd…";
+"Ancienne commande texte" = "Oude tekstopdracht";
 "Annonces dans les écouteurs" = "Meldingen in je oortjes";
 "Annonces vocales" = "Gesproken meldingen";
 "Annuler" = "Annuleren";
@@ -55,6 +57,7 @@
 "Aucune demande. Les clients envoient leur demande depuis LynxDash (Réglages de la roue › Rendez-vous) ; ouvre le lien reçu pour l'ajouter ici." = "Geen aanvragen. Klanten sturen hun aanvraag vanuit LynxDash (Wielinstellingen › Afspraak); open de ontvangen link om ze hier toe te voegen.";
 "Aucune news pour l'instant. Tire vers le bas pour actualiser." = "Nog geen nieuws. Trek naar beneden om te vernieuwen.";
 "Aucune roue enregistrée" = "Geen wielen opgeslagen";
+"Automatique" = "Automatisch";
 "Autoriser la position" = "Locatie toestaan";
 "Autoriser les notifications" = "Meldingen toestaan";
 "Batterie" = "Batterij";
@@ -118,6 +121,8 @@
 "Code incorrect" = "Onjuiste code";
 "Code personnel (facultatif)" = "Persoonlijke code (optioneel)";
 "Codes de débridage" = "Ontgrendelcodes";
+"Commande A" = "Opdracht A";
+"Commande B" = "Opdracht B";
 "Commandes" = "Bediening";
 "Commandes Siri" = "Siri-opdrachten";
 "Compteur" = "Kilometerteller";
@@ -125,6 +130,7 @@
 "Confirmer" = "Bevestigen";
 "Connecte la roue de prêt pour démarrer ou clôturer un prêt." = "Verbind het leenwiel om een uitlening te starten of af te sluiten.";
 "Connecte la roue du client pour créer une fiche." = "Verbind het wiel van de klant om een fiche te maken.";
+"Connecte la roue pour tester." = "Verbind het wiel om te testen.";
 "Connecte la roue pour voir son entretien." = "Verbind het wiel om het onderhoud te zien.";
 "Connecte ta roue pour comparer avec ta batterie actuelle." = "Verbind je wiel om te vergelijken met je huidige batterij.";
 "Connecte ta roue pour joindre son diagnostic automatiquement" = "Verbind je wiel om de diagnose automatisch toe te voegen";
@@ -207,6 +213,7 @@
 "Exporter en CSV" = "Exporteren als CSV";
 "Facturation" = "Facturatie";
 "Facultatif, modifiable plus tard dans Réglages." = "Optioneel, later te wijzigen in Instellingen.";
+"Faire biper la roue" = "Wiel laten piepen";
 "Fais quelques trajets de plus de 500 m pour obtenir ton score de conduite." = "Maak een paar ritten van meer dan 500 m om je rijscore te krijgen.";
 "Fais quelques trajets pour que l'appli connaisse ta consommation." = "Maak enkele ritten zodat de app je verbruik kent.";
 "Fait" = "Klaar";
@@ -258,6 +265,7 @@
 "La roue doit rester connectée à l'iPhone pendant la charge. L'alerte température prévient aussi quand la température monte vite." = "Het wiel moet tijdens het laden met de iPhone verbonden blijven. Het temperatuuralarm waarschuwt ook als de temperatuur snel stijgt.";
 "Lancer" = "Starten";
 "Lancer un défi collectif pour ce mois" = "Gezamenlijke uitdaging starten voor deze maand";
+"Le choix est enregistré pour cette roue et utilisé par le klaxon, la montre, Siri et le bouton guidon." = "De keuze wordt voor dit wiel bewaard en gebruikt door de claxon, het horloge, Siri en de stuurknop.";
 "Le client scanne ce QR code avec l'appareil photo de son iPhone (ou ouvre le lien), puis accepte. Son appli envoie ensuite l'état de sa roue, chiffré : seul cet iPhone peut le lire." = "De klant scant deze QR-code met de camera van zijn iPhone (of opent de link) en aanvaardt. Zijn app stuurt daarna de staat van zijn wiel door, versleuteld: alleen deze iPhone kan die lezen.";
 "Le compteur et la batterie sont relevés au départ. Au retour, reconnecte la roue : l'appli calcule les km parcourus et relève les erreurs enregistrées par la roue pendant le prêt." = "Kilometerstand en batterij worden bij vertrek genoteerd. Verbind het wiel opnieuw bij de terugkeer: de app berekent de afgelegde km en noteert de fouten die het wiel tijdens de uitlening heeft opgeslagen.";
 "Le dernier test de batterie sera ajouté à la fiche" = "De laatste batterijtest wordt aan de fiche toegevoegd";
@@ -269,6 +277,7 @@
 "Le score tient compte des accélérations et freinages brusques, du temps passé près de la limite de puissance (PWM) et des dépassements de vitesse, rapportés à la durée du trajet." = "De score houdt rekening met bruusk optrekken en remmen, tijd dicht bij de vermogensgrens (PWM) en snelheidsoverschrijdingen, in verhouding tot de ritduur.";
 "Le total des kilomètres de tous les membres ce mois-ci." = "Het totaal aan kilometers van alle leden deze maand.";
 "Leaperkim/Nosfet, Begode et Kingsong sont reconnues automatiquement. Déconnecte d'abord toute autre appli, comme EUC World." = "Leaperkim/Nosfet, Begode en Kingsong worden automatisch herkend. Verbreek eerst elke andere app, zoals EUC World.";
+"Les deux à la suite" = "Beide na elkaar";
 "Les infos de la roue (batterie, firmware, erreurs) seront jointes" = "De gegevens van het wiel (batterij, firmware, fouten) worden toegevoegd";
 "Les news sont vérifiées à l'ouverture, toutes les 30 minutes quand une roue est connectée, et quelques fois par heure en arrière-plan quand iOS le permet." = "Het nieuws wordt gecontroleerd bij het openen, elke 30 minuten als een wiel verbonden is, en enkele keren per uur op de achtergrond als iOS dat toelaat.";
 "Les réglages et fichiers de la sauvegarde remplacent ceux de cet iPhone." = "De instellingen en bestanden van de back-up vervangen die van deze iPhone.";
@@ -294,6 +303,7 @@
 "Mode autorisé sur la voie publique en Belgique (engin de déplacement motorisé)" = "Modus toegestaan op de openbare weg in België (gemotoriseerd voortbewegingstoestel)";
 "Modifier le défi" = "Uitdaging wijzigen";
 "Modèle" = "Model";
+"Modèle (firmware)" = "Model (firmware)";
 "Modèle, kilométrage, batterie, cellules, erreurs et débridages détectés, chiffrés. Jamais ta position." = "Model, kilometerstand, batterij, cellen, fouten en gedetecteerde ontgrendelingen, versleuteld. Nooit je locatie.";
 "Motif" = "Reden";
 "Ne pas toucher" = "Niet wijzigen";
@@ -315,6 +325,7 @@
 "Nouveau modèle" = "Nieuw model";
 "Nouveau prêt" = "Nieuwe uitlening";
 "Nouveautés" = "Nieuw";
+"Nouvelle commande (Lynx, Sherman S, Patton…)" = "Nieuwe opdracht (Lynx, Sherman S, Patton…)";
 "Nouvelle facture" = "Nieuwe factuur";
 "Nouvelle prise" = "Nieuw stopcontact";
 "Nouvelle version disponible" = "Nieuwe versie beschikbaar";
@@ -441,6 +452,7 @@
 "Sauvegarde" = "Back-up";
 "Score de conduite" = "Rijscore";
 "Score moyen" = "Gemiddelde score";
+"Selon le modèle de la roue" = "Volgens het model van het wiel";
 "Session en cours" = "Huidige sessie";
 "Signaler un danger ici" = "Hier een gevaar melden";
 "Siri : « Appliquer un profil de conduite » dans Raccourcis, ou bouton Action › Raccourci › LynxDash." = "Siri: « Rijprofiel toepassen » in Opdrachten, of Actieknop › Opdracht › LynxDash.";
@@ -469,8 +481,10 @@
 "Tension mini en charge" = "Min. spanning onder belasting";
 "Tes amis entrent le même code (ex. gyro-bxl-7421). Seuls ton prénom et tes kilomètres du mois sont partagés, chiffrés avec le code du club." = "Je vrienden voeren dezelfde code in (bv. gyro-bxl-7421). Alleen je voornaam en je kilometers van de maand worden gedeeld, versleuteld met de clubcode.";
 "Test de batterie" = "Batterijtest";
+"Test du klaxon" = "Claxontest";
 "Tester" = "Testen";
 "Tester la connexion" = "Verbinding testen";
+"Tester le klaxon de la roue" = "Claxon van het wiel testen";
 "Tester les bips" = "Piepjes testen";
 "Toi" = "Jij";
 "Ton année" = "Jouw jaar";
@@ -482,6 +496,7 @@
 "Total TVAC" = "Totaal incl. btw";
 "Touche la carte pour placer une zone. En y entrant, la roue est bridée à 25 km/h au prochain arrêt. En sortant, elle retrouve sa limite habituelle au prochain arrêt." = "Tik op de kaart om een zone te plaatsen. Bij het binnenrijden wordt het wiel bij de volgende stop begrensd op 25 km/u. Bij het buitenrijden krijgt het bij de volgende stop zijn gewone limiet terug.";
 "Touche pour voir les nouveautés" = "Tik om de nieuwigheden te zien";
+"Touche ▶ pour essayer, puis choisis celle qui bipe" = "Tik op ▶ om te proberen en kies de opdracht die piept";
 "Toucher deux fois pour quitter" = "Tik twee keer om te verlaten";
 "Tout" = "Alles";
 "Tout marquer comme lu" = "Alles als gelezen markeren";

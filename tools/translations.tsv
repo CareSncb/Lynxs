@@ -551,3 +551,18 @@ Copier le sujet ntfy	ntfy-onderwerp kopiëren	Copy ntfy topic
 Installer l'appli ntfy	ntfy-app installeren	Install the ntfy app
 Robot News (alertes instantanées)	Nieuwsrobot (directe meldingen)	News robot (instant alerts)
 Le robot sur Cloudflare lit toutes les sources toutes les 5 minutes et traduit en français. Pour recevoir les alertes à la seconde, abonne-toi à son sujet dans l'appli gratuite ntfy. Sans robot, l'appli lit les sources ci-dessous elle-même.	De robot op Cloudflare leest alle bronnen elke 5 minuten en vertaalt naar het Frans. Abonneer je in de gratis ntfy-app op zijn onderwerp voor directe meldingen. Zonder robot leest de app de bronnen hieronder zelf.	The robot on Cloudflare reads all sources every 5 minutes and translates them into French. Subscribe to its topic in the free ntfy app for instant alerts. Without the robot, the app reads the sources below itself.
+Tester le klaxon de la roue	Claxon van het wiel testen	Test the wheel horn
+Test du klaxon	Claxontest	Horn test
+Connecte la roue pour tester.	Verbind het wiel om te testen.	Connect the wheel to test.
+Faire biper la roue	Wiel laten piepen	Make the wheel beep
+Automatique	Automatisch	Automatic
+Selon le modèle de la roue	Volgens het model van het wiel	Based on the wheel model
+Commande A	Opdracht A	Command A
+Nouvelle commande (Lynx, Sherman S, Patton…)	Nieuwe opdracht (Lynx, Sherman S, Patton…)	New command (Lynx, Sherman S, Patton…)
+Commande B	Opdracht B	Command B
+Ancienne commande texte	Oude tekstopdracht	Old text command
+A puis B	A en dan B	A then B
+Les deux à la suite	Beide na elkaar	Both in a row
+Touche ▶ pour essayer, puis choisis celle qui bipe	Tik op ▶ om te proberen en kies de opdracht die piept	Tap ▶ to try, then pick the one that beeps
+Le choix est enregistré pour cette roue et utilisé par le klaxon, la montre, Siri et le bouton guidon.	De keuze wordt voor dit wiel bewaard en gebruikt door de claxon, het horloge, Siri en de stuurknop.	The choice is saved for this wheel and used by the horn, the watch, Siri and the handlebar button.
+Modèle (firmware)	Model (firmware)	Model (firmware)

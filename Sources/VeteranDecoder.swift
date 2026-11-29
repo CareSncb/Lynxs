@@ -1,4 +1,5 @@
 import Foundation
+import SwiftUI
 
 /// Protocole BLE Leaperkim / Veteran (Lynx, Lynx S, Sherman, Patton, Abrams…) et Nosfet.
 /// Trame : DC 5A 5C <len> <données…> [CRC32 sur les firmwares récents]
@@ -55,13 +56,25 @@ final class VeteranDecoder: WheelProtocol {
 
     /// Bip de la roue (repris de WheelLog, open source) :
     /// nouveau protocole → 4C 6B 41 70 0E 00 80 80 80 01 + CRC32 (CA 87 E6 6F), ancien → « b ».
-    func hornCommands() -> [WheelCommand] {
-        // Choix selon le numéro de modèle (firmware / 1000) comme WheelLog : ≥ 3 → trame LkAp
-        // (Sherman S, Patton, Lynx = 5, Lynx S = 9, Oryx, Nosfet…), sinon « b ».
-        if last.firmwareRaw / 1000 >= 3 || last.newProtocol {
-            return [WheelCommand(VeteranDecoder.command(107, payload: [0x00, 0x80, 0x80, 0x80, 0x01]))]
+    func hornCommands() -> [WheelCommand] { hornCommands(variant: "auto") }
+
+    static let lkBeep = VeteranDecoder.command(107, payload: [0x00, 0x80, 0x80, 0x80, 0x01])
+
+    /// Variantes : « lkap » (trame WheelLog), « b » (ancienne commande texte), « both » (les deux),
+    /// « auto » = selon le modèle, et les deux pour les Nosfet (certaines ignorent la trame LkAp).
+    func hornCommands(variant: String) -> [WheelCommand] {
+        let lk = WheelCommand(VeteranDecoder.lkBeep, delayAfter: 0.15)
+        let b = WheelCommand(Array("b".utf8))
+        switch variant {
+        case "lkap": return [lk]
+        case "b": return [b]
+        case "both": return [lk, b]
+        default:
+            let model = last.firmwareRaw / 1000
+            if model >= 40 { return [lk, b] }          // Nosfet (Aero = 43, Apex, Aeon…)
+            if model >= 3 || last.newProtocol { return [lk] }
+            return [b]
         }
-        return [WheelCommand(Array("b".utf8))]
     }
 
     func pedalsCommands(_ mode: PedalsMode) -> [WheelCommand] {
@@ -226,4 +239,65 @@ func crc32<S: Sequence>(_ bytes: S) -> UInt32 where S.Element == UInt8 {
         crc = crcTable[Int((crc ^ UInt32(byte)) & 0xFF)] ^ (crc >> 8)
     }
     return crc ^ 0xFFFFFFFF
+}
+
+// MARK: - Test du klaxon (Leaperkim / Veteran / Nosfet)
+
+
+struct HornTestView: View {
+    @EnvironmentObject var ble: BLEManager
+    @State private var chosen: String = "auto"
+
+    private var key: String { "hornVariant.\(ble.connectedName ?? "")" }
+    private var isLeaperkim: Bool { ble.activeBrand == .leaperkim }
+
+    var body: some View {
+        List {
+            Section {
+                LabeledContent("Roue", value: ble.connectedName ?? "aucune")
+                LabeledContent("Modèle (firmware)", value: ble.data.firmwareString)
+            }
+            if ble.state != .connected {
+                Text("Connecte la roue pour tester.").foregroundStyle(.secondary)
+            } else if !isLeaperkim {
+                Button("Faire biper la roue") { _ = ble.wheelHorn() }
+            } else {
+                Section {
+                    variant("auto", "Automatique", "Selon le modèle de la roue")
+                    variant("lkap", "Commande A", "Nouvelle commande (Lynx, Sherman S, Patton…)")
+                    variant("b", "Commande B", "Ancienne commande texte")
+                    variant("both", "A puis B", "Les deux à la suite")
+                } header: {
+                    Text("Touche ▶ pour essayer, puis choisis celle qui bipe")
+                } footer: {
+                    Text("Le choix est enregistré pour cette roue et utilisé par le klaxon, la montre, Siri et le bouton guidon.")
+                }
+            }
+        }
+        .themedList()
+        .navigationTitle("Test du klaxon")
+        .onAppear { chosen = UserDefaults.standard.string(forKey: key) ?? "auto" }
+    }
+
+    private func variant(_ id: String, _ title: String, _ detail: String) -> some View {
+        HStack {
+            Button { _ = ble.wheelHorn(variant: id) } label: {
+                Image(systemName: "play.circle.fill").font(.title2).foregroundStyle(Theme.accent)
+            }
+            .buttonStyle(.plain)
+            VStack(alignment: .leading) {
+                Text(LocalizedStringKey(title))
+                Text(LocalizedStringKey(detail)).font(.caption).foregroundStyle(.secondary)
+            }
+            Spacer()
+            Button {
+                chosen = id
+                UserDefaults.standard.set(id, forKey: key)
+            } label: {
+                Image(systemName: chosen == id ? "checkmark.circle.fill" : "circle")
+                    .foregroundStyle(chosen == id ? .green : .secondary).font(.title3)
+            }
+            .buttonStyle(.plain)
+        }
+    }
 }
