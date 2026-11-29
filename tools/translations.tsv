@@ -990,3 +990,28 @@ Connecte une roue Kingsong.	Verbind een Kingsong-wiel.	Connect a Kingsong wheel.
 Calibrer l'horizontale des pédales	Horizontale van de pedalen kalibreren	Calibrate pedal level
 Roue à l'arrêt, pédales bien à l'horizontale (sur la béquille ou contre un mur), puis lance le calibrage.	Wiel stil, pedalen mooi horizontaal (op de standaard of tegen een muur), start dan de kalibratie.	Wheel still, pedals level (on the kickstand or against a wall), then start calibration.
 Calibrage envoyé	Kalibratie verzonden	Calibration sent
+Réglages d'origine (InMotion P6)	Originele instellingen (InMotion P6)	Factory settings (InMotion P6)
+Réglages P6	P6-instellingen	P6 settings
+Connecte ta P6.	Verbind je P6.	Connect your P6.
+Tester : faire biper la roue	Test: het wiel laten piepen	Test: make the wheel beep
+Bip envoyé	Piep verzonden	Beep sent
+Commence par ça : si la P6 bipe, toute la trame est bonne et le reste suivra.	Begin hiermee: als de P6 piept, klopt het hele frame en volgt de rest.	Start here: if the P6 beeps, the whole frame is correct and the rest will follow.
+Test	Test	Test
+Volume : %lld %%	Volume: %lld %%	Volume: %lld %%
+Appliquer le volume	Volume toepassen	Apply volume
+Luminosité écran : %lld %%	Schermhelderheid: %lld %%	Screen brightness: %lld %%
+Appliquer la luminosité	Helderheid toepassen	Apply brightness
+Phare : allumer	Koplamp: aan	Headlight: on
+Phare : éteindre	Koplamp: uit	Headlight: off
+Torche : allumer	Zaklamp: aan	Torch: on
+Torche : éteindre	Zaklamp: uit	Torch: off
+Confort	Comfort	Comfort
+Niveau du gyroscope	Gyroscoopniveau	Gyroscope level
+Niveau %lld	Niveau %lld	Level %lld
+Appliquer le gyroscope	Gyroscoop toepassen	Apply gyroscope
+Niveau de conduite	Rijniveau	Riding level
+Appliquer le niveau de conduite	Rijniveau toepassen	Apply riding level
+Poignée de transport (bascule)	Transporthandvat (schakelaar)	Transport handle (toggle)
+Calibrer les pédales (à l'arrêt, bien droites)	Pedalen kalibreren (stil, recht)	Calibrate pedals (still, upright)
+Conduite (atelier)	Rijden (werkplaats)	Riding (workshop)
+Ces réglages modifient le comportement. La vitesse maximale reste fixée par le bridage 25 km/h.	Deze instellingen wijzigen het gedrag. De maximumsnelheid blijft vastgelegd door de 25 km/u-begrenzing.	These settings change behaviour. Max speed stays fixed by the 25 km/h limiter.

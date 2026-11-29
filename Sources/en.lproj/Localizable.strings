@@ -66,8 +66,11 @@
 "Appliquer la désaturation" = "Apply field weakening";
 "Appliquer la fermeture du tilt" = "Apply tilt close";
 "Appliquer la limite de courant" = "Apply current limit";
+"Appliquer la luminosité" = "Apply brightness";
 "Appliquer la vitesse max" = "Apply max speed";
 "Appliquer le bridge" = "Apply bridge";
+"Appliquer le gyroscope" = "Apply gyroscope";
+"Appliquer le niveau de conduite" = "Apply riding level";
 "Appliquer le palier" = "Apply gear";
 "Appliquer le ratio" = "Apply ratio";
 "Appliquer le volume" = "Apply volume";
@@ -116,6 +119,7 @@
 "Batterie réelle et vitesse économe" = "True battery and eco speed";
 "Batterie sous 50 % : charge la roue avant la mise à jour." = "Battery below 50 %: charge the wheel before updating.";
 "Bienvenue" = "Welcome";
+"Bip envoyé" = "Beep sent";
 "Bips progressifs dans les écouteurs" = "Progressive beeps in your earphones";
 "Bleu : vitesse (km/h) · Orange : PWM (%) · Axe horizontal en minutes" = "Blue: speed (km/h) · Orange: PWM (%) · Horizontal axis in minutes";
 "Bloquée à 25 km/h" = "Limited to 25 km/h";
@@ -151,6 +155,7 @@
 "Calibrer l'horizontale des pédales" = "Calibrate pedal level";
 "Calibrer le niveau (gyroscope)" = "Calibrate level (gyroscope)";
 "Calibrer les pédales (roue à l'arrêt, bien droite)" = "Calibrate pedals (wheel still, upright)";
+"Calibrer les pédales (à l'arrêt, bien droites)" = "Calibrate pedals (still, upright)";
 "Capacité apprise du pack" = "Learned pack capacity";
 "Capacité batterie" = "Battery capacity";
 "Carnet de santé pour la revente (PDF)" = "Health report for resale (PDF)";
@@ -171,6 +176,7 @@
 "Certificat de bridage (PDF)" = "Speed-limit certificate (PDF)";
 "Ces informations apparaissent en en-tête des devis, factures et fiches diagnostic." = "This information appears in the header of quotes, invoices and diagnostic reports.";
 "Ces réglages modifient le comportement du moteur. La vitesse maximale reste fixée par le bridage 25 km/h de l'appli." = "These settings change how the motor behaves. Max speed stays fixed by the app's 25 km/h limiter.";
+"Ces réglages modifient le comportement. La vitesse maximale reste fixée par le bridage 25 km/h." = "These settings change behaviour. Max speed stays fixed by the 25 km/h limiter.";
 "Ces réglages vont être remplacés" = "These settings will be replaced";
 "Cette roue ne permet pas d'être verrouillée à distance. D'après WheelLog, seules les InMotion récentes (P6, V12, V13, V14…) ont cette commande : Leaperkim, Begode, Nosfet et Kingsong ne l'ont pas." = "This wheel cannot be locked remotely. According to WheelLog, only recent InMotion wheels (P6, V12, V13, V14…) have this command: Leaperkim, Begode, Nosfet and Kingsong do not.";
 "Changer de lien" = "Change link";
@@ -213,19 +219,23 @@
 "Commande B" = "Command B";
 "Commandes" = "Controls";
 "Commandes Siri" = "Siri commands";
+"Commence par ça : si la P6 bipe, toute la trame est bonne et le reste suivra." = "Start here: if the P6 beeps, the whole frame is correct and the rest will follow.";
 "Comparer au modèle" = "Compare to model";
 "Comparer aux roues du même modèle" = "Compare with wheels of the same model";
 "Compensation d'angle : %lld" = "Angle compensation: %lld";
 "Compteur" = "Odometer";
 "Conditions idéales pour rouler" = "Ideal riding conditions";
 "Conduite" = "Riding";
+"Conduite (atelier)" = "Riding (workshop)";
 "Confirmer" = "Confirm";
+"Confort" = "Comfort";
 "Connecte d'abord tes roues une fois pour pouvoir les déclarer." = "Connect your wheels once first to be able to report them.";
 "Connecte la roue de prêt pour démarrer ou clôturer un prêt." = "Connect the loan wheel to start or close a loan.";
 "Connecte la roue du client pour créer une fiche." = "Connect the customer's wheel to create a report.";
 "Connecte la roue pour calculer avec sa batterie actuelle." = "Connect the wheel to calculate with its current battery.";
 "Connecte la roue pour tester." = "Connect the wheel to test.";
 "Connecte la roue pour voir son entretien." = "Connect the wheel to see its maintenance.";
+"Connecte ta P6." = "Connect your P6.";
 "Connecte ta roue pour comparer avec ta batterie actuelle." = "Connect your wheel to compare with your current battery.";
 "Connecte ta roue pour joindre son diagnostic automatiquement" = "Connect your wheel to attach its diagnostics automatically";
 "Connecte une Nosfet pour accéder à ses réglages." = "Connect a Nosfet to access its settings.";
@@ -483,6 +493,7 @@
 "Lisse" = "Smooth";
 "Live Activity (Dynamic Island + montre)" = "Live Activity (Dynamic Island + watch)";
 "Luminosité de l'écran" = "Screen brightness";
+"Luminosité écran : %lld %%" = "Screen brightness: %lld %%";
 "Lynx S : 36S (151,2 V). InMotion P6 : 56S (235,2 V). Corrigé automatiquement si la tension mesurée dépasse le pack choisi. Sur Begode, ce réglage sert aussi à calculer la tension. Le pourcentage est une estimation." = "Lynx S: 36S (151.2 V). InMotion P6: 56S (235.2 V). Corrected automatically if the measured voltage exceeds the chosen pack. On Begode, this setting is also used to calculate the voltage. The percentage is an estimate.";
 "Ma maison" = "My home";
 "Ma maison = ma position actuelle" = "My home = my current position";
@@ -544,6 +555,9 @@
 "Ne pas toucher" = "Don't change";
 "Ne plus être suivi par l'atelier" = "Stop being tracked by the workshop";
 "News" = "News";
+"Niveau %lld" = "Level %lld";
+"Niveau de conduite" = "Riding level";
+"Niveau du gyroscope" = "Gyroscope level";
 "Niveaux d'alarme" = "Alarm levels";
 "Nom" = "Name";
 "Nom (ex. Café du Parc)" = "Name (e.g. Café du Parc)";
@@ -633,7 +647,9 @@
 "Payée" = "Paid";
 "Personne pour l'instant." = "Nobody yet.";
 "Phare" = "Headlight";
+"Phare : allumer" = "Headlight: on";
 "Phare : allumé 10 min avant le coucher du soleil, éteint après le lever (calculé selon ta position). Un réglage manuel est respecté jusqu'au prochain changement jour/nuit." = "Headlight: on 10 min before sunset, off after sunrise (calculated from your location). A manual setting is kept until the next day/night change.";
+"Phare : éteindre" = "Headlight: off";
 "Phare automatique (coucher du soleil)" = "Automatic headlight (sunset)";
 "Phare automatique en tunnel" = "Automatic headlight in tunnels";
 "Phare éteint" = "Headlight off";
@@ -647,6 +663,7 @@
 "Plus tu roules vite, plus les annonces vocales sont fortes pour couvrir le vent (le volume n'est jamais baissé)." = "The faster you ride, the louder the voice announcements to cover the wind (volume is never lowered).";
 "Poids embarqué" = "Carried weight";
 "Poids embarqué (sac, courses…)" = "Carried weight (bag, shopping…)";
+"Poignée de transport (bascule)" = "Transport handle (toggle)";
 "Pose la roue à l'arrêt, pédales bien à l'horizontale (contre un mur ou sur un support), puis lance le calibrage." = "Stand the wheel still with the pedals level (against a wall or on a stand), then start calibration.";
 "Pour arriver à destination" = "To reach your destination";
 "Pour calibrer : sans sac, sur du plat, roule normalement avec quelques accélérations. Ensuite, à chaque sortie, l'appli compare l'effort du moteur pour accélérer et en déduit les kilos en plus (sac, courses, enfant sur les épaules…). Précision de l'ordre de ±5 kg : c'est une indication." = "To calibrate: no bag, on flat ground, ride normally with a few accelerations. Afterwards, on every ride, the app compares the motor effort when accelerating and deduces the extra kilos (bag, shopping…). Accuracy around ±5 kg: it is an indication.";
@@ -767,11 +784,13 @@
 "Réglages Begode" = "Begode settings";
 "Réglages Kingsong" = "Kingsong settings";
 "Réglages Nosfet" = "Nosfet settings";
+"Réglages P6" = "P6 settings";
 "Réglages appliqués ✓" = "Settings applied ✓";
 "Réglages avancés" = "Advanced settings";
 "Réglages avancés (montre, alarmes, diagnostic)" = "Advanced settings (watch, alarms, diagnostics)";
 "Réglages bruts (24 octets)" = "Raw settings (24 bytes)";
 "Réglages d'origine (Begode)" = "Factory settings (Begode)";
+"Réglages d'origine (InMotion P6)" = "Factory settings (InMotion P6)";
 "Réglages d'origine (Kingsong)" = "Factory settings (Kingsong)";
 "Réglages d'origine (Leaperkim / Nosfet)" = "Factory settings (Leaperkim / Nosfet)";
 "Réglages d'origine de la roue" = "Factory wheel settings";
@@ -847,9 +866,11 @@
 "Tenue du jour" = "Today's outfit";
 "Tenue du jour et meilleur créneau" = "Today's outfit and best time slot";
 "Tes amis entrent le même code (ex. gyro-bxl-7421). Seuls ton prénom et tes kilomètres du mois sont partagés, chiffrés avec le code du club." = "Your friends enter the same code (e.g. gyro-bxl-7421). Only your first name and this month's kilometers are shared, encrypted with the club code.";
+"Test" = "Test";
 "Test de batterie" = "Battery test";
 "Test du klaxon" = "Horn test";
 "Tester" = "Test";
+"Tester : faire biper la roue" = "Test: make the wheel beep";
 "Tester la connexion" = "Test the connection";
 "Tester le klaxon de la roue" = "Test the wheel horn";
 "Tester les bips" = "Test the beeps";
@@ -862,6 +883,8 @@
 "Ton prénom" = "Your first name";
 "Ton prénom (affiché sur la carte)" = "Your first name (shown on the map)";
 "Ton prénom (dans le message)" = "Your first name (in the message)";
+"Torche : allumer" = "Torch: on";
+"Torche : éteindre" = "Torch: off";
 "Total" = "Total";
 "Total HTVA" = "Total excl. VAT";
 "Total TVAC" = "Total incl. VAT";
@@ -929,6 +952,7 @@
 "Voir l'endroit" = "See the spot";
 "Voir l'endroit sur Plans" = "See the spot in Maps";
 "Volume" = "Volume";
+"Volume : %lld %%" = "Volume: %lld %%";
 "Volume de la roue" = "Wheel volume";
 "Volume des annonces selon la vitesse" = "Announcement volume by speed";
 "Volume du buzzer : %lld" = "Buzzer volume: %lld";

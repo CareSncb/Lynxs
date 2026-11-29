@@ -871,6 +871,7 @@ struct AtelierHiddenView: View {
                     if ble.isLdAp { NavigationLink { NosfetHubView() } label: { Label("Réglages d'origine (Leaperkim / Nosfet)", systemImage: "slider.horizontal.below.square.filled.and.square") } }
                     if ble.isBegode { NavigationLink { BegodeSettingsView() } label: { Label("Réglages d'origine (Begode)", systemImage: "slider.horizontal.below.square.filled.and.square") } }
                     if ble.isKingsong { NavigationLink { KingsongSettingsView() } label: { Label("Réglages d'origine (Kingsong)", systemImage: "slider.horizontal.below.square.filled.and.square") } }
+                    if ble.isInMotion { NavigationLink { InMotionSettingsView() } label: { Label("Réglages d'origine (InMotion P6)", systemImage: "slider.horizontal.below.square.filled.and.square") } }
                 } header: {
                     Text(Business.name)
                 }

@@ -501,6 +501,14 @@ final class BLEManager: NSObject, ObservableObject {
 
     var isBegode: Bool { proto is BegodeProtocol && state == .connected }
     var isKingsong: Bool { proto is KingsongProtocol && state == .connected }
+    var isInMotion: Bool { proto is InMotionProtocol && state == .connected }
+    var inMotionProto: InMotionProtocol? { proto as? InMotionProtocol }
+
+    /// Envoie un réglage P6 (file requête/réponse du protocole InMotion).
+    func inMotionSet(_ apply: (InMotionProtocol) -> Void) {
+        guard let p = inMotionProto, isInMotion else { return }
+        apply(p)
+    }
 
     /// Calibrage des pédales Kingsong (commande de l'appli officielle).
     func kingsongCalibrate() {

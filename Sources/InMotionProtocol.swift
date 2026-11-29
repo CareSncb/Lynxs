@@ -103,9 +103,28 @@ final class InMotionProtocol: WheelProtocol {
     /// Verrouillage (WheelLog, InMotion V2) : commande Control 60, données 31 01 / 31 00.
     var supportsLock: Bool { true }
     func lockCommands(_ on: Bool) -> [WheelCommand] {
-        writeQueue.append((InMotionProtocol.frame(flags: 0x14, data: [0x60, 0x31, on ? 1 : 0]), nil))
+        writeQueue.append((InMotionProtocol.frame(flags: 0x14, data: [0x60, 0x32, on ? 1 : 0]), nil))
         return [WheelCommand([])]
     }
+
+    // MARK: - Réglages P6 (décodés de DarknessBot : trame 0x60 <cmd> <valeur>)
+    // Les octets de commande sont confirmés : klaxon 0x51 et vitesse max 0x21 correspondent
+    // déjà à ce qu'envoie LynxDash. À vérifier sur la P6 avant de s'y fier.
+
+    private func imWrite(_ cmd: UInt8, _ value: [UInt8]) {
+        writeQueue.append((InMotionProtocol.frame(flags: 0x14, data: [0x60, cmd] + value), nil))
+    }
+
+    enum IMCmd: UInt8 {
+        case volume = 0x26, brightness = 0x2B, headlight = 0x2D, torch = 0x50, lock = 0x32
+        case gyroLevel = 0x22, ridingLevel = 0x25, handle = 0x2E, shutdownTime = 0x28
+        case safeMode = 0x37, maxSpeed = 0x21, beep = 0x51, calibration = 0x42
+    }
+
+    func imSetByte(_ cmd: IMCmd, _ v: Int) { imWrite(cmd.rawValue, [UInt8(clamping: v)]) }
+    func imSetToggle(_ cmd: IMCmd, _ on: Bool) { imWrite(cmd.rawValue, [on ? 1 : 0]) }
+    func imCalibrate() { imWrite(IMCmd.calibration.rawValue, [0x01]) }
+    func imBeep() { imWrite(IMCmd.beep.rawValue, [0x02, 0x64]) }
 
     // MARK: - Réception
 
