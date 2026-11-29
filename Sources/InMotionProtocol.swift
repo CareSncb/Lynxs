@@ -100,6 +100,13 @@ final class InMotionProtocol: WheelProtocol {
     }
     func pedalsCommands(_ mode: PedalsMode) -> [WheelCommand] { [] }
 
+    /// Verrouillage (WheelLog, InMotion V2) : commande Control 60, données 31 01 / 31 00.
+    var supportsLock: Bool { true }
+    func lockCommands(_ on: Bool) -> [WheelCommand] {
+        writeQueue.append((InMotionProtocol.frame(flags: 0x14, data: [0x60, 0x31, on ? 1 : 0]), nil))
+        return [WheelCommand([])]
+    }
+
     // MARK: - Réception
 
     func feed(_ data: Data) -> [WheelData] {

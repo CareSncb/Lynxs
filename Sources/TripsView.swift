@@ -58,6 +58,12 @@ struct TripsView: View {
                     NavigationLink { TheftNetworkView() } label: {
                         Label("Réseau anti-vol", systemImage: "shield.lefthalf.filled")
                     }
+                    NavigationLink { GroupRidesView() } label: {
+                        Label("Sorties de groupe", systemImage: "person.3.fill")
+                    }
+                    NavigationLink { LiveSetupView() } label: {
+                        Label("Direct vidéo avec télémétrie", systemImage: "dot.radiowaves.left.and.right")
+                    }
                     NavigationLink { IntercomView() } label: {
                         Label("Intercom de groupe", systemImage: "person.wave.2.fill")
                     }
@@ -220,6 +226,11 @@ struct TripDetailView: View {
                 }
                 NavigationLink { OverlayVideoView(trip: trip) } label: {
                     Label("Vidéo de télémétrie à incruster", systemImage: "film.stack")
+                }
+                if trip.coordinates.count > 1 {
+                    NavigationLink { PostcardView(trip: trip) } label: {
+                        Label("Carte postale du trajet", systemImage: "photo.artframe")
+                    }
                 }
             }
 

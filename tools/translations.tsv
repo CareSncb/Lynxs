@@ -620,3 +620,45 @@ Maintiens pour parler	Ingedrukt houden om te praten	Hold to talk
 Couper l'intercom	Intercom uitschakelen	Turn off intercom
 Bouton guidon : 3 appuis rapides pour parler, 3 appuis pour arrêter.	Stuurknop: 3 keer snel drukken om te praten, 3 keer om te stoppen.	Handlebar button: 3 quick presses to talk, 3 presses to stop.
 En direct (sans décalage)	Rechtstreeks (zonder vertraging)	Direct (no delay)
+Comparer aux roues du même modèle	Vergelijken met wielen van hetzelfde model	Compare with wheels of the same model
+Verrouillage automatique de proximité	Automatische vergrendeling bij afstand	Automatic proximity lock
+Sorties de groupe	Groepsritten	Group rides
+Direct vidéo avec télémétrie	Live video met telemetrie	Live video with telemetry
+Carte postale du trajet	Ritpostkaart	Ride postcard
+Verrouillage	Vergrendeling	Lock
+Signal actuel	Huidig signaal	Current signal
+Verrouiller maintenant	Nu vergrendelen	Lock now
+Déverrouiller	Ontgrendelen	Unlock
+Place-toi à la distance voulue (5 à 10 m) et regarde le signal actuel : règle le seuil juste au-dessus.	Ga op de gewenste afstand staan (5 à 10 m) en kijk naar het signaal: stel de drempel net erboven in.	Stand at the desired distance (5 to 10 m) and check the current signal: set the threshold just above it.
+La roue se verrouille seulement si elle est immobile depuis au moins 10 s et que tu es loin depuis 8 s. Elle se déverrouille quand le signal redevient fort ou quand tu te reconnectes. Jamais en roulant.	Het wiel vergrendelt enkel als het minstens 10 s stilstaat en je al 8 s ver weg bent. Het ontgrendelt als het signaal weer sterk is of als je opnieuw verbindt. Nooit tijdens het rijden.	The wheel only locks if it has been still for at least 10 s and you have been away for 8 s. It unlocks when the signal is strong again or when you reconnect. Never while riding.
+Cette roue ne permet pas d'être verrouillée à distance. D'après WheelLog, seules les InMotion récentes (P6, V12, V13, V14…) ont cette commande : Leaperkim, Begode, Nosfet et Kingsong ne l'ont pas.	Dit wiel kan niet op afstand vergrendeld worden. Volgens WheelLog hebben enkel recente InMotion-wielen (P6, V12, V13, V14…) deze opdracht: Leaperkim, Begode, Nosfet en Kingsong niet.	This wheel cannot be locked remotely. According to WheelLog, only recent InMotion wheels (P6, V12, V13, V14…) have this command: Leaperkim, Begode, Nosfet and Kingsong do not.
+Comparer au modèle	Vergelijken met model	Compare to model
+Autres roues comparées	Andere vergeleken wielen	Other wheels compared
+Médiane du modèle	Mediaan van het model	Model median
+Pas encore assez de mesures.	Nog niet genoeg metingen.	Not enough measurements yet.
+Organiser une sortie	Een rit organiseren	Organise a ride
+Aucune sortie prévue.	Geen ritten gepland.	No rides planned.
+Nouvelle sortie	Nieuwe rit	New ride
+Titre	Titel	Title
+Date et heure	Datum en uur	Date and time
+Lieu de rendez-vous (adresse ou lieu)	Verzamelplaats (adres of plaats)	Meeting point (address or place)
+Publier la sortie	Rit publiceren	Publish ride
+Quand	Wanneer	When
+Distance prévue	Geplande afstand	Planned distance
+Organisée par	Georganiseerd door	Organised by
+Itinéraire vers le rendez-vous	Route naar de verzamelplaats	Directions to the meeting point
+Je ne viens plus	Ik kom niet meer	I'm not coming anymore
+Je viens !	Ik kom!	I'm coming!
+Personne pour l'instant.	Nog niemand.	Nobody yet.
+Participants	Deelnemers	Participants
+Annuler la sortie	Rit annuleren	Cancel the ride
+Direct vidéo	Live video	Live video
+Ouvrir la caméra de direct	Live-camera openen	Open the live camera
+Diffuser	Uitzenden	Broadcast
+Carte postale	Postkaart	Postcard
+Ajouter une photo	Foto toevoegen	Add a photo
+Changer la photo	Foto wijzigen	Change the photo
+Retirer la photo	Foto verwijderen	Remove the photo
+Partager (Instagram, WhatsApp…)	Delen (Instagram, WhatsApp…)	Share (Instagram, WhatsApp…)
+Création de la carte postale…	Postkaart wordt gemaakt…	Creating the postcard…
+La première photo prise pendant le trajet est ajoutée automatiquement si tu autorises l'accès aux photos.	De eerste foto die tijdens de rit genomen is, wordt automatisch toegevoegd als je toegang tot je foto's geeft.	The first photo taken during the ride is added automatically if you allow access to photos.

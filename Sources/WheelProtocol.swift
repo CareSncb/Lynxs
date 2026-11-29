@@ -126,6 +126,9 @@ protocol WheelProtocol: AnyObject {
     func pedalsCommands(_ mode: PedalsMode) -> [WheelCommand]
     /// Bip / klaxon de la roue elle-même. Vide = non géré.
     func hornCommands() -> [WheelCommand]
+    /// Verrouillage du moteur (roue à l'arrêt). Seules les InMotion récentes le permettent (WheelLog).
+    var supportsLock: Bool { get }
+    func lockCommands(_ on: Bool) -> [WheelCommand]
     /// Journal d'événements (Leaperkim uniquement pour l'instant).
     var supportsEventLog: Bool { get }
     func eventLogRequest() -> [WheelCommand]
@@ -138,6 +141,8 @@ protocol WheelProtocol: AnyObject {
 extension WheelProtocol {
     var supportsEventLog: Bool { false }
     func hornCommands() -> [WheelCommand] { [] }
+    var supportsLock: Bool { false }
+    func lockCommands(_ on: Bool) -> [WheelCommand] { [] }
     func eventLogRequest() -> [WheelCommand] { [] }
     func drainEvents() -> [VeteranEvent] { [] }
     var usesPolling: Bool { false }

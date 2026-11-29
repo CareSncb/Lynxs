@@ -385,6 +385,8 @@ struct WheelSettingsView: View {
                 CertificateButton()
                 ResalePassportButton()
                 NavigationLink { WearView() } label: { Label("Usure (moteur, pneu, roulements)", systemImage: "gearshape.2") }
+                NavigationLink { ModelCompareView() } label: { Label("Comparer aux roues du même modèle", systemImage: "chart.bar.xaxis") }
+                NavigationLink { ProximityLockView() } label: { Label("Verrouillage automatique de proximité", systemImage: "lock.shield") }
                 Button { showControlScreen = true } label: { Label("Écran Contrôle (police)", systemImage: "checkmark.shield") }
                 NavigationLink { AppointmentRequestView() } label: { Label("Rendez-vous chez \(Business.name)", systemImage: "calendar.badge.plus") }
             }

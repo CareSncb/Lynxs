@@ -45,6 +45,8 @@ targets:
         NSBonjourServices:
           - _lynx-ic._tcp
           - _lynx-ic._udp
+        NSCameraUsageDescription: "La caméra sert au direct vidéo avec la télémétrie incrustée."
+        NSPhotoLibraryUsageDescription: "Pour ajouter à la carte postale la photo prise pendant ton trajet."
         NSMicrophoneUsageDescription: "Le micro sert à l'intercom de groupe : ta voix est envoyée, chiffrée, aux membres de ton groupe."
         CFBundleURLTypes:
           - CFBundleURLName: be.gyrocare.lynxdash

@@ -458,6 +458,20 @@ final class BLEManager: NSObject, ObservableObject {
         return true
     }
 
+    var supportsLock: Bool { proto?.supportsLock ?? false }
+
+    /// Verrouille / déverrouille la roue. Refusé si la roue roule (sécurité).
+    @discardableResult
+    func setLock(_ on: Bool) -> Bool {
+        guard state == .connected, let p = proto, p.supportsLock else { return false }
+        if on && abs(data.speed) >= 1 { return false }
+        send(p.lockCommands(on))
+        return true
+    }
+
+    /// Mesure du signal Bluetooth (pour le verrouillage de proximité).
+    func readSignal() { if state == .connected { peripheral?.readRSSI() } }
+
     func setPedals(_ mode: PedalsMode) {
         guard state == .connected, let p = proto else { return }
         send(p.pedalsCommands(mode))
@@ -893,6 +907,7 @@ extension BLEManager: CBCentralManagerDelegate {
         userDisconnected = false
         state = .connected
         connectedName = peripheral.name ?? knownWheels[peripheral.identifier.uuidString] ?? connectedName
+        ProximityLock.shared.wheelConnected(self)
         prepareForNewConnection()
         if !Prefs.workshopMode {
             rememberWheel(peripheral)
@@ -943,6 +958,11 @@ extension BLEManager: CBCentralManagerDelegate {
 // MARK: - CBPeripheralDelegate
 
 extension BLEManager: CBPeripheralDelegate {
+    func peripheral(_ peripheral: CBPeripheral, didReadRSSI RSSI: NSNumber, error: Error?) {
+        guard error == nil else { return }
+        ProximityLock.shared.signal(RSSI.intValue, manager: self)
+    }
+
     func peripheral(_ peripheral: CBPeripheral, didDiscoverServices error: Error?) {
         guard let services = peripheral.services else { return }
         if let nordic = services.first(where: { $0.uuid == BLEManager.nordicService }) {
