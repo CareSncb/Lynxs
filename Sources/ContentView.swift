@@ -869,6 +869,7 @@ struct AtelierHiddenView: View {
                     NavigationLink { LoanView() } label: { Label("Roue de prêt", systemImage: "arrow.left.arrow.right.circle") }
                     NavigationLink { BatteryCellsView() } label: { Label("Cellules de la batterie", systemImage: "battery.100percent") }
                     if ble.isLdAp { NavigationLink { NosfetHubView() } label: { Label("Réglages d'origine (Leaperkim / Nosfet)", systemImage: "slider.horizontal.below.square.filled.and.square") } }
+                    if ble.isBegode { NavigationLink { BegodeSettingsView() } label: { Label("Réglages d'origine (Begode)", systemImage: "slider.horizontal.below.square.filled.and.square") } }
                 } header: {
                     Text(Business.name)
                 }

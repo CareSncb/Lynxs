@@ -122,4 +122,48 @@ final class BegodeProtocol: WheelProtocol {
             return true   // autres trames (firmware, BMS…) ignorées
         }
     }
+
+    // MARK: - Réglages de l'appli officielle Begode (décompilée : WheelCommandBuilder)
+    // Chaque octet est envoyé séparément avec un petit délai, comme EUC World / WheelLog.
+
+    private func seq(_ chars: [UInt8]) -> [WheelCommand] {
+        chars.map { WheelCommand([$0], delayAfter: 0.12) }
+    }
+    private static func clamp(_ v: Int, _ lo: Int, _ hi: Int) -> Int { min(max(v, lo), hi) }
+    private static func digit(_ v: Int) -> UInt8 { UInt8(48 + (v % 10)) }
+    /// Deux chiffres ASCII (dizaines, unités) comme SetPedalSpeed / SetPowerAlarm.
+    private static func twoDigits(_ v: Int) -> [UInt8] { [UInt8(48 + (v / 10) % 10), UInt8(48 + v % 10)] }
+
+    /// Volume du buzzer (1–9). Officiel : 'W' 'B' <chiffre>.
+    func begodeBeeperVolume(_ v: Int) -> [WheelCommand] { seq([0x57, 0x42, Self.digit(Self.clamp(v, 1, 9))]) }
+    /// Alarme de puissance en % (50–90, pas de 5). Officiel : 'W' 'P' <dizaines><unités>.
+    func begodePowerAlarm(_ v: Int) -> [WheelCommand] {
+        let c = (Self.clamp(v, 50, 90) / 5) * 5
+        return seq([0x57, 0x50] + Self.twoDigits(c))
+    }
+    /// Mode d'ambiance / éclairage (0–9). 'W' 'M' <chiffre>.
+    func begodeAmbientMode(_ v: Int) -> [WheelCommand] { seq([0x57, 0x4D, Self.digit(Self.clamp(v, 0, 9))]) }
+    /// Compensation d'angle des pédales (0–9). 'W' 'R' <chiffre>.
+    func begodeAngleCompensation(_ v: Int) -> [WheelCommand] { seq([0x57, 0x52, Self.digit(Self.clamp(v, 0, 9))]) }
+    /// Réglage « bridge » (0–9). 'W' 'U' <chiffre>.
+    func begodeBridge(_ v: Int) -> [WheelCommand] { seq([0x57, 0x55, Self.digit(Self.clamp(v, 0, 9))]) }
+    /// Désaturation / aimant faible (0–9). 'W' 'C' <chiffre>.
+    func begodeWeakMagnetic(_ v: Int) -> [WheelCommand] { seq([0x57, 0x43, Self.digit(Self.clamp(v, 0, 9))]) }
+    /// Fermeture du tilt (0–9). 'W' 'X' <chiffre>.
+    func begodeTiltClose(_ v: Int) -> [WheelCommand] { seq([0x57, 0x58, Self.digit(Self.clamp(v, 0, 9))]) }
+    /// Limite de courant (0–9). 'W' 'l' <chiffre>.
+    func begodeCurrentLimit(_ v: Int) -> [WheelCommand] { seq([0x57, 0x6C, Self.digit(Self.clamp(v, 0, 9))]) }
+    /// Palier d'arrêt en tilt : 0 → '>', 1 → '=', 2 → '<'.
+    func begodeTiltShutdownGear(_ i: Int) -> [WheelCommand] { seq([[0x3E, 0x3D, 0x3C][Self.clamp(i, 0, 2)]]) }
+    /// Ratio de réduction (taille de roue) : 60 → '<', 48 → '=', 45 → '>'.
+    func begodeReductionRatio(_ r: Int) -> [WheelCommand] {
+        let c: UInt8 = r >= 60 ? 0x3C : (r >= 48 ? 0x3D : 0x3E)
+        return seq([c])
+    }
+    /// Niveaux d'alarme : 0 = première coupée ('u'), 1 = deuxième coupée ('i'), 2 = toutes actives ('0').
+    func begodeAlarmLevel(_ level: Int) -> [WheelCommand] { seq([[0x75, 0x69, 0x30][Self.clamp(level, 0, 2)]]) }
+    func begodeBrakeCutoff(_ on: Bool) -> [WheelCommand] { seq([on ? 0x65 : 0x78]) }     // 'e' / 'x'
+    func begodeRunModeSwitch() -> [WheelCommand] { seq([0x2B, 0x2D]) }                    // '+' '-'
+    func begodeCalibrate() -> [WheelCommand] { seq([0x63, 0x79]) }                        // 'c' 'y'
+    func begodeUnits(miles: Bool) -> [WheelCommand] { seq([miles ? 0x6D : 0x67]) }        // 'm' / 'g'
 }

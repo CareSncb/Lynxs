@@ -921,3 +921,46 @@ Mise à jour du firmware	Firmware-update	Firmware update
 Serveur du fabricant injoignable : %@	Server van de fabrikant onbereikbaar: %@	Manufacturer server unreachable: %@
 Aucun firmware trouvé sur le serveur (code %lld).	Geen firmware gevonden op de server (code %lld).	No firmware found on the server (code %lld).
 Recherche sur le serveur du fabricant…	Zoeken op de server van de fabrikant…	Searching the manufacturer's server…
+Réglages d'origine (Begode)	Originele instellingen (Begode)	Factory settings (Begode)
+Réglages Begode	Begode-instellingen	Begode settings
+Connecte une roue Begode, Gotway ou Extreme Bull.	Verbind een Begode-, Gotway- of Extreme Bull-wiel.	Connect a Begode, Gotway or Extreme Bull wheel.
+Volume du buzzer : %lld	Buzzervolume: %lld	Buzzer volume: %lld
+Appliquer le volume	Volume toepassen	Apply volume
+Alarme de puissance	Vermogensalarm	Power alarm
+Appliquer l'alarme de puissance	Vermogensalarm toepassen	Apply power alarm
+Niveaux d'alarme	Alarmniveaus	Alarm levels
+1re coupée	1e uit	1st off
+2e coupée	2e uit	2nd off
+Toutes actives	Alle actief	All on
+Appliquer les alarmes	Alarmen toepassen	Apply alarms
+Alarmes et son	Alarmen en geluid	Alarms and sound
+Mode d'ambiance : %lld	Sfeermodus: %lld	Ambient mode: %lld
+Appliquer l'ambiance	Sfeer toepassen	Apply ambient
+Éclairage	Verlichting	Lighting
+Compensation d'angle : %lld	Hoekcompensatie: %lld	Angle compensation: %lld
+Appliquer la compensation	Compensatie toepassen	Apply compensation
+Fermeture du tilt : %lld	Tilt-sluiting: %lld	Tilt close: %lld
+Appliquer la fermeture du tilt	Tilt-sluiting toepassen	Apply tilt close
+Palier d'arrêt en tilt	Tilt-uitschakelstand	Tilt shutdown gear
+Palier 1	Stand 1	Gear 1
+Palier 2	Stand 2	Gear 2
+Palier 3	Stand 3	Gear 3
+Appliquer le palier	Stand toepassen	Apply gear
+Calibrer les pédales (roue à l'arrêt, bien droite)	Pedalen kalibreren (wiel stil, recht)	Calibrate pedals (wheel still, upright)
+Pédales et tilt	Pedalen en tilt	Pedals and tilt
+Limite de courant : %lld	Stroomlimiet: %lld	Current limit: %lld
+Appliquer la limite de courant	Stroomlimiet toepassen	Apply current limit
+Désaturation (aimant faible) : %lld	Veldverzwakking: %lld	Field weakening: %lld
+Appliquer la désaturation	Veldverzwakking toepassen	Apply field weakening
+Réglage « bridge » : %lld	Bridge-instelling: %lld	Bridge setting: %lld
+Appliquer le bridge	Bridge toepassen	Apply bridge
+Ratio de réduction	Reductieverhouding	Reduction ratio
+Appliquer le ratio	Verhouding toepassen	Apply ratio
+Moteur (atelier)	Motor (werkplaats)	Motor (workshop)
+Ces réglages modifient le comportement du moteur. La vitesse maximale reste fixée par le bridage 25 km/h de l'appli.	Deze instellingen wijzigen het gedrag van de motor. De maximumsnelheid blijft vastgelegd door de 25 km/u-begrenzing van de app.	These settings change how the motor behaves. Max speed stays fixed by the app's 25 km/h limiter.
+Coupure de frein : activer	Remonderbreking: inschakelen	Brake cutoff: enable
+Coupure de frein : désactiver	Remonderbreking: uitschakelen	Brake cutoff: disable
+Basculer le mode de conduite	Rijmodus wisselen	Toggle ride mode
+Afficher en km/h	Weergeven in km/u	Show in km/h
+Afficher en miles	Weergeven in mijl	Show in miles
+%@ envoyé	%@ verzonden	%@ sent

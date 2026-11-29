@@ -1,6 +1,9 @@
 "% vs référence" = "% t.o.v. referentie";
+"%@ envoyé" = "%@ verzonden";
 "0 s = incident" = "0 s = incident";
 "0 s = moment de l'incident. Les valeurs négatives sont avant, les positives après." = "0 s = moment van het incident. Negatieve waarden zijn ervoor, positieve erna.";
+"1re coupée" = "1e uit";
+"2e coupée" = "2e uit";
 "3 h" = "3 u";
 "A puis B" = "A en dan B";
 "Accepter et partager" = "Accepteren en delen";
@@ -15,6 +18,8 @@
 "Adresse du flux RSS" = "RSS-adres";
 "Adresse du robot (https://lynxdash-news….workers.dev)" = "Adres van de robot (https://lynxdash-news….workers.dev)";
 "Adresse ou lieu" = "Adres of plaats";
+"Afficher en km/h" = "Weergeven in km/u";
+"Afficher en miles" = "Weergeven in mijl";
 "Affichées (glisse pour réordonner)" = "Weergegeven (sleep om te herschikken)";
 "Ajouter" = "Toevoegen";
 "Ajouter la source" = "Bron toevoegen";
@@ -23,9 +28,11 @@
 "Ajouter une ligne" = "Regel toevoegen";
 "Ajouter une photo" = "Foto toevoegen";
 "Ajouter une prise à ma position" = "Stopcontact toevoegen op mijn locatie";
+"Alarme de puissance" = "Vermogensalarm";
 "Alarmes" = "Alarmen";
 "Alarmes de sécurité" = "Veiligheidsalarmen";
 "Alarmes du téléphone (son + vibration)" = "Telefoonalarmen (geluid + trillen)";
+"Alarmes et son" = "Alarmen en geluid";
 "Alerte PWM" = "PWM-alarm";
 "Alerte de vitesse" = "Snelheidsalarm";
 "Alerte météo au départ" = "Weeralarm bij vertrek";
@@ -53,7 +60,18 @@
 "Appeler" = "Bellen";
 "Appliquer" = "Toepassen";
 "Appliquer %lld modification(s)" = "%lld wijziging(en) toepassen";
+"Appliquer l'alarme de puissance" = "Vermogensalarm toepassen";
+"Appliquer l'ambiance" = "Sfeer toepassen";
+"Appliquer la compensation" = "Compensatie toepassen";
+"Appliquer la désaturation" = "Veldverzwakking toepassen";
+"Appliquer la fermeture du tilt" = "Tilt-sluiting toepassen";
+"Appliquer la limite de courant" = "Stroomlimiet toepassen";
 "Appliquer la vitesse max" = "Maximumsnelheid toepassen";
+"Appliquer le bridge" = "Bridge toepassen";
+"Appliquer le palier" = "Stand toepassen";
+"Appliquer le ratio" = "Verhouding toepassen";
+"Appliquer le volume" = "Volume toepassen";
+"Appliquer les alarmes" = "Alarmen toepassen";
 "Appuyer pour parler" = "Drukken om te praten";
 "Après 4 s de pavés, la roue passe en pédales souples ; après 15 s de route lisse, elle revient au réglage choisi. Une annonce vocale prévient à chaque changement. Teste d'abord à faible vitesse : certaines roues réagissent fort au changement de pédales." = "Na 4 s kasseien schakelt het wiel naar zachte pedalen; na 15 s glad wegdek keert het terug naar de gekozen instelling. Een gesproken melding waarschuwt bij elke wijziging. Test eerst aan lage snelheid: sommige wielen reageren sterk op een pedaalwijziging.";
 "Après une chute probable, un compte à rebours de 30 s démarre avec sirène. Sans réponse : iOS prépare un SMS avec ta position (tu dois appuyer sur Envoyer, Apple n'autorise pas l'envoi automatique). Pour un envoi 100 % automatique, ton contact installe l'appli gratuite « ntfy » et s'abonne au même sujet (choisis un nom unique, ex. gyrocare-ton-prenom-1234)." = "Na een waarschijnlijke val start een aftelling van 30 s met sirene. Zonder reactie bereidt iOS een sms met je locatie voor (je moet op Verzenden tikken, Apple staat automatisch verzenden niet toe). Voor 100 % automatisch verzenden installeert je contact de gratis app « ntfy » en abonneert zich op hetzelfde onderwerp (kies een unieke naam, bv. gyrocare-jouw-naam-1234).";
@@ -85,6 +103,7 @@
 "Autoriser la position" = "Locatie toestaan";
 "Autoriser les notifications" = "Meldingen toestaan";
 "Autres roues comparées" = "Andere vergeleken wielen";
+"Basculer le mode de conduite" = "Rijmodus wisselen";
 "Batterie" = "Batterij";
 "Batterie annoncée par la roue" = "Batterij volgens het wiel";
 "Batterie chargée, roue réchauffée. Lance le test puis fais plusieurs accélérations franches pendant 60 secondes, en sécurité. L'appli mesure la chute de tension sous charge." = "Batterij geladen, wiel opgewarmd. Start de test en accelereer meerdere keren stevig gedurende 60 seconden, veilig. De app meet de spanningsval onder belasting.";
@@ -127,6 +146,7 @@
 "Calibrage terminé ✓" = "Kalibratie voltooid ✓";
 "Calibrer (je roule seul, sans sac)" = "Kalibreren (ik rij alleen, zonder tas)";
 "Calibrer le niveau (gyroscope)" = "Waterpas kalibreren (gyroscoop)";
+"Calibrer les pédales (roue à l'arrêt, bien droite)" = "Pedalen kalibreren (wiel stil, recht)";
 "Capacité apprise du pack" = "Geleerde capaciteit van het pack";
 "Capacité batterie" = "Batterijcapaciteit";
 "Carnet de santé pour la revente (PDF)" = "Gezondheidsrapport voor verkoop (PDF)";
@@ -146,6 +166,7 @@
 "Cellules de la batterie" = "Batterijcellen";
 "Certificat de bridage (PDF)" = "Begrenzingscertificaat (pdf)";
 "Ces informations apparaissent en en-tête des devis, factures et fiches diagnostic." = "Deze gegevens verschijnen bovenaan offertes, facturen en diagnosefiches.";
+"Ces réglages modifient le comportement du moteur. La vitesse maximale reste fixée par le bridage 25 km/h de l'appli." = "Deze instellingen wijzigen het gedrag van de motor. De maximumsnelheid blijft vastgelegd door de 25 km/u-begrenzing van de app.";
 "Ces réglages vont être remplacés" = "Deze instellingen worden vervangen";
 "Cette roue ne permet pas d'être verrouillée à distance. D'après WheelLog, seules les InMotion récentes (P6, V12, V13, V14…) ont cette commande : Leaperkim, Begode, Nosfet et Kingsong ne l'ont pas." = "Dit wiel kan niet op afstand vergrendeld worden. Volgens WheelLog hebben enkel recente InMotion-wielen (P6, V12, V13, V14…) deze opdracht: Leaperkim, Begode, Nosfet en Kingsong niet.";
 "Changer de lien" = "Link wijzigen";
@@ -187,6 +208,7 @@
 "Commandes Siri" = "Siri-opdrachten";
 "Comparer au modèle" = "Vergelijken met model";
 "Comparer aux roues du même modèle" = "Vergelijken met wielen van hetzelfde model";
+"Compensation d'angle : %lld" = "Hoekcompensatie: %lld";
 "Compteur" = "Kilometerteller";
 "Conditions idéales pour rouler" = "Ideale omstandigheden om te rijden";
 "Conduite" = "Rijden";
@@ -201,6 +223,7 @@
 "Connecte ta roue pour joindre son diagnostic automatiquement" = "Verbind je wiel om de diagnose automatisch toe te voegen";
 "Connecte une Nosfet pour accéder à ses réglages." = "Verbind een Nosfet om de instellingen te openen.";
 "Connecte une Nosfet." = "Verbind een Nosfet.";
+"Connecte une roue Begode, Gotway ou Extreme Bull." = "Verbind een Begode-, Gotway- of Extreme Bull-wiel.";
 "Connecte une roue Leaperkim ou Nosfet récente pour accéder à ses réglages." = "Verbind een recent Leaperkim- of Nosfet-wiel om de instellingen te openen.";
 "Connecte une roue Leaperkim ou Nosfet récente." = "Verbind een recent Leaperkim- of Nosfet-wiel.";
 "Connecte une roue pour la voir ici." = "Verbind een wiel om het hier te zien.";
@@ -216,6 +239,8 @@
 "Correction de tension" = "Spanningscorrectie";
 "Couper l'intercom" = "Intercom uitschakelen";
 "Couper la sirène" = "Sirene uitzetten";
+"Coupure de frein : activer" = "Remonderbreking: inschakelen";
+"Coupure de frein : désactiver" = "Remonderbreking: uitschakelen";
 "Courant BMS droit" = "Stroom BMS rechts";
 "Courant BMS gauche" = "Stroom BMS links";
 "Courant BMS gauche / droit" = "Stroom BMS links / rechts";
@@ -280,6 +305,7 @@
 "Démarre ou arrête le partage de position en direct." = "Start of stopt het live delen van je locatie.";
 "Démarrer le test (60 s)" = "Test starten (60 s)";
 "Démarrer un trajet maintenant" = "Nu een rit starten";
+"Désaturation (aimant faible) : %lld" = "Veldverzwakking: %lld";
 "Désignation" = "Omschrijving";
 "Détecter les chocs automatiquement" = "Schokken automatisch detecteren";
 "Détection de chute" = "Valdetectie";
@@ -329,6 +355,7 @@
 "Fait klaxonner ta gyroroue." = "Laat je monowiel claxonneren.";
 "Ferme" = "Stevig";
 "Fermer" = "Sluiten";
+"Fermeture du tilt : %lld" = "Tilt-sluiting: %lld";
 "Fermeté fine" = "Fijne stevigheid";
 "Feux et itinéraires" = "Lichten en routes";
 "Feux rouges et meilleur itinéraire" = "Verkeerslichten en beste route";
@@ -434,6 +461,7 @@
 "Lignes" = "Regels";
 "Limite" = "Limiet";
 "Limite actuelle" = "Huidige limiet";
+"Limite de courant : %lld" = "Stroomlimiet: %lld";
 "Limite envoyée à la roue quand le casque la débride. Sans casque, la roue reste à 25 km/h." = "Limiet die naar het wiel wordt gestuurd als de helm het ontgrendelt. Zonder helm blijft het wiel op 25 km/u.";
 "Limite lue sur la roue : 25 km/h" = "Limiet gelezen op het wiel: 25 km/u";
 "Limites lues dans la roue" = "Limieten gelezen in het wiel";
@@ -473,6 +501,7 @@
 "Mode atelier" = "Werkplaatsmodus";
 "Mode autorisé sur la voie publique en Belgique (engin de déplacement motorisé)" = "Modus toegestaan op de openbare weg in België (gemotoriseerd voortbewegingstoestel)";
 "Mode basse vitesse" = "Lagesnelheidsmodus";
+"Mode d'ambiance : %lld" = "Sfeermodus: %lld";
 "Mode des pédales" = "Pedaalmodus";
 "Mode haute vitesse" = "Hogesnelheidsmodus";
 "Mode manuel de l'appli officielle : installe une version donnée par Nosfet (retour en arrière, version de test)." = "Handmatige modus van de officiële app: installeert een door Nosfet opgegeven versie (terugkeren, testversie).";
@@ -485,6 +514,7 @@
 "Modèle, kilométrage, batterie, cellules, erreurs et débridages détectés, chiffrés. Jamais ta position." = "Model, kilometerstand, batterij, cellen, fouten en gedetecteerde ontgrendelingen, versleuteld. Nooit je locatie.";
 "Mon garage" = "Mijn garage";
 "Moteur" = "Motor";
+"Moteur (atelier)" = "Motor (werkplaats)";
 "Motif" = "Reden";
 "Moyen" = "Gemiddeld";
 "Moyennes" = "Gemiddeld";
@@ -496,6 +526,7 @@
 "Ne pas toucher" = "Niet wijzigen";
 "Ne plus être suivi par l'atelier" = "Niet meer gevolgd worden door de werkplaats";
 "News" = "Nieuws";
+"Niveaux d'alarme" = "Alarmniveaus";
 "Nom" = "Naam";
 "Nom (ex. Café du Parc)" = "Naam (bv. Café du Parc)";
 "Nom (ex. centre-ville)" = "Naam (bv. centrum)";
@@ -546,6 +577,10 @@
 "PWM" = "PWM";
 "PWM max" = "Max. PWM";
 "Pack batterie" = "Batterijpakket";
+"Palier 1" = "Stand 1";
+"Palier 2" = "Stand 2";
+"Palier 3" = "Stand 3";
+"Palier d'arrêt en tilt" = "Tilt-uitschakelstand";
 "Paliers de batterie (10 %)" = "Batterijstappen (10 %)";
 "Par défaut, débrider demande le code atelier Gyrocare. Sur l'iPhone de l'atelier, active ce réglage (avec le code) pour débrider sans code tes propres roues. Les roues bridées définitivement demandent toujours le code." = "Standaard vraagt ontgrendelen de werkplaatscode van Gyrocare. Activeer deze instelling (met de code) op de iPhone van de werkplaats om je eigen wielen zonder code te ontgrendelen. Definitief begrensde wielen vragen altijd de code.";
 "Partage" = "Delen";
@@ -624,6 +659,7 @@
 "Publiée le" = "Gepubliceerd op";
 "Puissance réelle" = "Werkelijk vermogen";
 "Pédales" = "Pedalen";
+"Pédales et tilt" = "Pedalen en tilt";
 "Pédales souples automatiques sur les pavés" = "Automatisch zachte pedalen op kasseien";
 "Pédales souples sous la pluie (à l'arrêt)" = "Zachte pedalen bij regen (bij stilstand)";
 "Pédales sur route lisse" = "Pedalen op glad wegdek";
@@ -642,6 +678,7 @@
 "Rappel quand la température change" = "Herinnering bij temperatuurwijziging";
 "Rappel sécurité" = "Veiligheidsterugroeping";
 "Rapport pour l'assurance" = "Rapport voor de verzekering";
+"Ratio de réduction" = "Reductieverhouding";
 "Recherche des roues… Allume ta roue." = "Wielen zoeken… Zet je wiel aan.";
 "Recherche des rues éclairées…" = "Verlichte straten zoeken…";
 "Recherche sur le serveur Nosfet…" = "Zoeken op de Nosfet-server…";
@@ -704,12 +741,15 @@
 "Rumeur" = "Gerucht";
 "Rédaction du journal…" = "Logboek wordt geschreven…";
 "Réglables seulement quand le casque a débridé la roue. Au rebridage, le mode haute vitesse est coupé et la roue revient à 25 km/h." = "Alleen instelbaar wanneer de helm het wiel heeft vrijgegeven. Bij het opnieuw begrenzen wordt de hogesnelheidsmodus uitgeschakeld en gaat het wiel terug naar 25 km/u.";
+"Réglage « bridge » : %lld" = "Bridge-instelling: %lld";
 "Réglages" = "Instellingen";
+"Réglages Begode" = "Begode-instellingen";
 "Réglages Nosfet" = "Nosfet-instellingen";
 "Réglages appliqués ✓" = "Instellingen toegepast ✓";
 "Réglages avancés" = "Geavanceerde instellingen";
 "Réglages avancés (montre, alarmes, diagnostic)" = "Geavanceerde instellingen (watch, alarmen, diagnose)";
 "Réglages bruts (24 octets)" = "Ruwe instellingen (24 bytes)";
+"Réglages d'origine (Begode)" = "Originele instellingen (Begode)";
 "Réglages d'origine (Leaperkim / Nosfet)" = "Originele instellingen (Leaperkim / Nosfet)";
 "Réglages d'origine de la roue" = "Originele instellingen van het wiel";
 "Réglages de conduite et de la roue" = "Rij- en wielinstellingen";
@@ -811,6 +851,7 @@
 "Tous les utilisateurs de l'appli vont la rechercher autour d'eux. Pense aussi à porter plainte." = "Alle gebruikers van de app gaan het rondom zich zoeken. Doe ook aangifte bij de politie.";
 "Tout" = "Alles";
 "Tout marquer comme lu" = "Alles als gelezen markeren";
+"Toutes actives" = "Alle actief";
 "Toutes les fonctions de l'appli officielle Nosfet. Les réglages de vitesse ne s'ouvrent que quand le casque a débridé la roue." = "Alle functies van de officiële Nosfet-app. De snelheidsinstellingen openen alleen wanneer de helm het wiel heeft vrijgegeven.";
 "Toutes les fonctions de l'appli officielle de la roue. Les réglages de vitesse ne s'ouvrent que quand le casque a débridé la roue." = "Alle functies van de officiële app van het wiel. De snelheidsinstellingen openen alleen wanneer de helm het wiel heeft vrijgegeven.";
 "Toutes les news (sinon rumeurs et nouveaux modèles)" = "Al het nieuws (anders geruchten en nieuwe modellen)";
@@ -865,6 +906,7 @@
 "Volume" = "Volume";
 "Volume de la roue" = "Volume van het wiel";
 "Volume des annonces selon la vitesse" = "Volume van meldingen volgens snelheid";
+"Volume du buzzer : %lld" = "Buzzervolume: %lld";
 "Véhicule" = "Voertuig";
 "Vérification de la limite…" = "Limiet controleren…";
 "Vérifie d'abord la mise à jour." = "Controleer eerst op een update.";
@@ -900,6 +942,7 @@
 "À surveiller" = "Op te volgen";
 "À utiliser seulement si la roue est restée en mode mise à jour." = "Alleen gebruiken als het wiel in updatemodus is gebleven.";
 "Écart mesuré" = "Gemeten afwijking";
+"Éclairage" = "Verlichting";
 "Écran Contrôle (police)" = "Controlescherm (politie)";
 "Écran verrouillé et Apple Watch" = "Vergrendelscherm en Apple Watch";
 "Énergie par km (à vitesse égale)" = "Energie per km (bij gelijke snelheid)";

@@ -497,6 +497,17 @@ final class BLEManager: NSObject, ObservableObject {
 
     var supportsLock: Bool { proto?.supportsLock ?? false }
 
+    // MARK: Réglages Begode (appli officielle décompilée)
+
+    var isBegode: Bool { proto is BegodeProtocol && state == .connected }
+    var begodeProto: BegodeProtocol? { proto as? BegodeProtocol }
+
+    /// Envoie une séquence de réglage Begode. Les réglages liés à la vitesse restent sous le bridage.
+    func begodeSend(_ commands: [WheelCommand]) {
+        guard isBegode, !commands.isEmpty else { return }
+        send(commands)
+    }
+
     // MARK: Protocole LdAp (Leaperkim & Nosfet, firmware récent — appli officielle « laoniao »)
 
     /// Roue qui parle le protocole LdAp : Nosfet, ou Leaperkim/Veteran à firmware récent (Lynx, Lynx S…).
