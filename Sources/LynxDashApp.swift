@@ -16,6 +16,7 @@ struct LynxDashApp: App {
         NewsStore.registerBackground()
         NewsStore.schedule()
         HazardReporter.shared.start()
+        TheftNetwork.shared.start()
     }
 
     var body: some Scene {

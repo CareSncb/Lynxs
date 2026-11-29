@@ -34,6 +34,8 @@ struct WheelProfile: Codable {
     /// Calibrage GPS : vitesse réelle / vitesse affichée par la roue.
     var speedFactor: Double?
     var speedFactorSamples: Int?
+    /// Capacité réelle du pack apprise par la jauge d'énergie (Wh).
+    var capacityWh: Double?
 }
 
 final class ProfileStore {

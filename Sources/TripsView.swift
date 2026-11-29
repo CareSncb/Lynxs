@@ -49,6 +49,18 @@ struct TripsView: View {
                     NavigationLink { HazardMapView() } label: {
                         Label("Dangers signalés", systemImage: "exclamationmark.triangle.fill")
                     }
+                    NavigationLink { EcoSpeedView() } label: {
+                        Label("Batterie réelle et vitesse économe", systemImage: "leaf.fill")
+                    }
+                    NavigationLink { SurfaceMapView() } label: {
+                        Label("Carte des revêtements (pavés)", systemImage: "square.grid.3x3.fill")
+                    }
+                    NavigationLink { TheftNetworkView() } label: {
+                        Label("Réseau anti-vol", systemImage: "shield.lefthalf.filled")
+                    }
+                    NavigationLink { IntercomView() } label: {
+                        Label("Intercom de groupe", systemImage: "person.wave.2.fill")
+                    }
                     NavigationLink { StopLearningView() } label: {
                         Label("Feux rouges et meilleur itinéraire", systemImage: "light.beacon.max.fill")
                     }

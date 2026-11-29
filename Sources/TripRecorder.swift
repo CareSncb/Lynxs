@@ -77,6 +77,12 @@ final class TripRecorder: NSObject, ObservableObject, CLLocationManagerDelegate 
     }
 
     private let location = CLLocationManager()
+    // Trace sans GPS (tunnel, parking) : estimée avec la vitesse de la roue et la boussole
+    private var compassHeading: Double?
+    private var compassOffset: Double?
+    private var lastCourse: Double?
+    private var deadReckoning: (lat: Double, lon: Double, since: Date)?
+    @Published private(set) var usingDeadReckoning = false
     private var trip: Trip?
     private var startTotal: Double?
     private var lastSampleTime = Date.distantPast
@@ -112,7 +118,7 @@ final class TripRecorder: NSObject, ObservableObject, CLLocationManagerDelegate 
         locationActive = true
         location.allowsBackgroundLocationUpdates = location.authorizationStatus == .authorizedAlways
             || location.authorizationStatus == .authorizedWhenInUse
-        location.startUpdatingLocation()
+        location.startUpdatingLocation(); location.startUpdatingHeading()
     }
 
     /// Position ponctuelle (utilisée par l'alerte de chute).
@@ -131,7 +137,7 @@ final class TripRecorder: NSObject, ObservableObject, CLLocationManagerDelegate 
             locationActive = true
             location.allowsBackgroundLocationUpdates = location.authorizationStatus == .authorizedAlways
                 || location.authorizationStatus == .authorizedWhenInUse
-            location.startUpdatingLocation()
+            location.startUpdatingLocation(); location.startUpdatingHeading()
         }
         if Prefs.workshopMode { return }
 
@@ -164,10 +170,35 @@ final class TripRecorder: NSObject, ObservableObject, CLLocationManagerDelegate 
 
         let loc = Prefs.gpsEnabled ? lastLocation : nil
         let fresh = loc.map { now.timeIntervalSince($0.timestamp) < 5 } ?? false
+        var lat = fresh ? loc?.coordinate.latitude : nil
+        var lon = fresh ? loc?.coordinate.longitude : nil
+        if fresh {
+            deadReckoning = nil
+            usingDeadReckoning = false
+            // Le téléphone n'est pas forcément dans l'axe de la roue (poche, sac) : on mémorise
+            // l'écart entre la boussole et la vraie direction GPS, pour ne suivre que les virages.
+            if let l = loc, l.course >= 0, l.speed > 3, let c = compassHeading { compassOffset = l.course - c }
+            lastCourse = loc.flatMap { $0.course >= 0 ? $0.course : nil } ?? lastCourse
+        } else if Prefs.gpsEnabled, abs(d.speed) >= 2,
+                  let heading = compassHeading.flatMap({ c in compassOffset.map { c + $0 } }) ?? lastCourse {
+            // Départ : dernier point GPS (ou dernier point estimé). Pas plus de 5 min sans GPS.
+            if deadReckoning == nil, let l = loc, now.timeIntervalSince(l.timestamp) < 60 {
+                deadReckoning = (l.coordinate.latitude, l.coordinate.longitude, now)
+            }
+            if let dr = deadReckoning, now.timeIntervalSince(dr.since) < 300 {
+                let meters = abs(d.speed) / 3.6 * dt
+                let rad = heading * .pi / 180
+                let nLat = dr.lat + meters * cos(rad) / 111_000
+                let nLon = dr.lon + meters * sin(rad) / (111_000 * cos(dr.lat * .pi / 180))
+                deadReckoning = (nLat, nLon, dr.since)
+                lat = nLat; lon = nLon
+                usingDeadReckoning = true
+            }
+        }
         t.samples.append(TripSample(
             t: now.timeIntervalSince(t.start),
-            lat: fresh ? loc?.coordinate.latitude : nil,
-            lon: fresh ? loc?.coordinate.longitude : nil,
+            lat: lat,
+            lon: lon,
             speed: abs(d.speed),
             pwm: d.hasPWM ? d.pwm : nil,
             voltage: d.voltage,
@@ -229,7 +260,7 @@ final class TripRecorder: NSObject, ObservableObject, CLLocationManagerDelegate 
             location.allowsBackgroundLocationUpdates = location.authorizationStatus == .authorizedAlways
                 || location.authorizationStatus == .authorizedWhenInUse
             location.showsBackgroundLocationIndicator = true
-            location.startUpdatingLocation()
+            location.startUpdatingLocation(); location.startUpdatingHeading()
             locationActive = true
         }
     }
@@ -240,7 +271,7 @@ final class TripRecorder: NSObject, ObservableObject, CLLocationManagerDelegate 
         isRecording = false
         LiveShare.shared.tripStateChanged(recording: false)
         if !LiveShare.shared.active && (ZoneManager.shared.zones.isEmpty || BLEManager.shared.state != .connected) {
-            location.stopUpdatingLocation()
+            location.stopUpdatingLocation(); location.stopUpdatingHeading()
             locationActive = false
         }
         if t.samples.count >= 10 {
@@ -254,14 +285,14 @@ final class TripRecorder: NSObject, ObservableObject, CLLocationManagerDelegate 
     func releaseLocationIfIdle() {
         guard trip == nil, !LiveShare.shared.active, !GroupRide.shared.active,
               BLEManager.shared.state != .connected else { return }
-        location.stopUpdatingLocation()
+        location.stopUpdatingLocation(); location.stopUpdatingHeading()
         locationActive = false
     }
 
     func wheelDisconnected() {
         if trip == nil {
             if LiveShare.shared.active || GroupRide.shared.active { return }
-            location.stopUpdatingLocation()
+            location.stopUpdatingLocation(); location.stopUpdatingHeading()
             locationActive = false
             return
         }
@@ -284,6 +315,11 @@ final class TripRecorder: NSObject, ObservableObject, CLLocationManagerDelegate 
     }
 
     func locationManager(_ manager: CLLocationManager, didFailWithError error: Error) {}
+
+    func locationManager(_ manager: CLLocationManager, didUpdateHeading newHeading: CLHeading) {
+        guard newHeading.headingAccuracy >= 0, newHeading.headingAccuracy < 30 else { return }
+        compassHeading = newHeading.trueHeading >= 0 ? newHeading.trueHeading : newHeading.magneticHeading
+    }
 
     func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
         if manager.authorizationStatus == .authorizedWhenInUse { manager.requestAlwaysAuthorization() }

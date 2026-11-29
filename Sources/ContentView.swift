@@ -76,6 +76,8 @@ struct FallAlertView: View {
 struct ContentView: View {
     @EnvironmentObject var ble: BLEManager
     @ObservedObject private var recorder = TripRecorder.shared
+    @ObservedObject private var gauge = BatteryGauge.shared
+    private var shownBattery: Double { gauge.percent ?? ble.data.batteryPercent }
     @ObservedObject private var safety = SafetyMonitor.shared
     @State private var showScanner = false
     @State private var showHandlebar = false
@@ -225,10 +227,13 @@ struct ContentView: View {
                     }
                 VStack(alignment: .leading, spacing: 6) {
                     HStack(alignment: .firstTextBaseline, spacing: 2) {
-                        Text(connected ? String(format: "%.0f", ble.data.batteryPercent) : "—")
+                        Text(connected ? String(format: "%.0f", shownBattery) : "—")
                             .font(.system(size: 48, weight: .heavy, design: .rounded))
                             .monospacedDigit()
                         Text("%").font(.title3.bold())
+                        if connected, gauge.percent != nil {
+                            Text("réel").font(.caption2.bold()).foregroundStyle(.white.opacity(0.75)).padding(.leading, 2)
+                        }
                         Spacer()
                         Text("GYROCARE")
                             .font(.caption.weight(.black))
@@ -242,8 +247,8 @@ struct ContentView: View {
                         ZStack(alignment: .leading) {
                             Capsule().fill(Color.white.opacity(0.15))
                             Capsule().fill(batteryGradient)
-                                .frame(width: geo.size.width * (connected ? max(0, min(1, ble.data.batteryPercent / 100)) : 0))
-                                .animation(.easeOut(duration: 0.8), value: ble.data.batteryPercent)
+                                .frame(width: geo.size.width * (connected ? max(0, min(1, shownBattery / 100)) : 0))
+                                .animation(.easeOut(duration: 0.8), value: shownBattery)
                         }
                     }
                     .frame(height: 8)
@@ -263,7 +268,7 @@ struct ContentView: View {
     }
 
     private var batteryGradient: LinearGradient {
-        let p = ble.data.batteryPercent
+        let p = shownBattery
         let colors: [Color] = p < 20 ? [Theme.ember, .red] : (p < 40 ? [Theme.ember, Theme.accent] : [Theme.ember, Theme.accent, Theme.gold])
         return LinearGradient(colors: colors, startPoint: .leading, endPoint: .trailing)
     }

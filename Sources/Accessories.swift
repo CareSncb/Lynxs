@@ -52,7 +52,7 @@ enum AutoVolume {
 // MARK: - Bouton guidon (télécommande selfie Bluetooth ou bouton Flic)
 
 /// Les télécommandes selfie Bluetooth (2-3 €) envoient « volume + ». On écoute le volume :
-/// 1 appui = klaxon, 2 appuis rapides = phare. Le volume est remis à sa valeur juste après.
+/// 1 appui = klaxon, 2 appuis rapides = phare, 3 appuis = parler à l’intercom. Le volume est remis à sa valeur juste après.
 @MainActor
 final class HandlebarButton: ObservableObject {
     static let shared = HandlebarButton()
@@ -97,7 +97,10 @@ final class HandlebarButton: ObservableObject {
     private func fire() {
         let n = presses
         presses = 0
-        if n >= 2 {
+        if n >= 3 {
+            Intercom.shared.toggleTalk()
+            lastPress = Intercom.shared.pushed ? "Intercom : tu parles" : "Intercom"
+        } else if n == 2 {
             lightOn.toggle()
             BLEManager.shared.setLight(lightOn ? .on : .off)
             lastPress = lightOn ? "Phare allumé" : "Phare éteint"

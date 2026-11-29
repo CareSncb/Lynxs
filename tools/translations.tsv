@@ -474,7 +474,7 @@ Dernier appui	Laatste druk	Last press
 Détecter les chocs automatiquement	Schokken automatisch detecteren	Detect impacts automatically
 Effacer	Wissen	Delete
 Fais quelques trajets de plus de 500 m pour obtenir ton score de conduite.	Maak een paar ritten van meer dan 500 m om je rijscore te krijgen.	Do a few rides longer than 500 m to get your riding score.
-Fixe une télécommande selfie Bluetooth au guidon et associe-la dans Réglages → Bluetooth. 1 appui = klaxon, 2 appuis rapides = phare. Bouton Flic : dans l'appli Flic, choisis l'action Raccourcis puis « Klaxonner » ou « Phare ».	Bevestig een Bluetooth-selfieknop aan het stuur en koppel hem in Instellingen → Bluetooth. 1 druk = claxon, 2 snelle drukken = koplamp. Flic-knop: kies in de Flic-app de actie Opdrachten en dan « Klaxonner » of « Phare ».	Mount a Bluetooth selfie remote on the handlebar and pair it in Settings → Bluetooth. 1 press = horn, 2 quick presses = headlight. Flic button: in the Flic app, choose the Shortcuts action then « Klaxonner » or « Phare ».
+Fixe une télécommande selfie Bluetooth au guidon et associe-la dans Réglages → Bluetooth. 1 appui = klaxon, 2 appuis rapides = phare, 3 appuis = parler à l’intercom. Bouton Flic : dans l'appli Flic, choisis l'action Raccourcis puis « Klaxonner » ou « Phare ».	Bevestig een Bluetooth-selfieknop aan het stuur en koppel hem in Instellingen → Bluetooth. 1 druk = claxon, 2 snelle drukken = koplamp, 3 drukken = spreken via de intercom. Flic-knop: kies in de Flic-app de actie Opdrachten en dan « Klaxonner » of « Phare ».	Mount a Bluetooth selfie remote on the handlebar and pair it in Settings → Bluetooth. 1 press = horn, 2 quick presses = headlight, 3 presses = talk on the intercom. Flic button: in the Flic app, choose the Shortcuts action then « Klaxonner » or « Phare ».
 Fonctionne aussi depuis l'Apple Watch et les AirPods / le casque, sans toucher le téléphone.	Werkt ook vanaf de Apple Watch en AirPods / de helm, zonder de telefoon aan te raken.	Also works from the Apple Watch and AirPods / the helmet, without touching the phone.
 Heure	Uur	Time
 Images à partager	Afbeeldingen om te delen	Images to share
@@ -566,3 +566,56 @@ Les deux à la suite	Beide na elkaar	Both in a row
 Touche ▶ pour essayer, puis choisis celle qui bipe	Tik op ▶ om te proberen en kies de opdracht die piept	Tap ▶ to try, then pick the one that beeps
 Le choix est enregistré pour cette roue et utilisé par le klaxon, la montre, Siri et le bouton guidon.	De keuze wordt voor dit wiel bewaard en gebruikt door de claxon, het horloge, Siri en de stuurknop.	The choice is saved for this wheel and used by the horn, the watch, Siri and the handlebar button.
 Modèle (firmware)	Model (firmware)	Model (firmware)
+Batterie réelle et vitesse économe	Echte batterij en zuinige snelheid	True battery and eco speed
+Carte des revêtements (pavés)	Kaart van wegdekken (kasseien)	Road surface map (cobbles)
+Réseau anti-vol	Antidiefstalnetwerk	Anti-theft network
+Intercom de groupe	Groepsintercom	Group intercom
+réel	echt	true
+Batterie réelle	Echte batterij	True battery
+Batterie annoncée par la roue	Batterij volgens het wiel	Battery reported by the wheel
+Capacité apprise du pack	Geleerde capaciteit van het pack	Learned pack capacity
+Consommation selon la vitesse	Verbruik volgens snelheid	Consumption by speed
+Pour arriver à destination	Om je bestemming te bereiken	To reach your destination
+Batterie et vitesse économe	Batterij en zuinige snelheid	Battery and eco speed
+Connecte la roue pour calculer avec sa batterie actuelle.	Verbind het wiel om met de huidige batterij te rekenen.	Connect the wheel to calculate with its current battery.
+Le vrai pourcentage s'affiche après 20 s à l'arrêt, roue connectée.	Het echte percentage verschijnt na 20 s stilstand met verbonden wiel.	The true percentage appears after 20 s at rest with the wheel connected.
+Le pourcentage de la roue suit la tension : il chute en côte et remonte à l'arrêt. Le vrai pourcentage compte l'énergie réellement consommée. La capacité du pack s'apprend toute seule après une sortie qui vide au moins 15 % de la batterie.	Het percentage van het wiel volgt de spanning: het zakt bergop en stijgt weer bij stilstand. Het echte percentage telt de werkelijk verbruikte energie. De capaciteit van het pack wordt vanzelf geleerd na een rit die minstens 15 % van de batterij gebruikt.	The wheel's percentage follows the voltage: it drops uphill and rises again at rest. The true percentage counts the energy actually used. Pack capacity is learned automatically after a ride that uses at least 15 % of the battery.
+Roule encore un peu à différentes vitesses : il faut au moins une minute de roulage stable par vitesse.	Rij nog wat aan verschillende snelheden: er is minstens een minuut stabiel rijden per snelheid nodig.	Ride a bit more at different speeds: at least one minute of steady riding per speed is needed.
+Revêtements	Wegdekken	Road surfaces
+Rugueux	Ruw	Rough
+Pavés	Kasseien	Cobbles
+Lisse	Glad	Smooth
+Pédales souples automatiques sur les pavés	Automatisch zachte pedalen op kasseien	Automatic soft pedals on cobbles
+Pédales sur route lisse	Pedalen op glad wegdek	Pedals on smooth roads
+Moyennes	Gemiddeld	Medium
+Dures	Hard	Hard
+Mesuré par les vibrations de l'iPhone pendant que tu roules (au guidon ou en poche), et partagé anonymement avec ton club, ou avec tous les utilisateurs si tu n'as pas de club.	Gemeten met de trillingen van de iPhone tijdens het rijden (op het stuur of in je zak) en anoniem gedeeld met je club, of met alle gebruikers als je geen club hebt.	Measured from the iPhone's vibrations while you ride (on the handlebar or in your pocket) and shared anonymously with your club, or with all users if you have no club.
+Après 4 s de pavés, la roue passe en pédales souples ; après 15 s de route lisse, elle revient au réglage choisi. Une annonce vocale prévient à chaque changement. Teste d'abord à faible vitesse : certaines roues réagissent fort au changement de pédales.	Na 4 s kasseien schakelt het wiel naar zachte pedalen; na 15 s glad wegdek keert het terug naar de gekozen instelling. Een gesproken melding waarschuwt bij elke wijziging. Test eerst aan lage snelheid: sommige wielen reageren sterk op een pedaalwijziging.	After 4 s of cobbles, the wheel switches to soft pedals; after 15 s of smooth road, it returns to the chosen setting. A voice announcement warns at each change. Test at low speed first: some wheels react strongly to a pedal change.
+Participer au réseau anti-vol	Deelnemen aan het antidiefstalnetwerk	Join the anti-theft network
+Roues volées recherchées	Gezochte gestolen wielen	Stolen wheels being searched
+Dernière roue volée croisée	Laatst gekruiste gestolen wiel	Last stolen wheel passed
+Ton iPhone écoute les roues allumées autour de toi. Si l'une d'elles a été déclarée volée, sa position est envoyée à son propriétaire, chiffrée et sans ton nom. Tu ne vois rien, et ça consomme très peu de batterie.	Je iPhone luistert naar ingeschakelde wielen rondom je. Als er een als gestolen is gemeld, wordt de positie versleuteld en zonder je naam naar de eigenaar gestuurd. Je merkt er niets van en het verbruikt heel weinig batterij.	Your iPhone listens for powered-on wheels around you. If one has been reported stolen, its position is sent to the owner, encrypted and without your name. You see nothing, and it uses very little battery.
+Déclarée volée	Als gestolen gemeld	Reported stolen
+Pas encore repérée. Le réseau la cherche.	Nog niet gevonden. Het netwerk zoekt.	Not spotted yet. The network is searching.
+Alertes instantanées (ntfy)	Directe meldingen (ntfy)	Instant alerts (ntfy)
+Ma roue est retrouvée	Mijn wiel is teruggevonden	My wheel has been found
+Connecte d'abord tes roues une fois pour pouvoir les déclarer.	Verbind je wielen eerst één keer om ze te kunnen melden.	Connect your wheels once first to be able to report them.
+nom peu unique	weinig unieke naam	not a unique name
+La roue est repérée quand elle est allumée sans être connectée à un téléphone (garée, en charge, en vente). Garde aussi l'AirTag : les deux se complètent.	Het wiel wordt gevonden als het aanstaat zonder verbinding met een telefoon (geparkeerd, aan het laden, te koop). Houd ook de AirTag: ze vullen elkaar aan.	The wheel is spotted when it is powered on without being connected to a phone (parked, charging, for sale). Keep the AirTag too: they complement each other.
+Déclarer cette roue volée ?	Dit wiel als gestolen melden?	Report this wheel stolen?
+Oui, elle a été volée	Ja, het is gestolen	Yes, it was stolen
+Tous les utilisateurs de l'appli vont la rechercher autour d'eux. Pense aussi à porter plainte.	Alle gebruikers van de app gaan het rondom zich zoeken. Doe ook aangifte bij de politie.	All app users will search for it around them. Remember to file a police report too.
+Intercom	Intercom	Intercom
+Code du groupe (vide = code du club)	Groepscode (leeg = clubcode)	Group code (empty = club code)
+Mode	Modus	Mode
+Appuyer pour parler	Drukken om te praten	Push to talk
+Mains libres (détection de voix)	Handsfree (spraakdetectie)	Hands-free (voice detection)
+Sensibilité	Gevoeligheid	Sensitivity
+Tous ceux qui ont le même code s'entendent, où qu'ils soient. Utilise un casque Bluetooth avec micro (comme ton X1 Plus). En mains libres, le vent peut déclencher la parole : baisse la sensibilité si besoin.	Iedereen met dezelfde code hoort elkaar, waar ze ook zijn. Gebruik een Bluetooth-helm met microfoon. Handsfree kan wind de microfoon activeren: verlaag dan de gevoeligheid.	Everyone with the same code hears each other, wherever they are. Use a Bluetooth helmet with a microphone. In hands-free mode, wind can trigger talking: lower the sensitivity if needed.
+Entre un code de groupe (ou rejoins un club) pour activer l'intercom.	Voer een groepscode in (of word lid van een club) om de intercom te activeren.	Enter a group code (or join a club) to enable the intercom.
+Activer l'intercom	Intercom activeren	Turn on intercom
+Connexion	Verbinding	Connection
+Dans le groupe	In de groep	In the group
+Maintiens pour parler	Ingedrukt houden om te praten	Hold to talk
+Couper l'intercom	Intercom uitschakelen	Turn off intercom
+Bouton guidon : 3 appuis rapides pour parler, 3 appuis pour arrêter.	Stuurknop: 3 keer snel drukken om te praten, 3 keer om te stoppen.	Handlebar button: 3 quick presses to talk, 3 presses to stop.

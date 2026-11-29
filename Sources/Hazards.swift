@@ -55,7 +55,9 @@ final class HazardReporter: ObservableObject {
         motion.accelerometerUpdateInterval = 1.0 / 50
         motion.startAccelerometerUpdates(to: .main) { [weak self] data, _ in
             guard let self, let a = data?.acceleration else { return }
-            self.checkImpact(sqrt(a.x * a.x + a.y * a.y + a.z * a.z))
+            let g = sqrt(a.x * a.x + a.y * a.y + a.z * a.z)
+            self.checkImpact(g)
+            SurfaceMap.shared.accel(g)
         }
     }
 
