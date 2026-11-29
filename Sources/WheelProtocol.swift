@@ -57,6 +57,10 @@ struct WheelData: Equatable {
     var rollAngle: Double?
     var chargeCurrent: Double?
     var phasePeak: Double?
+    /// Courant de chaque BMS (A), tension (V) et courant (A) de la prise USB de la roue.
+    var bmsCurrents: [Double]?
+    var usbVoltage: Double?
+    var usbCurrent: Double?
     var batteryPercent: Double = 0
     var chargeMode: Int = 0
     var pedalsMode: Int = 0

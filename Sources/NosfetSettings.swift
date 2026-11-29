@@ -140,6 +140,12 @@ struct NosfetLiveSection: View {
             if let m = ble.data.mosTemp { LabeledContent("Température MOSFET", value: String(format: "%.1f °C", m)) }
             if let c = ble.data.chipTemp { LabeledContent("Température de la puce", value: String(format: "%.1f °C", c)) }
             if let r = ble.data.rollAngle { LabeledContent("Inclinaison latérale", value: String(format: "%.1f°", r)) }
+            if let c = ble.data.bmsCurrents, c.count == 2 {
+                LabeledContent("Courant BMS gauche / droit", value: String(format: "%.1f A / %.1f A", c[0], c[1]))
+            }
+            if let v = ble.data.usbVoltage, v > 0.5 {
+                LabeledContent("Prise USB", value: String(format: "%.1f V · %.2f A", v, ble.data.usbCurrent ?? 0))
+            }
         }
     }
 }

@@ -69,6 +69,7 @@
 "Aucun client pour l'instant : les fiches diagnostic, factures, rendez-vous et prêts apparaîtront ici, regroupés par client." = "No customers yet: diagnostic reports, invoices, appointments and loans will appear here, grouped by customer.";
 "Aucun client à relancer dans les 2 semaines. Fixe la prochaine révision dans la fiche diagnostic." = "No customers to remind within 2 weeks. Set the next service on the diagnostic report.";
 "Aucun débridage détecté sur cet iPhone." = "No unlocking detected on this iPhone.";
+"Aucun firmware trouvé sur le serveur Nosfet (code %lld)." = "No firmware found on the Nosfet server (code %lld).";
 "Aucun incident enregistré" = "No incidents recorded";
 "Aucun trajet enregistré cette année." = "No rides recorded this year.";
 "Aucun trajet pour l'instant" = "No rides yet";
@@ -85,6 +86,7 @@
 "Batterie" = "Battery";
 "Batterie annoncée par la roue" = "Battery reported by the wheel";
 "Batterie chargée, roue réchauffée. Lance le test puis fais plusieurs accélérations franches pendant 60 secondes, en sécurité. L'appli mesure la chute de tension sous charge." = "Battery charged, wheel warmed up. Start the test, then accelerate firmly several times for 60 seconds, safely. The app measures the voltage drop under load.";
+"Batterie de la roue sous 50 % : charge-la avant la mise à jour." = "Wheel battery below 50 %: charge it before updating.";
 "Batterie de ta dernière roue et kilomètres de la semaine." = "Your last wheel's battery and this week's kilometers.";
 "Batterie et température" = "Battery and temperature";
 "Batterie et vitesse économe" = "Battery and eco speed";
@@ -95,6 +97,7 @@
 "Bips progressifs dans les écouteurs" = "Progressive beeps in your earphones";
 "Bleu : vitesse (km/h) · Orange : PWM (%) · Axe horizontal en minutes" = "Blue: speed (km/h) · Orange: PWM (%) · Horizontal axis in minutes";
 "Bloquée à 25 km/h" = "Limited to 25 km/h";
+"Bluetooth coupé pendant l'envoi. Rapproche-toi et relance avec « Reprendre »." = "Bluetooth dropped while sending. Move closer and restart with « Resume ».";
 "Bouton au guidon" = "Handlebar button";
 "Bouton guidon" = "Handlebar button";
 "Bouton guidon : 3 appuis rapides pour parler, 3 appuis pour arrêter." = "Handlebar button: 3 quick presses to talk, 3 presses to stop.";
@@ -168,9 +171,12 @@
 "Code atelier" = "Workshop code";
 "Code de la route : zone piétonne = allure du pas, zone de rencontre = 20 km/h. La limite plus basse n'est envoyée à la roue que quand tu roules déjà assez lentement (jamais de freinage brutal) ; en sortant de la zone, la roue revient à 25 km/h. La roue peut refuser une limite sous son minimum. Données : OpenStreetMap." = "Highway code: pedestrian zone = walking pace, shared zone = 20 km/h. The lower limit is only sent to the wheel once you are already riding slowly enough (never harsh braking); when leaving the zone, the wheel returns to 25 km/h. The wheel may refuse a limit below its minimum. Data: OpenStreetMap.";
 "Code du club (le même pour tous)" = "Club code (the same for everyone)";
+"Code du firmware" = "Firmware code";
 "Code du groupe (le même pour tous)" = "Group code (the same for everyone)";
 "Code du groupe (vide = code du club)" = "Group code (empty = club code)";
 "Code incorrect" = "Wrong code";
+"Code invalide" = "Invalid code";
+"Code matériel" = "Hardware code";
 "Code personnel (facultatif)" = "Personal code (optional)";
 "Codes de débridage" = "Unlock codes";
 "Commande A" = "Command A";
@@ -206,6 +212,7 @@
 "Correction de tension" = "Voltage correction";
 "Couper l'intercom" = "Turn off intercom";
 "Couper la sirène" = "Stop the siren";
+"Courant BMS gauche / droit" = "Left / right BMS current";
 "Courant batterie" = "Battery current";
 "Courant de charge" = "Charge current";
 "Courant de phase max" = "Max phase current";
@@ -249,6 +256,7 @@
 "Dureté" = "Firmness";
 "Dès qu'une de ces roues s'allume, l'iPhone s'y connecte tout seul, même appli fermée ou téléphone verrouillé (sauf si tu as fermé l'appli en la balayant). La montre reçoit les données via l'iPhone : une roue n'accepte qu'une seule connexion Bluetooth." = "As soon as one of these wheels turns on, the iPhone connects to it automatically, even with the app closed or the phone locked (unless you swiped the app away). The watch gets the data through the iPhone: a wheel accepts only one Bluetooth connection.";
 "Débloqué ✓" = "Unlocked ✓";
+"Débranche le chargeur pendant la mise à jour." = "Unplug the charger during the update.";
 "Débridage par casque (cet iPhone)" = "Unlock with helmet (this iPhone)";
 "Débridages détectés" = "Detected unlocks";
 "Débrider" = "Unlock";
@@ -285,6 +293,8 @@
 "Entre un code de groupe (ou rejoins un club) pour activer l'intercom." = "Enter a group code (or join a club) to enable the intercom.";
 "Entretien" = "Maintenance";
 "Entretien de la roue" = "Wheel maintenance";
+"Envoi du firmware à la roue…" = "Sending firmware to the wheel…";
+"Envoi terminé, mais la nouvelle version n'est pas encore confirmée. Éteins et rallume la roue puis vérifie la version." = "Sending finished, but the new version isn't confirmed yet. Turn the wheel off and on, then check the version.";
 "Envoyer au client (e-mail, WhatsApp…)" = "Send to the customer (email, WhatsApp…)";
 "Envoyer autrement…" = "Send another way…";
 "Envoyer le certificat (PDF)" = "Send the certificate (PDF)";
@@ -315,10 +325,12 @@
 "Fiche diagnostic" = "Diagnostic report";
 "Fiche diagnostic de la roue connectée" = "Diagnostic report for the connected wheel";
 "Fiches clients" = "Customer files";
+"Fichier firmware trop petit : téléchargement incomplet." = "Firmware file too small: incomplete download.";
 "Figer les 60 dernières secondes" = "Freeze the last 60 seconds";
 "Filme ta sortie avec l'appareil photo de l'iPhone (sur le torse ou le guidon). L'appli retrouve les meilleurs moments (pointes de vitesse, accélérations, effort) grâce à l'heure de la vidéo, garde jusqu'à 10 passages de 6 s et incruste la vitesse, le PWM et la batterie." = "Film your ride with the iPhone camera (on your chest or handlebar). The app finds the best moments (top speed, accelerations, effort) using the video's time, keeps up to 10 clips of 6 s and overlays speed, PWM and battery.";
 "Fin" = "End";
 "Firmware" = "Firmware";
+"Firmware précis (code)" = "Specific firmware (code)";
 "Fixe une télécommande selfie Bluetooth au guidon et associe-la dans Réglages → Bluetooth. 1 appui = klaxon, 2 appuis rapides = phare, 3 appuis = parler à l’intercom. Bouton Flic : dans l'appli Flic, choisis l'action Raccourcis puis « Klaxonner » ou « Phare »." = "Mount a Bluetooth selfie remote on the handlebar and pair it in Settings → Bluetooth. 1 press = horn, 2 quick presses = headlight, 3 presses = talk on the intercom. Flic button: in the Flic app, choose the Shortcuts action then « Klaxonner » or « Phare ».";
 "Fonctionne aussi depuis l'Apple Watch et les AirPods / le casque, sans toucher le téléphone." = "Also works from the Apple Watch and AirPods / the helmet, without touching the phone.";
 "Fond" = "Background";
@@ -340,6 +352,7 @@
 "Incidents" = "Incidents";
 "Inclinaison des pédales" = "Pedal tilt";
 "Inclinaison latérale" = "Side tilt";
+"Incline la roue entre 40° et 90° (sur la béquille). Angle actuel : %lld°" = "Tilt the wheel between 40° and 90° (on its kickstand). Current angle: %lld°";
 "Inclure les profils de conduite" = "Include riding profiles";
 "Infos (horaires, consommation…)" = "Info (opening hours, food & drinks…)";
 "Installe-la ensuite comme d'habitude (Signulous, Sideloadly…). Tes réglages et trajets sont conservés." = "Then install it as usual (Signulous, Sideloadly…). Your settings and rides are kept.";
@@ -360,6 +373,7 @@
 "Journal d'erreurs" = "Error log";
 "Journal d'erreurs (Leaperkim)" = "Error log (Leaperkim)";
 "Journal de bord" = "Logbook";
+"Journal technique" = "Technical log";
 "Jours roulés" = "Days ridden";
 "Kilométrage" = "Mileage";
 "Klaxon" = "Horn";
@@ -372,7 +386,9 @@
 "La position est mémorisée chaque fois qu'une roue se déconnecte (GPS actif pendant le trajet)." = "The location is saved every time a wheel disconnects (GPS active during the ride).";
 "La première photo prise pendant le trajet est ajoutée automatiquement si tu autorises l'accès aux photos." = "The first photo taken during the ride is added automatically if you allow access to photos.";
 "La roue doit rester connectée à l'iPhone pendant la charge. L'alerte température prévient aussi quand la température monte vite." = "The wheel must stay connected to the iPhone while charging. The temperature alert also warns when the temperature rises quickly.";
+"La roue doit être à l'arrêt." = "The wheel must be stopped.";
 "La roue est repérée quand elle est allumée sans être connectée à un téléphone (garée, en charge, en vente). Garde aussi l'AirTag : les deux se complètent." = "The wheel is spotted when it is powered on without being connected to a phone (parked, charging, for sale). Keep the AirTag too: they complement each other.";
+"La roue est à jour" = "The wheel is up to date";
 "La roue se verrouille seulement si elle est immobile depuis au moins 10 s et que tu es loin depuis 8 s. Elle se déverrouille quand le signal redevient fort ou quand tu te reconnectes. Jamais en roulant." = "The wheel only locks if it has been still for at least 10 s and you have been away for 8 s. It unlocks when the signal is strong again or when you reconnect. Never while riding.";
 "La vitesse maximale n'est pas réglable ici : elle reste fixée par le bridage 25 km/h de l'appli." = "Max speed can't be set here: it stays fixed by the app's 25 km/h limiter.";
 "Lancer" = "Start";
@@ -431,7 +447,14 @@
 "Mesures de la roue" = "Wheel measurements";
 "Mesuré par les vibrations de l'iPhone pendant que tu roules (au guidon ou en poche), et partagé anonymement avec ton club, ou avec tous les utilisateurs si tu n'as pas de club." = "Measured from the iPhone's vibrations while you ride (on the handlebar or in your pocket) and shared anonymously with your club, or with all users if you have no club.";
 "Mettre la roue à l'heure" = "Set the wheel's clock";
+"Mettre à jour" = "Update";
+"Mettre à jour la roue" = "Update the wheel";
+"Mettre à jour la roue ?" = "Update the wheel?";
 "Mise à jour" = "Update";
+"Mise à jour Nosfet" = "Nosfet update";
+"Mise à jour annulée. La roue est peut-être en mode démarrage : relance avec « Reprendre »." = "Update cancelled. The wheel may be in boot mode: restart with « Resume ».";
+"Mise à jour disponible" = "Update available";
+"Mise à jour réussie" = "Update successful";
 "Mode" = "Mode";
 "Mode EDM : 25 km/h, vitesse maximale des engins de déplacement motorisés autorisés sur la voie publique en Belgique" = "PLEV mode: 25 km/h, the maximum speed for personal light electric vehicles on public roads in Belgium";
 "Mode atelier" = "Workshop mode";
@@ -439,6 +462,7 @@
 "Mode basse vitesse" = "Low-speed mode";
 "Mode des pédales" = "Pedal mode";
 "Mode haute vitesse" = "High-speed mode";
+"Mode manuel de l'appli officielle : installe une version donnée par Nosfet (retour en arrière, version de test)." = "Official app's manual mode: installs a version given by Nosfet (rollback, test version).";
 "Mode pluie actif" = "Rain mode active";
 "Mode pluie automatique" = "Automatic rain mode";
 "Mode transport (coupe le moteur à l'arrêt)" = "Transport mode (motor off when stopped)";
@@ -454,6 +478,7 @@
 "Médiane du modèle" = "Model median";
 "Météo du jour…" = "Today's weather…";
 "Météo indisponible (pas de position ou pas de réseau)." = "Weather unavailable (no position or no network).";
+"Ne coupe pas la roue et garde l'iPhone à côté pendant toute la mise à jour." = "Don't turn the wheel off and keep the iPhone next to it during the whole update.";
 "Ne dépasse jamais la tension maximale des cellules (4,2 V × nombre de cellules en série)." = "Never exceed the cells' maximum voltage (4.2 V × number of cells in series).";
 "Ne pas toucher" = "Don't change";
 "Ne plus être suivi par l'atelier" = "Stop being tracked by the workshop";
@@ -467,6 +492,7 @@
 "Nom du client" = "Customer name";
 "Nom du défi" = "Challenge name";
 "Normale" = "Normal";
+"Nosfet : mise à jour du firmware" = "Nosfet: firmware update";
 "Nosfet : réglages avancés" = "Nosfet: advanced settings";
 "Nosfet avancé" = "Nosfet advanced";
 "Notification Brider / Débrider" = "Limit / Unlock notification";
@@ -530,6 +556,7 @@
 "Pas encore de calibrage pour cette roue." = "No calibration for this wheel yet.";
 "Pas encore de trajet enregistré." = "No ride recorded yet.";
 "Pas encore repérée. Le réseau la cherche." = "Not spotted yet. The network is searching.";
+"Passage de la roue en mode mise à jour…" = "Putting the wheel in update mode…";
 "Passage du trajet" = "Section of the ride";
 "Pavés" = "Cobbles";
 "Payée" = "Paid";
@@ -557,6 +584,7 @@
 "Pour que l'atelier te reconnaisse" = "So the workshop recognizes you";
 "Pression des pneus" = "Tyre pressure";
 "Pression estimée aujourd'hui" = "Estimated pressure today";
+"Prise USB" = "USB port";
 "Prises partagées" = "Shared outlets";
 "Prises partagées du club" = "Club's shared outlets";
 "Prix" = "Price";
@@ -597,11 +625,13 @@
 "Rapport pour l'assurance" = "Report for the insurance";
 "Recherche des roues… Allume ta roue." = "Searching for wheels… Turn on your wheel.";
 "Recherche des rues éclairées…" = "Looking for lit streets…";
+"Recherche sur le serveur Nosfet…" = "Searching the Nosfet server…";
 "Recommencer" = "Start over";
 "Recommencer le calibrage" = "Restart calibration";
 "Reconnecter mes roues" = "Reconnect my wheels";
 "Reconstitution 3D" = "3D reconstruction";
 "Records du mois" = "Records of the month";
+"Redémarrage et vérification…" = "Restarting and checking…";
 "Refuser" = "Decline";
 "Rejoindre la sortie" = "Join the ride";
 "Rejouer" = "Replay";
@@ -618,6 +648,9 @@
 "Remplacer les données actuelles ?" = "Replace the current data?";
 "Rendez-vous" = "Appointment";
 "Reporter d'1 mois" = "Postpone 1 month";
+"Reprendre (%@)" = "Resume (%@)";
+"Reprendre la mise à jour ?" = "Resume the update?";
+"Reprendre une mise à jour interrompue" = "Resume an interrupted update";
 "Repère indicatif : moins de 0,15 V de chute par cellule = bonne batterie, plus de 0,30 V = batterie fatiguée. Le courant mesuré est le courant de phase du moteur, pas celui de la batterie." = "Rule of thumb: less than 0.15 V drop per cell = good battery, more than 0.30 V = worn battery. The measured current is the motor phase current, not the battery current.";
 "Restaurer" = "Restore";
 "Restaurer une sauvegarde" = "Restore a backup";
@@ -636,7 +669,9 @@
 "Roue déconnectée" = "Wheel disconnected";
 "Roue introuvable" = "Wheel not found";
 "Roue non connectée" = "Wheel not connected";
+"Roue non connectée." = "Wheel not connected.";
 "Roue seulement" = "Wheel only";
+"Roue sur la béquille (inclinée entre 40° et 90°), batterie au-dessus de 50 %, chargeur débranché. Garde l'iPhone près de la roue et l'appli ouverte jusqu'à la fin." = "Wheel on its kickstand (tilted between 40° and 90°), battery above 50 %, charger unplugged. Keep the iPhone close to the wheel and the app open until the end.";
 "Roues des clients" = "Customers' wheels";
 "Roues des clients (suivi à distance)" = "Customers' wheels (remote tracking)";
 "Roues suivies" = "Tracked wheels";
@@ -661,6 +696,7 @@
 "Régler l'alarme PWM" = "Set the PWM alarm";
 "Régler l'alarme de vitesse" = "Set the speed alarm";
 "Régler la marge de sécurité" = "Set the safety margin";
+"Réinstaller cette version" = "Reinstall this version";
 "Réparation et entretien de gyroroues" = "Electric unicycle repair and servicing";
 "Réseau anti-vol" = "Anti-theft network";
 "Résistance interne" = "Internal resistance";
@@ -679,7 +715,9 @@
 "Score moyen" = "Average score";
 "Selon le modèle de la roue" = "Based on the wheel model";
 "Sensibilité" = "Sensitivity";
+"Serveur Nosfet injoignable : %@" = "Nosfet server unreachable: %@";
 "Session en cours" = "Current session";
+"Si la roue reste bloquée après un échec (plus de données, écran figé), reconnecte-la puis reprends : l'appli renvoie le dernier firmware téléchargé sans redémarrer la roue." = "If the wheel stays stuck after a failure (no data, frozen screen), reconnect it and resume: the app resends the last downloaded firmware without restarting the wheel.";
 "Si une chute est détectée la nuit, le phare de la roue clignote en SOS (· · · — — — · · ·) jusqu'à « Je vais bien », 15 min maximum. Nécessite la détection de chute activée." = "If a fall is detected at night, the wheel's headlight flashes SOS (· · · — — — · · ·) until « I'm OK », 15 min maximum. Fall detection must be enabled.";
 "Signal actuel" = "Current signal";
 "Signaler un danger ici" = "Report a hazard here";
@@ -739,6 +777,7 @@
 "Total TVAC" = "Total incl. VAT";
 "Touche la carte pour placer une zone. En y entrant, la roue est bridée à 25 km/h au prochain arrêt. En sortant, elle retrouve sa limite habituelle au prochain arrêt." = "Tap the map to place a zone. When you enter it, the wheel is limited to 25 km/h at the next stop. When you leave, it gets its usual limit back at the next stop.";
 "Touche pour voir les nouveautés" = "Tap to see what's new";
+"Touche « Vérifier la mise à jour »." = "Tap « Check for update ».";
 "Touche ▶ pour essayer, puis choisis celle qui bipe" = "Tap ▶ to try, then pick the one that beeps";
 "Toucher deux fois pour quitter" = "Tap twice to quit";
 "Tous ceux qui ont le même code s'entendent, où qu'ils soient. Utilise un casque Bluetooth avec micro (comme ton X1 Plus). En mains libres, le vent peut déclencher la parole : baisse la sensibilité si besoin." = "Everyone with the same code hears each other, wherever they are. Use a Bluetooth helmet with a microphone. In hands-free mode, wind can trigger talking: lower the sensitivity if needed.";
@@ -758,6 +797,8 @@
 "Trophées" = "Trophies";
 "Tu recevras une notification le jour venu, et le client apparaîtra dans « Relances clients »." = "You'll get a notification on the day, and the customer will appear in « Customer reminders ».";
 "Tunnel : en journée, si le GPS décroche d'un coup en roulant, le phare s'allume, puis s'éteint 5 s après la sortie. Groupe : pendant une sortie de groupe en direct, celui de devant entend « Karim est à 400 m derrière, ralentis » et celui qui décroche entend la direction prise par le groupe." = "Tunnel: in daytime, if the GPS suddenly drops while riding, the headlight turns on, then off 5 s after the exit. Group: during a live group ride, the rider in front hears « Karim is 400 m behind, slow down » and whoever falls behind hears which direction the group took.";
+"Téléchargement…" = "Downloading…";
+"Télécharger ce firmware" = "Download this firmware";
 "Télécharger la nouvelle version (.ipa)" = "Download the new version (.ipa)";
 "Télécharger le journal de la roue" = "Download the wheel's log";
 "Télécommande « À l'écoute »" = "« Now Playing » remote";
@@ -776,6 +817,9 @@
 "Verrouillage" = "Lock";
 "Verrouillage automatique de proximité" = "Automatic proximity lock";
 "Verrouiller maintenant" = "Lock now";
+"Version de la roue" = "Wheel version";
+"Version de la roue inconnue : connecte la roue et attends quelques secondes." = "Wheel version unknown: connect the wheel and wait a few seconds.";
+"Version disponible" = "Available version";
 "Vert : batterie (%) · Rouge : température (°C)" = "Green: battery (%) · Red: temperature (°C)";
 "Vibration PWM sur la montre (app montre)" = "PWM vibration on the watch (watch app)";
 "Vidéo de télémétrie à incruster" = "Telemetry video to overlay";
@@ -792,7 +836,9 @@
 "Volume des annonces selon la vitesse" = "Announcement volume by speed";
 "Véhicule" = "Vehicle";
 "Vérification de la limite…" = "Checking the limit…";
+"Vérifie d'abord la mise à jour." = "Check for the update first.";
 "Vérifie la tension maximale de ta batterie (ex. Lynx S : 151,2 V)." = "Check your battery's maximum voltage (e.g. Lynx S: 151.2 V).";
+"Vérifier la mise à jour" = "Check for update";
 "Wh" = "Wh";
 "WhatsApp" = "WhatsApp";
 "X1 Plus" = "X1 Plus";
@@ -821,6 +867,7 @@
 "« Partager dès que je roule » : le partage démarre tout seul quand la roue dépasse 3 km/h, et s'arrête tout seul 1 minute après la déconnexion de la roue. Le lien reste le même d'un trajet à l'autre : envoie-le une fois à ta femme et garde-le en favori. Elle voit ta position, ton tracé, ta vitesse et ta batterie, mises à jour toutes les 5 secondes, uniquement quand le partage est actif." = "« Share as soon as I ride »: sharing starts on its own when the wheel goes above 3 km/h, and stops on its own 1 minute after the wheel disconnects. The link stays the same from ride to ride: send it once and keep it as a favorite. It shows your location, track, speed and battery, updated every 5 seconds, only while sharing is on.";
 "À prévoir" = "To bring";
 "À surveiller" = "Keep an eye on";
+"À utiliser seulement si la roue est restée en mode mise à jour." = "Only use this if the wheel stayed in update mode.";
 "Écart mesuré" = "Measured deviation";
 "Écran Contrôle (police)" = "Control screen (police)";
 "Écran verrouillé et Apple Watch" = "Lock screen and Apple Watch";

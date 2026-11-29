@@ -69,6 +69,7 @@
 "Aucun client pour l'instant : les fiches diagnostic, factures, rendez-vous et prêts apparaîtront ici, regroupés par client." = "Nog geen klanten: diagnosefiches, facturen, afspraken en uitleningen verschijnen hier, gegroepeerd per klant.";
 "Aucun client à relancer dans les 2 semaines. Fixe la prochaine révision dans la fiche diagnostic." = "Geen klanten om binnen 2 weken te herinneren. Stel de volgende onderhoudsbeurt in op de diagnosefiche.";
 "Aucun débridage détecté sur cet iPhone." = "Geen ontgrendeling gedetecteerd op deze iPhone.";
+"Aucun firmware trouvé sur le serveur Nosfet (code %lld)." = "Geen firmware gevonden op de Nosfet-server (code %lld).";
 "Aucun incident enregistré" = "Geen incidenten opgeslagen";
 "Aucun trajet enregistré cette année." = "Dit jaar geen ritten opgenomen.";
 "Aucun trajet pour l'instant" = "Nog geen ritten";
@@ -85,6 +86,7 @@
 "Batterie" = "Batterij";
 "Batterie annoncée par la roue" = "Batterij volgens het wiel";
 "Batterie chargée, roue réchauffée. Lance le test puis fais plusieurs accélérations franches pendant 60 secondes, en sécurité. L'appli mesure la chute de tension sous charge." = "Batterij geladen, wiel opgewarmd. Start de test en accelereer meerdere keren stevig gedurende 60 seconden, veilig. De app meet de spanningsval onder belasting.";
+"Batterie de la roue sous 50 % : charge-la avant la mise à jour." = "Batterij van het wiel onder 50 %: laad ze op vóór de update.";
 "Batterie de ta dernière roue et kilomètres de la semaine." = "Batterij van je laatste wiel en kilometers van de week.";
 "Batterie et température" = "Batterij en temperatuur";
 "Batterie et vitesse économe" = "Batterij en zuinige snelheid";
@@ -95,6 +97,7 @@
 "Bips progressifs dans les écouteurs" = "Oplopende piepjes in je oortjes";
 "Bleu : vitesse (km/h) · Orange : PWM (%) · Axe horizontal en minutes" = "Blauw: snelheid (km/u) · Oranje: PWM (%) · Horizontale as in minuten";
 "Bloquée à 25 km/h" = "Begrensd op 25 km/u";
+"Bluetooth coupé pendant l'envoi. Rapproche-toi et relance avec « Reprendre »." = "Bluetooth verbroken tijdens het verzenden. Kom dichterbij en start opnieuw met « Hervatten ».";
 "Bouton au guidon" = "Stuurknop";
 "Bouton guidon" = "Stuurknop";
 "Bouton guidon : 3 appuis rapides pour parler, 3 appuis pour arrêter." = "Stuurknop: 3 keer snel drukken om te praten, 3 keer om te stoppen.";
@@ -168,9 +171,12 @@
 "Code atelier" = "Werkplaatscode";
 "Code de la route : zone piétonne = allure du pas, zone de rencontre = 20 km/h. La limite plus basse n'est envoyée à la roue que quand tu roules déjà assez lentement (jamais de freinage brutal) ; en sortant de la zone, la roue revient à 25 km/h. La roue peut refuser une limite sous son minimum. Données : OpenStreetMap." = "Wegcode: voetgangerszone = stapvoets, woonerf = 20 km/u. De lagere grens wordt pas naar het wiel gestuurd als je al traag genoeg rijdt (nooit bruusk remmen); bij het verlaten van de zone gaat het wiel terug naar 25 km/u. Het wiel kan een grens onder zijn minimum weigeren. Gegevens: OpenStreetMap.";
 "Code du club (le même pour tous)" = "Clubcode (voor iedereen dezelfde)";
+"Code du firmware" = "Firmwarecode";
 "Code du groupe (le même pour tous)" = "Groepscode (voor iedereen dezelfde)";
 "Code du groupe (vide = code du club)" = "Groepscode (leeg = clubcode)";
 "Code incorrect" = "Onjuiste code";
+"Code invalide" = "Ongeldige code";
+"Code matériel" = "Hardwarecode";
 "Code personnel (facultatif)" = "Persoonlijke code (optioneel)";
 "Codes de débridage" = "Ontgrendelcodes";
 "Commande A" = "Opdracht A";
@@ -206,6 +212,7 @@
 "Correction de tension" = "Spanningscorrectie";
 "Couper l'intercom" = "Intercom uitschakelen";
 "Couper la sirène" = "Sirene uitzetten";
+"Courant BMS gauche / droit" = "Stroom BMS links / rechts";
 "Courant batterie" = "Batterijstroom";
 "Courant de charge" = "Laadstroom";
 "Courant de phase max" = "Max. fasestroom";
@@ -249,6 +256,7 @@
 "Dureté" = "Hardheid";
 "Dès qu'une de ces roues s'allume, l'iPhone s'y connecte tout seul, même appli fermée ou téléphone verrouillé (sauf si tu as fermé l'appli en la balayant). La montre reçoit les données via l'iPhone : une roue n'accepte qu'une seule connexion Bluetooth." = "Zodra een van deze wielen aangaat, verbindt de iPhone automatisch, zelfs met de app gesloten of de telefoon vergrendeld (behalve als je de app hebt weggeveegd). De watch krijgt de gegevens via de iPhone: een wiel aanvaardt maar één Bluetooth-verbinding.";
 "Débloqué ✓" = "Ontgrendeld ✓";
+"Débranche le chargeur pendant la mise à jour." = "Koppel de lader los tijdens de update.";
 "Débridage par casque (cet iPhone)" = "Ontgrendelen via helm (deze iPhone)";
 "Débridages détectés" = "Gedetecteerde ontgrendelingen";
 "Débrider" = "Ontgrendelen";
@@ -285,6 +293,8 @@
 "Entre un code de groupe (ou rejoins un club) pour activer l'intercom." = "Voer een groepscode in (of word lid van een club) om de intercom te activeren.";
 "Entretien" = "Onderhoud";
 "Entretien de la roue" = "Onderhoud van het wiel";
+"Envoi du firmware à la roue…" = "Firmware naar het wiel sturen…";
+"Envoi terminé, mais la nouvelle version n'est pas encore confirmée. Éteins et rallume la roue puis vérifie la version." = "Verzenden klaar, maar de nieuwe versie is nog niet bevestigd. Zet het wiel uit en weer aan en controleer de versie.";
 "Envoyer au client (e-mail, WhatsApp…)" = "Naar de klant sturen (e-mail, WhatsApp…)";
 "Envoyer autrement…" = "Anders versturen…";
 "Envoyer le certificat (PDF)" = "Certificaat versturen (pdf)";
@@ -315,10 +325,12 @@
 "Fiche diagnostic" = "Diagnosefiche";
 "Fiche diagnostic de la roue connectée" = "Diagnosefiche van het verbonden wiel";
 "Fiches clients" = "Klantenfiches";
+"Fichier firmware trop petit : téléchargement incomplet." = "Firmwarebestand te klein: download onvolledig.";
 "Figer les 60 dernières secondes" = "Laatste 60 seconden vastleggen";
 "Filme ta sortie avec l'appareil photo de l'iPhone (sur le torse ou le guidon). L'appli retrouve les meilleurs moments (pointes de vitesse, accélérations, effort) grâce à l'heure de la vidéo, garde jusqu'à 10 passages de 6 s et incruste la vitesse, le PWM et la batterie." = "Film je rit met de camera van de iPhone (op de borst of het stuur). De app vindt de beste momenten (topsnelheid, versnellingen, inspanning) via het tijdstip van de video, houdt tot 10 fragmenten van 6 s en toont snelheid, PWM en batterij in beeld.";
 "Fin" = "Einde";
 "Firmware" = "Firmware";
+"Firmware précis (code)" = "Specifieke firmware (code)";
 "Fixe une télécommande selfie Bluetooth au guidon et associe-la dans Réglages → Bluetooth. 1 appui = klaxon, 2 appuis rapides = phare, 3 appuis = parler à l’intercom. Bouton Flic : dans l'appli Flic, choisis l'action Raccourcis puis « Klaxonner » ou « Phare »." = "Bevestig een Bluetooth-selfieknop aan het stuur en koppel hem in Instellingen → Bluetooth. 1 druk = claxon, 2 snelle drukken = koplamp, 3 drukken = spreken via de intercom. Flic-knop: kies in de Flic-app de actie Opdrachten en dan « Klaxonner » of « Phare ».";
 "Fonctionne aussi depuis l'Apple Watch et les AirPods / le casque, sans toucher le téléphone." = "Werkt ook vanaf de Apple Watch en AirPods / de helm, zonder de telefoon aan te raken.";
 "Fond" = "Achtergrond";
@@ -340,6 +352,7 @@
 "Incidents" = "Incidenten";
 "Inclinaison des pédales" = "Pedaalhelling";
 "Inclinaison latérale" = "Zijwaartse helling";
+"Incline la roue entre 40° et 90° (sur la béquille). Angle actuel : %lld°" = "Kantel het wiel tussen 40° en 90° (op de standaard). Huidige hoek: %lld°";
 "Inclure les profils de conduite" = "Rijprofielen meenemen";
 "Infos (horaires, consommation…)" = "Info (openingsuren, consumptie…)";
 "Installe-la ensuite comme d'habitude (Signulous, Sideloadly…). Tes réglages et trajets sont conservés." = "Installeer ze daarna zoals gewoonlijk (Signulous, Sideloadly…). Je instellingen en ritten blijven bewaard.";
@@ -360,6 +373,7 @@
 "Journal d'erreurs" = "Foutenlogboek";
 "Journal d'erreurs (Leaperkim)" = "Foutenlogboek (Leaperkim)";
 "Journal de bord" = "Logboek";
+"Journal technique" = "Technisch logboek";
 "Jours roulés" = "Gereden dagen";
 "Kilométrage" = "Kilometerstand";
 "Klaxon" = "Claxon";
@@ -372,7 +386,9 @@
 "La position est mémorisée chaque fois qu'une roue se déconnecte (GPS actif pendant le trajet)." = "De locatie wordt bewaard telkens een wiel de verbinding verbreekt (gps actief tijdens de rit).";
 "La première photo prise pendant le trajet est ajoutée automatiquement si tu autorises l'accès aux photos." = "De eerste foto die tijdens de rit genomen is, wordt automatisch toegevoegd als je toegang tot je foto's geeft.";
 "La roue doit rester connectée à l'iPhone pendant la charge. L'alerte température prévient aussi quand la température monte vite." = "Het wiel moet tijdens het laden met de iPhone verbonden blijven. Het temperatuuralarm waarschuwt ook als de temperatuur snel stijgt.";
+"La roue doit être à l'arrêt." = "Het wiel moet stilstaan.";
 "La roue est repérée quand elle est allumée sans être connectée à un téléphone (garée, en charge, en vente). Garde aussi l'AirTag : les deux se complètent." = "Het wiel wordt gevonden als het aanstaat zonder verbinding met een telefoon (geparkeerd, aan het laden, te koop). Houd ook de AirTag: ze vullen elkaar aan.";
+"La roue est à jour" = "Het wiel is up-to-date";
 "La roue se verrouille seulement si elle est immobile depuis au moins 10 s et que tu es loin depuis 8 s. Elle se déverrouille quand le signal redevient fort ou quand tu te reconnectes. Jamais en roulant." = "Het wiel vergrendelt enkel als het minstens 10 s stilstaat en je al 8 s ver weg bent. Het ontgrendelt als het signaal weer sterk is of als je opnieuw verbindt. Nooit tijdens het rijden.";
 "La vitesse maximale n'est pas réglable ici : elle reste fixée par le bridage 25 km/h de l'appli." = "De maximumsnelheid is hier niet instelbaar: ze blijft vastgelegd door de 25 km/u-begrenzing van de app.";
 "Lancer" = "Starten";
@@ -431,7 +447,14 @@
 "Mesures de la roue" = "Metingen van het wiel";
 "Mesuré par les vibrations de l'iPhone pendant que tu roules (au guidon ou en poche), et partagé anonymement avec ton club, ou avec tous les utilisateurs si tu n'as pas de club." = "Gemeten met de trillingen van de iPhone tijdens het rijden (op het stuur of in je zak) en anoniem gedeeld met je club, of met alle gebruikers als je geen club hebt.";
 "Mettre la roue à l'heure" = "Klok van het wiel instellen";
+"Mettre à jour" = "Updaten";
+"Mettre à jour la roue" = "Wiel updaten";
+"Mettre à jour la roue ?" = "Wiel updaten?";
 "Mise à jour" = "Update";
+"Mise à jour Nosfet" = "Nosfet-update";
+"Mise à jour annulée. La roue est peut-être en mode démarrage : relance avec « Reprendre »." = "Update geannuleerd. Het wiel staat misschien in opstartmodus: start opnieuw met « Hervatten ».";
+"Mise à jour disponible" = "Update beschikbaar";
+"Mise à jour réussie" = "Update geslaagd";
 "Mode" = "Modus";
 "Mode EDM : 25 km/h, vitesse maximale des engins de déplacement motorisés autorisés sur la voie publique en Belgique" = "Modus GV: 25 km/u, maximumsnelheid voor gemotoriseerde voortbewegingstoestellen op de openbare weg in België";
 "Mode atelier" = "Werkplaatsmodus";
@@ -439,6 +462,7 @@
 "Mode basse vitesse" = "Lagesnelheidsmodus";
 "Mode des pédales" = "Pedaalmodus";
 "Mode haute vitesse" = "Hogesnelheidsmodus";
+"Mode manuel de l'appli officielle : installe une version donnée par Nosfet (retour en arrière, version de test)." = "Handmatige modus van de officiële app: installeert een door Nosfet opgegeven versie (terugkeren, testversie).";
 "Mode pluie actif" = "Regenmodus actief";
 "Mode pluie automatique" = "Automatische regenmodus";
 "Mode transport (coupe le moteur à l'arrêt)" = "Transportmodus (motor uit bij stilstand)";
@@ -454,6 +478,7 @@
 "Médiane du modèle" = "Mediaan van het model";
 "Météo du jour…" = "Weer van vandaag…";
 "Météo indisponible (pas de position ou pas de réseau)." = "Weer niet beschikbaar (geen positie of geen netwerk).";
+"Ne coupe pas la roue et garde l'iPhone à côté pendant toute la mise à jour." = "Zet het wiel niet uit en houd de iPhone ernaast tijdens de hele update.";
 "Ne dépasse jamais la tension maximale des cellules (4,2 V × nombre de cellules en série)." = "Overschrijd nooit de maximale celspanning (4,2 V × aantal cellen in serie).";
 "Ne pas toucher" = "Niet wijzigen";
 "Ne plus être suivi par l'atelier" = "Niet meer gevolgd worden door de werkplaats";
@@ -467,6 +492,7 @@
 "Nom du client" = "Naam van de klant";
 "Nom du défi" = "Naam van de uitdaging";
 "Normale" = "Normaal";
+"Nosfet : mise à jour du firmware" = "Nosfet: firmware-update";
 "Nosfet : réglages avancés" = "Nosfet: geavanceerde instellingen";
 "Nosfet avancé" = "Nosfet geavanceerd";
 "Notification Brider / Débrider" = "Melding Begrenzen / Ontgrendelen";
@@ -530,6 +556,7 @@
 "Pas encore de calibrage pour cette roue." = "Nog geen kalibratie voor dit wiel.";
 "Pas encore de trajet enregistré." = "Nog geen rit opgenomen.";
 "Pas encore repérée. Le réseau la cherche." = "Nog niet gevonden. Het netwerk zoekt.";
+"Passage de la roue en mode mise à jour…" = "Wiel gaat naar updatemodus…";
 "Passage du trajet" = "Fragment van de rit";
 "Pavés" = "Kasseien";
 "Payée" = "Betaald";
@@ -557,6 +584,7 @@
 "Pour que l'atelier te reconnaisse" = "Zodat de werkplaats je herkent";
 "Pression des pneus" = "Bandenspanning";
 "Pression estimée aujourd'hui" = "Geschatte druk vandaag";
+"Prise USB" = "USB-aansluiting";
 "Prises partagées" = "Gedeelde stopcontacten";
 "Prises partagées du club" = "Gedeelde stopcontacten van de club";
 "Prix" = "Prijs";
@@ -597,11 +625,13 @@
 "Rapport pour l'assurance" = "Rapport voor de verzekering";
 "Recherche des roues… Allume ta roue." = "Wielen zoeken… Zet je wiel aan.";
 "Recherche des rues éclairées…" = "Verlichte straten zoeken…";
+"Recherche sur le serveur Nosfet…" = "Zoeken op de Nosfet-server…";
 "Recommencer" = "Opnieuw";
 "Recommencer le calibrage" = "Kalibratie opnieuw starten";
 "Reconnecter mes roues" = "Mijn wielen opnieuw verbinden";
 "Reconstitution 3D" = "3D-reconstructie";
 "Records du mois" = "Records van de maand";
+"Redémarrage et vérification…" = "Herstarten en controleren…";
 "Refuser" = "Weigeren";
 "Rejoindre la sortie" = "Deelnemen aan de rit";
 "Rejouer" = "Afspelen";
@@ -618,6 +648,9 @@
 "Remplacer les données actuelles ?" = "Huidige gegevens vervangen?";
 "Rendez-vous" = "Afspraak";
 "Reporter d'1 mois" = "1 maand uitstellen";
+"Reprendre (%@)" = "Hervatten (%@)";
+"Reprendre la mise à jour ?" = "Update hervatten?";
+"Reprendre une mise à jour interrompue" = "Onderbroken update hervatten";
 "Repère indicatif : moins de 0,15 V de chute par cellule = bonne batterie, plus de 0,30 V = batterie fatiguée. Le courant mesuré est le courant de phase du moteur, pas celui de la batterie." = "Richtwaarde: minder dan 0,15 V val per cel = goede batterij, meer dan 0,30 V = vermoeide batterij. De gemeten stroom is de fasestroom van de motor, niet die van de batterij.";
 "Restaurer" = "Herstellen";
 "Restaurer une sauvegarde" = "Back-up herstellen";
@@ -636,7 +669,9 @@
 "Roue déconnectée" = "Wiel niet verbonden";
 "Roue introuvable" = "Wiel niet gevonden";
 "Roue non connectée" = "Wiel niet verbonden";
+"Roue non connectée." = "Wiel niet verbonden.";
 "Roue seulement" = "Alleen wiel";
+"Roue sur la béquille (inclinée entre 40° et 90°), batterie au-dessus de 50 %, chargeur débranché. Garde l'iPhone près de la roue et l'appli ouverte jusqu'à la fin." = "Wiel op de standaard (gekanteld tussen 40° en 90°), batterij boven 50 %, lader losgekoppeld. Houd de iPhone dicht bij het wiel en de app open tot het einde.";
 "Roues des clients" = "Wielen van klanten";
 "Roues des clients (suivi à distance)" = "Wielen van klanten (opvolging op afstand)";
 "Roues suivies" = "Opgevolgde wielen";
@@ -661,6 +696,7 @@
 "Régler l'alarme PWM" = "PWM-alarm instellen";
 "Régler l'alarme de vitesse" = "Snelheidsalarm instellen";
 "Régler la marge de sécurité" = "Veiligheidsmarge instellen";
+"Réinstaller cette version" = "Deze versie opnieuw installeren";
 "Réparation et entretien de gyroroues" = "Herstelling en onderhoud van monowielen";
 "Réseau anti-vol" = "Antidiefstalnetwerk";
 "Résistance interne" = "Interne weerstand";
@@ -679,7 +715,9 @@
 "Score moyen" = "Gemiddelde score";
 "Selon le modèle de la roue" = "Volgens het model van het wiel";
 "Sensibilité" = "Gevoeligheid";
+"Serveur Nosfet injoignable : %@" = "Nosfet-server onbereikbaar: %@";
 "Session en cours" = "Huidige sessie";
+"Si la roue reste bloquée après un échec (plus de données, écran figé), reconnecte-la puis reprends : l'appli renvoie le dernier firmware téléchargé sans redémarrer la roue." = "Als het wiel na een mislukking vast blijft (geen gegevens meer, scherm bevroren), verbind het opnieuw en hervat: de app stuurt de laatst gedownloade firmware opnieuw zonder het wiel te herstarten.";
 "Si une chute est détectée la nuit, le phare de la roue clignote en SOS (· · · — — — · · ·) jusqu'à « Je vais bien », 15 min maximum. Nécessite la détection de chute activée." = "Als 's nachts een val wordt gedetecteerd, knippert de koplamp van het wiel SOS (· · · — — — · · ·) tot « Alles goed », maximaal 15 min. Valdetectie moet aan staan.";
 "Signal actuel" = "Huidig signaal";
 "Signaler un danger ici" = "Hier een gevaar melden";
@@ -739,6 +777,7 @@
 "Total TVAC" = "Totaal incl. btw";
 "Touche la carte pour placer une zone. En y entrant, la roue est bridée à 25 km/h au prochain arrêt. En sortant, elle retrouve sa limite habituelle au prochain arrêt." = "Tik op de kaart om een zone te plaatsen. Bij het binnenrijden wordt het wiel bij de volgende stop begrensd op 25 km/u. Bij het buitenrijden krijgt het bij de volgende stop zijn gewone limiet terug.";
 "Touche pour voir les nouveautés" = "Tik om de nieuwigheden te zien";
+"Touche « Vérifier la mise à jour »." = "Tik op « Op update controleren ».";
 "Touche ▶ pour essayer, puis choisis celle qui bipe" = "Tik op ▶ om te proberen en kies de opdracht die piept";
 "Toucher deux fois pour quitter" = "Tik twee keer om te verlaten";
 "Tous ceux qui ont le même code s'entendent, où qu'ils soient. Utilise un casque Bluetooth avec micro (comme ton X1 Plus). En mains libres, le vent peut déclencher la parole : baisse la sensibilité si besoin." = "Iedereen met dezelfde code hoort elkaar, waar ze ook zijn. Gebruik een Bluetooth-helm met microfoon. Handsfree kan wind de microfoon activeren: verlaag dan de gevoeligheid.";
@@ -758,6 +797,8 @@
 "Trophées" = "Trofeeën";
 "Tu recevras une notification le jour venu, et le client apparaîtra dans « Relances clients »." = "Je krijgt een melding op de dag zelf, en de klant verschijnt bij « Klantherinneringen ».";
 "Tunnel : en journée, si le GPS décroche d'un coup en roulant, le phare s'allume, puis s'éteint 5 s après la sortie. Groupe : pendant une sortie de groupe en direct, celui de devant entend « Karim est à 400 m derrière, ralentis » et celui qui décroche entend la direction prise par le groupe." = "Tunnel: overdag gaat de koplamp aan als de gps plots wegvalt tijdens het rijden, en 5 s na de uitgang weer uit. Groep: tijdens een live groepsrit hoort de voorste « Karim is 400 m achter, vertraag » en hoort wie achterop raakt welke richting de groep uitgaat.";
+"Téléchargement…" = "Downloaden…";
+"Télécharger ce firmware" = "Deze firmware downloaden";
 "Télécharger la nouvelle version (.ipa)" = "Nieuwe versie downloaden (.ipa)";
 "Télécharger le journal de la roue" = "Logboek van het wiel downloaden";
 "Télécommande « À l'écoute »" = "Afstandsbediening « Speelt nu »";
@@ -776,6 +817,9 @@
 "Verrouillage" = "Vergrendeling";
 "Verrouillage automatique de proximité" = "Automatische vergrendeling bij afstand";
 "Verrouiller maintenant" = "Nu vergrendelen";
+"Version de la roue" = "Versie van het wiel";
+"Version de la roue inconnue : connecte la roue et attends quelques secondes." = "Versie van het wiel onbekend: verbind het wiel en wacht enkele seconden.";
+"Version disponible" = "Beschikbare versie";
 "Vert : batterie (%) · Rouge : température (°C)" = "Groen: batterij (%) · Rood: temperatuur (°C)";
 "Vibration PWM sur la montre (app montre)" = "PWM-trilling op de watch (watch-app)";
 "Vidéo de télémétrie à incruster" = "Telemetrievideo om te overlappen";
@@ -792,7 +836,9 @@
 "Volume des annonces selon la vitesse" = "Volume van meldingen volgens snelheid";
 "Véhicule" = "Voertuig";
 "Vérification de la limite…" = "Limiet controleren…";
+"Vérifie d'abord la mise à jour." = "Controleer eerst op een update.";
 "Vérifie la tension maximale de ta batterie (ex. Lynx S : 151,2 V)." = "Controleer de maximale spanning van je batterij (bv. Lynx S: 151,2 V).";
+"Vérifier la mise à jour" = "Op update controleren";
 "Wh" = "Wh";
 "WhatsApp" = "WhatsApp";
 "X1 Plus" = "X1 Plus";
@@ -821,6 +867,7 @@
 "« Partager dès que je roule » : le partage démarre tout seul quand la roue dépasse 3 km/h, et s'arrête tout seul 1 minute après la déconnexion de la roue. Le lien reste le même d'un trajet à l'autre : envoie-le une fois à ta femme et garde-le en favori. Elle voit ta position, ton tracé, ta vitesse et ta batterie, mises à jour toutes les 5 secondes, uniquement quand le partage est actif." = "« Delen zodra ik rijd »: het delen start vanzelf als het wiel sneller gaat dan 3 km/u en stopt vanzelf 1 minuut nadat het wiel de verbinding verbreekt. De link blijft dezelfde van rit tot rit: stuur hem één keer door en bewaar hem als favoriet. Je ziet locatie, spoor, snelheid en batterij, elke 5 seconden bijgewerkt, alleen wanneer het delen actief is.";
 "À prévoir" = "Mee te nemen";
 "À surveiller" = "Op te volgen";
+"À utiliser seulement si la roue est restée en mode mise à jour." = "Alleen gebruiken als het wiel in updatemodus is gebleven.";
 "Écart mesuré" = "Gemeten afwijking";
 "Écran Contrôle (police)" = "Controlescherm (politie)";
 "Écran verrouillé et Apple Watch" = "Vergrendelscherm en Apple Watch";

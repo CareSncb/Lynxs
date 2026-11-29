@@ -835,3 +835,53 @@ Surplus de fin de charge	Extra eindlaadspanning	End-of-charge offset
 Tension de fin de charge	Eindlaadspanning	End-of-charge voltage
 Charge	Laden	Charging
 Ne dépasse jamais la tension maximale des cellules (4,2 V × nombre de cellules en série).	Overschrijd nooit de maximale celspanning (4,2 V × aantal cellen in serie).	Never exceed the cells' maximum voltage (4.2 V × number of cells in series).
+Courant BMS gauche / droit	Stroom BMS links / rechts	Left / right BMS current
+Prise USB	USB-aansluiting	USB port
+Nosfet : mise à jour du firmware	Nosfet: firmware-update	Nosfet: firmware update
+Mise à jour Nosfet	Nosfet-update	Nosfet update
+Version de la roue	Versie van het wiel	Wheel version
+Version disponible	Beschikbare versie	Available version
+Code matériel	Hardwarecode	Hardware code
+Vérifier la mise à jour	Op update controleren	Check for update
+Firmware	Firmware	Firmware
+Nouveautés	Nieuw	What's new
+Mise à jour	Update	Update
+Réinstaller cette version	Deze versie opnieuw installeren	Reinstall this version
+Mettre à jour la roue	Wiel updaten	Update the wheel
+Roue sur la béquille (inclinée entre 40° et 90°), batterie au-dessus de 50 %, chargeur débranché. Garde l'iPhone près de la roue et l'appli ouverte jusqu'à la fin.	Wiel op de standaard (gekanteld tussen 40° en 90°), batterij boven 50 %, lader losgekoppeld. Houd de iPhone dicht bij het wiel en de app open tot het einde.	Wheel on its kickstand (tilted between 40° and 90°), battery above 50 %, charger unplugged. Keep the iPhone close to the wheel and the app open until the end.
+Code du firmware	Firmwarecode	Firmware code
+Télécharger ce firmware	Deze firmware downloaden	Download this firmware
+Firmware précis (code)	Specifieke firmware (code)	Specific firmware (code)
+Mode manuel de l'appli officielle : installe une version donnée par Nosfet (retour en arrière, version de test).	Handmatige modus van de officiële app: installeert een door Nosfet opgegeven versie (terugkeren, testversie).	Official app's manual mode: installs a version given by Nosfet (rollback, test version).
+Reprendre une mise à jour interrompue	Onderbroken update hervatten	Resume an interrupted update
+Si la roue reste bloquée après un échec (plus de données, écran figé), reconnecte-la puis reprends : l'appli renvoie le dernier firmware téléchargé sans redémarrer la roue.	Als het wiel na een mislukking vast blijft (geen gegevens meer, scherm bevroren), verbind het opnieuw en hervat: de app stuurt de laatst gedownloade firmware opnieuw zonder het wiel te herstarten.	If the wheel stays stuck after a failure (no data, frozen screen), reconnect it and resume: the app resends the last downloaded firmware without restarting the wheel.
+Journal technique	Technisch logboek	Technical log
+Mettre à jour la roue ?	Wiel updaten?	Update the wheel?
+Mettre à jour	Updaten	Update
+Ne coupe pas la roue et garde l'iPhone à côté pendant toute la mise à jour.	Zet het wiel niet uit en houd de iPhone ernaast tijdens de hele update.	Don't turn the wheel off and keep the iPhone next to it during the whole update.
+Reprendre la mise à jour ?	Update hervatten?	Resume the update?
+Reprendre (%@)	Hervatten (%@)	Resume (%@)
+À utiliser seulement si la roue est restée en mode mise à jour.	Alleen gebruiken als het wiel in updatemodus is gebleven.	Only use this if the wheel stayed in update mode.
+Touche « Vérifier la mise à jour ».	Tik op « Op update controleren ».	Tap « Check for update ».
+Recherche sur le serveur Nosfet…	Zoeken op de Nosfet-server…	Searching the Nosfet server…
+Mise à jour disponible	Update beschikbaar	Update available
+La roue est à jour	Het wiel is up-to-date	The wheel is up to date
+Téléchargement…	Downloaden…	Downloading…
+Passage de la roue en mode mise à jour…	Wiel gaat naar updatemodus…	Putting the wheel in update mode…
+Envoi du firmware à la roue…	Firmware naar het wiel sturen…	Sending firmware to the wheel…
+Redémarrage et vérification…	Herstarten en controleren…	Restarting and checking…
+Mise à jour réussie	Update geslaagd	Update successful
+Version de la roue inconnue : connecte la roue et attends quelques secondes.	Versie van het wiel onbekend: verbind het wiel en wacht enkele seconden.	Wheel version unknown: connect the wheel and wait a few seconds.
+Code invalide	Ongeldige code	Invalid code
+Aucun firmware trouvé sur le serveur Nosfet (code %lld).	Geen firmware gevonden op de Nosfet-server (code %lld).	No firmware found on the Nosfet server (code %lld).
+Fichier firmware trop petit : téléchargement incomplet.	Firmwarebestand te klein: download onvolledig.	Firmware file too small: incomplete download.
+Serveur Nosfet injoignable : %@	Nosfet-server onbereikbaar: %@	Nosfet server unreachable: %@
+Vérifie d'abord la mise à jour.	Controleer eerst op een update.	Check for the update first.
+Roue non connectée.	Wiel niet verbonden.	Wheel not connected.
+La roue doit être à l'arrêt.	Het wiel moet stilstaan.	The wheel must be stopped.
+Incline la roue entre 40° et 90° (sur la béquille). Angle actuel : %lld°	Kantel het wiel tussen 40° en 90° (op de standaard). Huidige hoek: %lld°	Tilt the wheel between 40° and 90° (on its kickstand). Current angle: %lld°
+Batterie de la roue sous 50 % : charge-la avant la mise à jour.	Batterij van het wiel onder 50 %: laad ze op vóór de update.	Wheel battery below 50 %: charge it before updating.
+Débranche le chargeur pendant la mise à jour.	Koppel de lader los tijdens de update.	Unplug the charger during the update.
+Mise à jour annulée. La roue est peut-être en mode démarrage : relance avec « Reprendre ».	Update geannuleerd. Het wiel staat misschien in opstartmodus: start opnieuw met « Hervatten ».	Update cancelled. The wheel may be in boot mode: restart with « Resume ».
+Bluetooth coupé pendant l'envoi. Rapproche-toi et relance avec « Reprendre ».	Bluetooth verbroken tijdens het verzenden. Kom dichterbij en start opnieuw met « Hervatten ».	Bluetooth dropped while sending. Move closer and restart with « Resume ».
+Envoi terminé, mais la nouvelle version n'est pas encore confirmée. Éteins et rallume la roue puis vérifie la version.	Verzenden klaar, maar de nieuwe versie is nog niet bevestigd. Zet het wiel uit en weer aan en controleer de versie.	Sending finished, but the new version isn't confirmed yet. Turn the wheel off and on, then check the version.

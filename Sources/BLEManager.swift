@@ -555,6 +555,7 @@ final class BLEManager: NSObject, ObservableObject {
     // MARK: - Réception
 
     private func received(_ value: Data) {
+        if let sink = otaSink { sink(value); return }
         if proto == nil {
             detectBuffer.append(contentsOf: value)
             if let brand = ProtocolDetector.detect(detectBuffer) {
@@ -665,7 +666,23 @@ final class BLEManager: NSObject, ObservableObject {
         }
     }
 
+    // MARK: Mise à jour firmware Nosfet (accès brut, tout le reste est suspendu)
+
+    /// Pendant la mise à jour, toutes les données reçues partent ici et plus aucune commande n'est envoyée.
+    var otaSink: ((Data) -> Void)?
+    var otaActive: Bool { otaSink != nil }
+    var otaLinkReady: Bool { peripheral != nil && (writeCharacteristic ?? characteristic) != nil && state == .connected }
+    var otaMaxChunk: Int { peripheral?.maximumWriteValueLength(for: .withoutResponse) ?? 20 }
+
+    func otaWrite(_ bytes: [UInt8]) {
+        guard let p = peripheral, let c = writeCharacteristic ?? characteristic else { return }
+        let type: CBCharacteristicWriteType =
+            c.properties.contains(.writeWithoutResponse) ? .withoutResponse : .withResponse
+        p.writeValue(Data(bytes), for: c, type: type)
+    }
+
     private func write(_ bytes: [UInt8]) {
+        guard !otaActive else { return }
         guard !bytes.isEmpty, let p = peripheral, let c = writeCharacteristic ?? characteristic else { return }
         let type: CBCharacteristicWriteType =
             c.properties.contains(.writeWithoutResponse) ? .withoutResponse : .withResponse

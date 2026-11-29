@@ -17,6 +17,8 @@ final class VeteranDecoder: WheelProtocol {
     private(set) var bmsSOC: Double?
     private(set) var config: [Int]?
     private var page4: (mos: Double, chip: Double, roll: Double, charge: Double, peak: Double)?
+    private var bmsCur: [Double]?
+    private var usb: (v: Double, a: Double)?
     private(set) var configDate: Date?
     private var events: [VeteranEvent] = []
     /// BMS intelligent (Lynx = modèle 5, Sherman L = 6, Lynx S = 9…) : 2 packs, jusqu'à 42 cellules.
@@ -188,6 +190,8 @@ final class VeteranDecoder: WheelProtocol {
             d.mosTemp = p.mos; d.chipTemp = p.chip; d.rollAngle = p.roll
             d.chargeCurrent = p.charge; d.phasePeak = p.peak
         }
+        d.bmsCurrents = bmsCur
+        if let u = usb { d.usbVoltage = u.v; d.usbCurrent = u.a }
 
         d.batteryPercent = estimateBattery(voltage: d.voltage, cells: cellCount)
         if d.newProtocol, let entries = VeteranEvent.parse(frame: f) { events.append(contentsOf: entries) }
@@ -206,6 +210,10 @@ final class VeteranDecoder: WheelProtocol {
             // 47-49 heure système, 50 index journal, 51 cadence, 52 état batterie, puis int16 ×0,1
             func s(_ o: Int) -> Double { Double(Bytes.s16be(f, o)) / 10 }
             page4 = (s(55), s(57), s(53), s(59), s(61))
+            bmsCur = [s(65), s(67)]
+        case 5:
+            // 47-48 tension USB (0,1 V), 49-50 courant USB (mA), puis cellules du 2e pack
+            usb = (Double(Bytes.u16be(f, 47)) / 10, Double(Bytes.s16be(f, 49)) / 1000)
         case 8:
             config = Array(f[48..<72]).map(Int.init)
             configDate = Date()
