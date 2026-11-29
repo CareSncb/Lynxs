@@ -119,6 +119,7 @@ final class InMotionProtocol: WheelProtocol {
         case volume = 0x26, brightness = 0x2B, headlight = 0x2D, torch = 0x50, lock = 0x32
         case gyroLevel = 0x22, ridingLevel = 0x25, handle = 0x2E, shutdownTime = 0x28
         case safeMode = 0x37, maxSpeed = 0x21, beep = 0x51, calibration = 0x42
+        case cruiseControl = 0x18
     }
 
     func imSetByte(_ cmd: IMCmd, _ v: Int) { imWrite(cmd.rawValue, [UInt8(clamping: v)]) }

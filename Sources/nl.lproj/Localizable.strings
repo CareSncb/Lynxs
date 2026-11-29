@@ -109,6 +109,9 @@
 "Autoriser la position" = "Locatie toestaan";
 "Autoriser les notifications" = "Meldingen toestaan";
 "Autres roues comparées" = "Andere vergeleken wielen";
+"Bandeau en blanc" = "Band in wit";
+"Bandeau en bleu" = "Band in blauw";
+"Bandeau en rouge" = "Band in rood";
 "Basculer le mode de conduite" = "Rijmodus wisselen";
 "Batterie" = "Batterij";
 "Batterie annoncée par la roue" = "Batterij volgens het wiel";
@@ -124,7 +127,9 @@
 "Bienvenue" = "Welkom";
 "Bip envoyé" = "Piep verzonden";
 "Bips progressifs dans les écouteurs" = "Oplopende piepjes in je oortjes";
+"Blanc envoyé" = "Wit verzonden";
 "Bleu : vitesse (km/h) · Orange : PWM (%) · Axe horizontal en minutes" = "Blauw: snelheid (km/u) · Oranje: PWM (%) · Horizontale as in minuten";
+"Bleu envoyé" = "Blauw verzonden";
 "Bloquée à 25 km/h" = "Begrensd op 25 km/u";
 "Bluetooth coupé pendant l'envoi." = "Bluetooth verbroken tijdens verzenden.";
 "Bluetooth coupé pendant l'envoi. Rapproche-toi et relance avec « Reprendre »." = "Bluetooth verbroken tijdens het verzenden. Kom dichterbij en start opnieuw met « Hervatten ».";
@@ -258,6 +263,7 @@
 "Coordonnées de l'atelier" = "Gegevens van de werkplaats";
 "Copier le sujet ntfy" = "ntfy-onderwerp kopiëren";
 "Correction de tension" = "Spanningscorrectie";
+"Couleurs RGB et égaliseur décodés de DarknessBot ; le format exact reste à confirmer sur une roue." = "RGB-kleuren en equalizer gedecodeerd uit DarknessBot; het exacte formaat moet op een wiel worden bevestigd.";
 "Couper l'intercom" = "Intercom uitschakelen";
 "Couper la sirène" = "Sirene uitzetten";
 "Coupure de frein : activer" = "Remonderbreking: inschakelen";
@@ -335,6 +341,7 @@
 "E-mail" = "E-mail";
 "Effacer" = "Wissen";
 "Effacer le journal" = "Logboek wissen";
+"Effets lumineux (à vérifier)" = "Lichteffecten (te controleren)";
 "Emprunteur" = "Lener";
 "En charge" = "Aan het laden";
 "En direct (sans décalage)" = "Rechtstreeks (zonder vertraging)";
@@ -536,12 +543,16 @@
 "Mode autorisé sur la voie publique en Belgique (engin de déplacement motorisé)" = "Modus toegestaan op de openbare weg in België (gemotoriseerd voortbewegingstoestel)";
 "Mode basse vitesse" = "Lagesnelheidsmodus";
 "Mode d'ambiance : %lld" = "Sfeermodus: %lld";
+"Mode d'éclairage suivant" = "Volgende verlichtingsmodus";
 "Mode des pédales" = "Pedaalmodus";
 "Mode haute vitesse" = "Hogesnelheidsmodus";
 "Mode manuel de l'appli officielle : installe une version donnée par Nosfet (retour en arrière, version de test)." = "Handmatige modus van de officiële app: installeert een door Nosfet opgegeven versie (terugkeren, testversie).";
 "Mode pluie actif" = "Regenmodus actief";
 "Mode pluie automatique" = "Automatische regenmodus";
+"Mode sans échec : activer" = "Veilige modus: aan";
+"Mode sans échec : couper" = "Veilige modus: uit";
 "Mode transport (coupe le moteur à l'arrêt)" = "Transportmodus (motor uit bij stilstand)";
+"Mode éclairage envoyé" = "Verlichtingsmodus verzonden";
 "Modifier le défi" = "Uitdaging wijzigen";
 "Modèle" = "Model";
 "Modèle (firmware)" = "Model (firmware)";
@@ -782,6 +793,7 @@
 "Roues des clients (suivi à distance)" = "Wielen van klanten (opvolging op afstand)";
 "Roues suivies" = "Opgevolgde wielen";
 "Roues volées recherchées" = "Gezochte gestolen wielen";
+"Rouge envoyé" = "Rood verzonden";
 "Roule encore un peu à différentes vitesses : il faut au moins une minute de roulage stable par vitesse." = "Rij nog wat aan verschillende snelheden: er is minstens een minuut stabiel rijden per snelheid nodig.";
 "Roule quelques minutes avec des accélérations franches pour obtenir une mesure." = "Rij enkele minuten met stevige versnellingen om een meting te krijgen.";
 "Roule à vitesse stable (au moins 12 km/h), en ligne droite, à ciel ouvert, pendant 2 à 3 minutes. La mesure se fait toute seule et s'affine à chaque sortie. Le bridage n'est jamais réglé au-dessus de 25 km/h." = "Rij 2 à 3 minuten aan constante snelheid (minstens 12 km/u), rechtdoor, onder open hemel. De meting gebeurt vanzelf en wordt bij elke rit nauwkeuriger. De begrenzing wordt nooit boven 25 km/u ingesteld.";
@@ -813,6 +825,10 @@
 "Régler l'alarme PWM" = "PWM-alarm instellen";
 "Régler l'alarme de vitesse" = "Snelheidsalarm instellen";
 "Régler la marge de sécurité" = "Veiligheidsmarge instellen";
+"Régulateur OFF" = "Cruise UIT";
+"Régulateur ON" = "Cruise AAN";
+"Régulateur de vitesse : activer" = "Cruisecontrol: aan";
+"Régulateur de vitesse : couper" = "Cruisecontrol: uit";
 "Réinstaller cette version" = "Deze versie opnieuw installeren";
 "Réparation et entretien de gyroroues" = "Herstelling en onderhoud van monowielen";
 "Réseau anti-vol" = "Antidiefstalnetwerk";
@@ -825,6 +841,8 @@
 "SOS lumineux après une chute (la nuit)" = "Licht-SOS na een val ('s nachts)";
 "Sans app montre : l'écran « À l'écoute » de la Watch affiche la vitesse. Lecture/Pause = brider ou débrider (appuie 2 fois pour confirmer), Suivant = klaxon, Précédent = annonce vocale. La télécommande met ta musique en pause tant que la roue est connectée : désactive-la si tu écoutes de la musique." = "Zonder watch-app: het scherm « Speelt nu » van de Watch toont de snelheid. Afspelen/Pauze = begrenzen of ontgrendelen (druk 2 keer om te bevestigen), Volgende = claxon, Vorige = gesproken melding. De afstandsbediening pauzeert je muziek zolang het wiel verbonden is: schakel ze uit als je muziek luistert.";
 "Sans le casque, toutes les roues restent bridées à 25 km/h. Ces réglages n'existent que sur cet iPhone." = "Zonder helm blijven alle wielen begrensd op 25 km/u. Deze instellingen bestaan alleen op deze iPhone.";
+"Sans échec OFF" = "Veilig UIT";
+"Sans échec ON" = "Veilig AAN";
 "Santé de la batterie" = "Batterijgezondheid";
 "Sauvegarde" = "Back-up";
 "Scanner les réglages d'un autre" = "Instellingen van iemand anders scannen";
@@ -1014,6 +1032,8 @@
 "Éclairage et son" = "Verlichting en geluid";
 "Écran Contrôle (police)" = "Controlescherm (politie)";
 "Écran verrouillé et Apple Watch" = "Vergrendelscherm en Apple Watch";
+"Égaliseur : mode suivant" = "Equalizer: volgende modus";
+"Égaliseur envoyé" = "Equalizer verzonden";
 "Énergie par km (à vitesse égale)" = "Energie per km (bij gelijke snelheid)";
 "Équilibre" = "Balans";
 "Étapes" = "Stappen";

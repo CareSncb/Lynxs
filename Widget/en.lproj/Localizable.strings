@@ -109,6 +109,9 @@
 "Autoriser la position" = "Allow location";
 "Autoriser les notifications" = "Allow notifications";
 "Autres roues comparées" = "Other wheels compared";
+"Bandeau en blanc" = "Strip in white";
+"Bandeau en bleu" = "Strip in blue";
+"Bandeau en rouge" = "Strip in red";
 "Basculer le mode de conduite" = "Toggle ride mode";
 "Batterie" = "Battery";
 "Batterie annoncée par la roue" = "Battery reported by the wheel";
@@ -124,7 +127,9 @@
 "Bienvenue" = "Welcome";
 "Bip envoyé" = "Beep sent";
 "Bips progressifs dans les écouteurs" = "Progressive beeps in your earphones";
+"Blanc envoyé" = "White sent";
 "Bleu : vitesse (km/h) · Orange : PWM (%) · Axe horizontal en minutes" = "Blue: speed (km/h) · Orange: PWM (%) · Horizontal axis in minutes";
+"Bleu envoyé" = "Blue sent";
 "Bloquée à 25 km/h" = "Limited to 25 km/h";
 "Bluetooth coupé pendant l'envoi." = "Bluetooth dropped while sending.";
 "Bluetooth coupé pendant l'envoi. Rapproche-toi et relance avec « Reprendre »." = "Bluetooth dropped while sending. Move closer and restart with « Resume ».";
@@ -258,6 +263,7 @@
 "Coordonnées de l'atelier" = "Workshop details";
 "Copier le sujet ntfy" = "Copy ntfy topic";
 "Correction de tension" = "Voltage correction";
+"Couleurs RGB et égaliseur décodés de DarknessBot ; le format exact reste à confirmer sur une roue." = "RGB colors and equalizer decoded from DarknessBot; the exact format still needs confirming on a wheel.";
 "Couper l'intercom" = "Turn off intercom";
 "Couper la sirène" = "Stop the siren";
 "Coupure de frein : activer" = "Brake cutoff: enable";
@@ -335,6 +341,7 @@
 "E-mail" = "Email";
 "Effacer" = "Delete";
 "Effacer le journal" = "Clear the log";
+"Effets lumineux (à vérifier)" = "Light effects (to verify)";
 "Emprunteur" = "Borrower";
 "En charge" = "Charging";
 "En direct (sans décalage)" = "Direct (no delay)";
@@ -536,12 +543,16 @@
 "Mode autorisé sur la voie publique en Belgique (engin de déplacement motorisé)" = "Mode allowed on public roads in Belgium (personal light electric vehicle)";
 "Mode basse vitesse" = "Low-speed mode";
 "Mode d'ambiance : %lld" = "Ambient mode: %lld";
+"Mode d'éclairage suivant" = "Next lighting mode";
 "Mode des pédales" = "Pedal mode";
 "Mode haute vitesse" = "High-speed mode";
 "Mode manuel de l'appli officielle : installe une version donnée par Nosfet (retour en arrière, version de test)." = "Official app's manual mode: installs a version given by Nosfet (rollback, test version).";
 "Mode pluie actif" = "Rain mode active";
 "Mode pluie automatique" = "Automatic rain mode";
+"Mode sans échec : activer" = "Safe mode: on";
+"Mode sans échec : couper" = "Safe mode: off";
 "Mode transport (coupe le moteur à l'arrêt)" = "Transport mode (motor off when stopped)";
+"Mode éclairage envoyé" = "Lighting mode sent";
 "Modifier le défi" = "Edit the challenge";
 "Modèle" = "Model";
 "Modèle (firmware)" = "Model (firmware)";
@@ -782,6 +793,7 @@
 "Roues des clients (suivi à distance)" = "Customers' wheels (remote tracking)";
 "Roues suivies" = "Tracked wheels";
 "Roues volées recherchées" = "Stolen wheels being searched";
+"Rouge envoyé" = "Red sent";
 "Roule encore un peu à différentes vitesses : il faut au moins une minute de roulage stable par vitesse." = "Ride a bit more at different speeds: at least one minute of steady riding per speed is needed.";
 "Roule quelques minutes avec des accélérations franches pour obtenir une mesure." = "Ride for a few minutes with firm accelerations to get a reading.";
 "Roule à vitesse stable (au moins 12 km/h), en ligne droite, à ciel ouvert, pendant 2 à 3 minutes. La mesure se fait toute seule et s'affine à chaque sortie. Le bridage n'est jamais réglé au-dessus de 25 km/h." = "Ride at a steady speed (at least 12 km/h), in a straight line, under open sky, for 2 to 3 minutes. The measurement is automatic and improves with every ride. The limit is never set above 25 km/h.";
@@ -813,6 +825,10 @@
 "Régler l'alarme PWM" = "Set the PWM alarm";
 "Régler l'alarme de vitesse" = "Set the speed alarm";
 "Régler la marge de sécurité" = "Set the safety margin";
+"Régulateur OFF" = "Cruise OFF";
+"Régulateur ON" = "Cruise ON";
+"Régulateur de vitesse : activer" = "Cruise control: on";
+"Régulateur de vitesse : couper" = "Cruise control: off";
 "Réinstaller cette version" = "Reinstall this version";
 "Réparation et entretien de gyroroues" = "Electric unicycle repair and servicing";
 "Réseau anti-vol" = "Anti-theft network";
@@ -825,6 +841,8 @@
 "SOS lumineux après une chute (la nuit)" = "Light SOS after a fall (at night)";
 "Sans app montre : l'écran « À l'écoute » de la Watch affiche la vitesse. Lecture/Pause = brider ou débrider (appuie 2 fois pour confirmer), Suivant = klaxon, Précédent = annonce vocale. La télécommande met ta musique en pause tant que la roue est connectée : désactive-la si tu écoutes de la musique." = "No watch app needed: the Watch's « Now Playing » screen shows your speed. Play/Pause = limit or unlock (press twice to confirm), Next = horn, Previous = voice announcement. The remote pauses your music while the wheel is connected: turn it off if you listen to music.";
 "Sans le casque, toutes les roues restent bridées à 25 km/h. Ces réglages n'existent que sur cet iPhone." = "Without the helmet, all wheels stay limited to 25 km/h. These settings exist only on this iPhone.";
+"Sans échec OFF" = "Safe OFF";
+"Sans échec ON" = "Safe ON";
 "Santé de la batterie" = "Battery health";
 "Sauvegarde" = "Backup";
 "Scanner les réglages d'un autre" = "Scan someone else's settings";
@@ -1014,6 +1032,8 @@
 "Éclairage et son" = "Lighting and sound";
 "Écran Contrôle (police)" = "Control screen (police)";
 "Écran verrouillé et Apple Watch" = "Lock screen and Apple Watch";
+"Égaliseur : mode suivant" = "Equalizer: next mode";
+"Égaliseur envoyé" = "Equalizer sent";
 "Énergie par km (à vitesse égale)" = "Energy per km (at equal speed)";
 "Équilibre" = "Balance";
 "Étapes" = "Steps";

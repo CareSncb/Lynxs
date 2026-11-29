@@ -51,6 +51,10 @@ struct InMotionSettingsView: View {
                     Button("Poignée de transport (bascule)") { run("Poignée") { $0.imSetToggle(.handle, true) } }
                     Button("Calibrer les pédales (à l'arrêt, bien droites)") { run("Calibrage") { $0.imCalibrate() } }
                         .disabled(abs(ble.data.speed) > 0.5)
+                    Button("Régulateur de vitesse : activer") { run("Régulateur ON") { $0.imSetToggle(.cruiseControl, true) } }
+                    Button("Régulateur de vitesse : couper") { run("Régulateur OFF") { $0.imSetToggle(.cruiseControl, false) } }
+                    Button("Mode sans échec : activer") { run("Sans échec ON") { $0.imSetToggle(.safeMode, true) } }
+                    Button("Mode sans échec : couper") { run("Sans échec OFF") { $0.imSetToggle(.safeMode, false) } }
                 } header: { Text("Conduite (atelier)") } footer: {
                     Text("Ces réglages modifient le comportement. La vitesse maximale reste fixée par le bridage 25 km/h.")
                 }

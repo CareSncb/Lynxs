@@ -38,6 +38,15 @@ struct KingsongSettingsView: View {
                         Button("Antivol : déverrouiller") { ble.kingsongRun(p.lockCommandsKS(false)); message = "Verrou OFF envoyé" }
                         Button("Éteindre la roue", role: .destructive) { ble.kingsongRun(p.turnOffCommands()); message = "Extinction envoyée" }
                     } header: { Text("Antivol et extinction") }
+                    Section {
+                        Button("Mode d'éclairage suivant") { ble.kingsongRun(p.lightsEffect(1)); message = "Mode éclairage envoyé" }
+                        Button("Égaliseur : mode suivant") { ble.kingsongRun(p.equalizer(1)); message = "Égaliseur envoyé" }
+                        Button("Bandeau en rouge") { ble.kingsongRun(p.lightsColor(r: 255, g: 0, b: 0)); message = "Rouge envoyé" }
+                        Button("Bandeau en bleu") { ble.kingsongRun(p.lightsColor(r: 0, g: 0, b: 255)); message = "Bleu envoyé" }
+                        Button("Bandeau en blanc") { ble.kingsongRun(p.lightsColor(r: 255, g: 255, b: 255)); message = "Blanc envoyé" }
+                    } header: { Text("Effets lumineux (à vérifier)") } footer: {
+                        Text("Couleurs RGB et égaliseur décodés de DarknessBot ; le format exact reste à confirmer sur une roue.")
+                    }
                 }
                 if let message { Section { Text(message).font(.caption).foregroundStyle(.secondary) } }
             }

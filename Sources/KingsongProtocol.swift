@@ -192,4 +192,9 @@ final class KingsongProtocol: WheelProtocol {
     func shutdownTime(_ minutes: Int) -> [WheelCommand] { ks(0x3F, [UInt8(clamping: minutes)]) }
     func turnOffCommands() -> [WheelCommand] { ks(0x40) }
     func lockCommandsKS(_ on: Bool) -> [WheelCommand] { ks(0x5D, [on ? 1 : 0]) }     // antivol
+    func lightsEffect(_ mode: Int) -> [WheelCommand] { ks(0x50, [UInt8(clamping: mode)]) }   // mode d'éclairage
+    func equalizer(_ mode: Int) -> [WheelCommand] { ks(0x7D, [UInt8(clamping: mode)]) }       // égaliseur audio
+    func lightsColor(r: Int, g: Int, b: Int) -> [WheelCommand] {                               // couleur RGB du bandeau
+        ks(0x59, [UInt8(clamping: r), UInt8(clamping: g), UInt8(clamping: b)])
+    }
 }

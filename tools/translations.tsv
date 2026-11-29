@@ -1036,3 +1036,23 @@ Verrou OFF envoyé	Vergrendeling UIT verzonden	Lock OFF sent
 Éteindre la roue	Wiel uitschakelen	Turn off the wheel
 Extinction envoyée	Uitschakeling verzonden	Shutdown sent
 Antivol et extinction	Antidiefstal en uitschakeling	Anti-theft and shutdown
+Régulateur de vitesse : activer	Cruisecontrol: aan	Cruise control: on
+Régulateur de vitesse : couper	Cruisecontrol: uit	Cruise control: off
+Régulateur ON	Cruise AAN	Cruise ON
+Régulateur OFF	Cruise UIT	Cruise OFF
+Mode sans échec : activer	Veilige modus: aan	Safe mode: on
+Mode sans échec : couper	Veilige modus: uit	Safe mode: off
+Sans échec ON	Veilig AAN	Safe ON
+Sans échec OFF	Veilig UIT	Safe OFF
+Mode d'éclairage suivant	Volgende verlichtingsmodus	Next lighting mode
+Mode éclairage envoyé	Verlichtingsmodus verzonden	Lighting mode sent
+Égaliseur : mode suivant	Equalizer: volgende modus	Equalizer: next mode
+Égaliseur envoyé	Equalizer verzonden	Equalizer sent
+Bandeau en rouge	Band in rood	Strip in red
+Bandeau en bleu	Band in blauw	Strip in blue
+Bandeau en blanc	Band in wit	Strip in white
+Rouge envoyé	Rood verzonden	Red sent
+Bleu envoyé	Blauw verzonden	Blue sent
+Blanc envoyé	Wit verzonden	White sent
+Effets lumineux (à vérifier)	Lichteffecten (te controleren)	Light effects (to verify)
+Couleurs RGB et égaliseur décodés de DarknessBot ; le format exact reste à confirmer sur une roue.	RGB-kleuren en equalizer gedecodeerd uit DarknessBot; het exacte formaat moet op een wiel worden bevestigd.	RGB colors and equalizer decoded from DarknessBot; the exact format still needs confirming on a wheel.
