@@ -69,6 +69,7 @@
 "Aucune roue enregistrée" = "No saved wheels";
 "Aucune sortie prévue." = "No rides planned.";
 "Automatique" = "Automatic";
+"Autonomie" = "Range";
 "Autoriser la position" = "Allow location";
 "Autoriser les notifications" = "Allow notifications";
 "Autres roues comparées" = "Other wheels compared";
@@ -102,8 +103,11 @@
 "Calcul de l'itinéraire…" = "Calculating the route…";
 "Calcul du temps restant…" = "Calculating time remaining…";
 "Calculé uniquement sur l'iPhone, à partir de tes trajets enregistrés. Plus tu roules sur les mêmes trajets, plus c'est précis." = "Calculated only on the iPhone from your recorded rides. The more you ride the same routes, the more accurate it gets.";
+"Calibrage" = "Calibration";
 "Calibrage GPS" = "GPS calibration";
 "Calibrage GPS de la vitesse (25 km/h réels)" = "GPS speed calibration (true 25 km/h)";
+"Calibrage en cours… roule 3 à 5 min" = "Calibrating… ride 3 to 5 min";
+"Calibrer (je roule seul, sans sac)" = "Calibrate (riding alone, no bag)";
 "Capacité apprise du pack" = "Learned pack capacity";
 "Capacité batterie" = "Battery capacity";
 "Carnet de santé pour la revente (PDF)" = "Health report for resale (PDF)";
@@ -127,7 +131,9 @@
 "Changer de lien" = "Change link";
 "Changer la photo" = "Change the photo";
 "Chaque participant entre le même code (ex. ride-bruxelles-0612). La position, la vitesse et la batterie sont partagées toutes les 10 s via le service gratuit ntfy.sh, tant que la sortie est active. Choisis un code difficile à deviner." = "Every participant enters the same code (e.g. ride-brussels-0612). Location, speed and battery are shared every 10 s through the free ntfy.sh service while the ride is active. Pick a code that's hard to guess.";
+"Charge en plus estimée" = "Estimated extra load";
 "Charge et coût" = "Charging and cost";
+"Charge lourde : alarmes de marge avancées de 5 points" = "Heavy load: margin alarms 5 points earlier";
 "Chargement des news…" = "Loading news…";
 "Chercher ma roue" = "Find my wheel";
 "Chercher une roue" = "Search for a wheel";
@@ -359,12 +365,14 @@
 "Lynx S : 36S (151,2 V). InMotion P6 : 56S (235,2 V). Corrigé automatiquement si la tension mesurée dépasse le pack choisi. Sur Begode, ce réglage sert aussi à calculer la tension. Le pourcentage est une estimation." = "Lynx S: 36S (151.2 V). InMotion P6: 56S (235.2 V). Corrected automatically if the measured voltage exceeds the chosen pack. On Begode, this setting is also used to calculate the voltage. The percentage is an estimate.";
 "Ma roue est retrouvée" = "My wheel has been found";
 "Mains libres (détection de voix)" = "Hands-free (voice detection)";
+"Maintenant" = "Now";
 "Maintiens pour parler" = "Hold to talk";
 "Marque" = "Brand";
 "Mes roues" = "My wheels";
 "Mes réglages" = "My settings";
 "Mesure" = "Measurement";
 "Mesure en cours" = "Measuring";
+"Mesure en cours : roule normalement quelques minutes." = "Measuring: ride normally for a few minutes.";
 "Mesuré par les vibrations de l'iPhone pendant que tu roules (au guidon ou en poche), et partagé anonymement avec ton club, ou avec tous les utilisateurs si tu n'as pas de club." = "Measured from the iPhone's vibrations while you ride (on the handlebar or in your pocket) and shared anonymously with your club, or with all users if you have no club.";
 "Mise à jour" = "Update";
 "Mode" = "Mode";
@@ -442,6 +450,7 @@
 "Participer au réseau anti-vol" = "Join the anti-theft network";
 "Pas de relance" = "No reminder";
 "Pas encore assez de mesures." = "Not enough measurements yet.";
+"Pas encore calibré pour cette roue." = "Not calibrated for this wheel yet.";
 "Pas encore de calibrage pour cette roue." = "No calibration for this wheel yet.";
 "Pas encore repérée. Le réseau la cherche." = "Not spotted yet. The network is searching.";
 "Passage du trajet" = "Section of the ride";
@@ -459,7 +468,10 @@
 "Plus longue sortie" = "Longest ride";
 "Plus longue série" = "Longest streak";
 "Plus tu roules vite, plus les annonces vocales sont fortes pour couvrir le vent (le volume n'est jamais baissé)." = "The faster you ride, the louder the voice announcements to cover the wind (volume is never lowered).";
+"Poids embarqué" = "Carried weight";
+"Poids embarqué (sac, courses…)" = "Carried weight (bag, shopping…)";
 "Pour arriver à destination" = "To reach your destination";
+"Pour calibrer : sans sac, sur du plat, roule normalement avec quelques accélérations. Ensuite, à chaque sortie, l'appli compare l'effort du moteur pour accélérer et en déduit les kilos en plus (sac, courses, enfant sur les épaules…). Précision de l'ordre de ±5 kg : c'est une indication." = "To calibrate: no bag, on flat ground, ride normally with a few accelerations. Afterwards, on every ride, the app compares the motor effort when accelerating and deduces the extra kilos (bag, shopping…). Accuracy around ±5 kg: it is an indication.";
 "Pour enregistrer le GPS téléphone verrouillé, autorise la localisation « Toujours »." = "To record GPS with the phone locked, allow location « Always ».";
 "Pour les roues des clients : pas de connexion automatique à tes roues, rien n'est mémorisé dans « Mes roues », aucun trajet enregistré." = "For customers' wheels: no automatic connection to your wheels, nothing saved in « My wheels », no rides recorded.";
 "Pour que l'atelier te reconnaisse" = "So the workshop recognizes you";
@@ -473,6 +485,7 @@
 "Promo" = "Deal";
 "Prénom et nom" = "First and last name";
 "Préparer la demande" = "Prepare the request";
+"Prévenir si la charge est lourde" = "Warn if the load is heavy";
 "Prêts de roue" = "Wheel loans";
 "Publier la sortie" = "Publish ride";
 "Publiée le" = "Published on";

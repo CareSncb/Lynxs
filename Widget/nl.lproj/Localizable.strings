@@ -69,6 +69,7 @@
 "Aucune roue enregistrée" = "Geen wielen opgeslagen";
 "Aucune sortie prévue." = "Geen ritten gepland.";
 "Automatique" = "Automatisch";
+"Autonomie" = "Bereik";
 "Autoriser la position" = "Locatie toestaan";
 "Autoriser les notifications" = "Meldingen toestaan";
 "Autres roues comparées" = "Andere vergeleken wielen";
@@ -102,8 +103,11 @@
 "Calcul de l'itinéraire…" = "Route berekenen…";
 "Calcul du temps restant…" = "Resterende tijd berekenen…";
 "Calculé uniquement sur l'iPhone, à partir de tes trajets enregistrés. Plus tu roules sur les mêmes trajets, plus c'est précis." = "Enkel op de iPhone berekend, op basis van je opgenomen ritten. Hoe vaker je dezelfde ritten maakt, hoe nauwkeuriger.";
+"Calibrage" = "Kalibratie";
 "Calibrage GPS" = "GPS-kalibratie";
 "Calibrage GPS de la vitesse (25 km/h réels)" = "GPS-snelheidskalibratie (echte 25 km/u)";
+"Calibrage en cours… roule 3 à 5 min" = "Kalibratie bezig… rij 3 à 5 min";
+"Calibrer (je roule seul, sans sac)" = "Kalibreren (ik rij alleen, zonder tas)";
 "Capacité apprise du pack" = "Geleerde capaciteit van het pack";
 "Capacité batterie" = "Batterijcapaciteit";
 "Carnet de santé pour la revente (PDF)" = "Gezondheidsrapport voor verkoop (PDF)";
@@ -127,7 +131,9 @@
 "Changer de lien" = "Link wijzigen";
 "Changer la photo" = "Foto wijzigen";
 "Chaque participant entre le même code (ex. ride-bruxelles-0612). La position, la vitesse et la batterie sont partagées toutes les 10 s via le service gratuit ntfy.sh, tant que la sortie est active. Choisis un code difficile à deviner." = "Elke deelnemer voert dezelfde code in (bv. ride-brussel-0612). Locatie, snelheid en batterij worden elke 10 s gedeeld via de gratis dienst ntfy.sh zolang de rit actief is. Kies een moeilijk te raden code.";
+"Charge en plus estimée" = "Geschatte extra last";
 "Charge et coût" = "Opladen en kosten";
+"Charge lourde : alarmes de marge avancées de 5 points" = "Zware last: marge-alarmen 5 punten vroeger";
 "Chargement des news…" = "Nieuws laden…";
 "Chercher ma roue" = "Mijn wiel zoeken";
 "Chercher une roue" = "Een wiel zoeken";
@@ -359,12 +365,14 @@
 "Lynx S : 36S (151,2 V). InMotion P6 : 56S (235,2 V). Corrigé automatiquement si la tension mesurée dépasse le pack choisi. Sur Begode, ce réglage sert aussi à calculer la tension. Le pourcentage est une estimation." = "Lynx S: 36S (151,2 V). InMotion P6: 56S (235,2 V). Automatisch gecorrigeerd als de gemeten spanning het gekozen pakket overschrijdt. Bij Begode dient deze instelling ook om de spanning te berekenen. Het percentage is een schatting.";
 "Ma roue est retrouvée" = "Mijn wiel is teruggevonden";
 "Mains libres (détection de voix)" = "Handsfree (spraakdetectie)";
+"Maintenant" = "Nu";
 "Maintiens pour parler" = "Ingedrukt houden om te praten";
 "Marque" = "Merk";
 "Mes roues" = "Mijn wielen";
 "Mes réglages" = "Mijn instellingen";
 "Mesure" = "Meting";
 "Mesure en cours" = "Meting bezig";
+"Mesure en cours : roule normalement quelques minutes." = "Meting bezig: rij een paar minuten normaal.";
 "Mesuré par les vibrations de l'iPhone pendant que tu roules (au guidon ou en poche), et partagé anonymement avec ton club, ou avec tous les utilisateurs si tu n'as pas de club." = "Gemeten met de trillingen van de iPhone tijdens het rijden (op het stuur of in je zak) en anoniem gedeeld met je club, of met alle gebruikers als je geen club hebt.";
 "Mise à jour" = "Update";
 "Mode" = "Modus";
@@ -442,6 +450,7 @@
 "Participer au réseau anti-vol" = "Deelnemen aan het antidiefstalnetwerk";
 "Pas de relance" = "Geen herinnering";
 "Pas encore assez de mesures." = "Nog niet genoeg metingen.";
+"Pas encore calibré pour cette roue." = "Nog niet gekalibreerd voor dit wiel.";
 "Pas encore de calibrage pour cette roue." = "Nog geen kalibratie voor dit wiel.";
 "Pas encore repérée. Le réseau la cherche." = "Nog niet gevonden. Het netwerk zoekt.";
 "Passage du trajet" = "Fragment van de rit";
@@ -459,7 +468,10 @@
 "Plus longue sortie" = "Langste rit";
 "Plus longue série" = "Langste reeks";
 "Plus tu roules vite, plus les annonces vocales sont fortes pour couvrir le vent (le volume n'est jamais baissé)." = "Hoe sneller je rijdt, hoe luider de gesproken meldingen om de wind te overstemmen (het volume wordt nooit verlaagd).";
+"Poids embarqué" = "Meegenomen gewicht";
+"Poids embarqué (sac, courses…)" = "Meegenomen gewicht (tas, boodschappen…)";
 "Pour arriver à destination" = "Om je bestemming te bereiken";
+"Pour calibrer : sans sac, sur du plat, roule normalement avec quelques accélérations. Ensuite, à chaque sortie, l'appli compare l'effort du moteur pour accélérer et en déduit les kilos en plus (sac, courses, enfant sur les épaules…). Précision de l'ordre de ±5 kg : c'est une indication." = "Om te kalibreren: zonder tas, op vlak terrein, rij normaal met enkele versnellingen. Daarna vergelijkt de app bij elke rit de motorinspanning bij het optrekken en leidt daaruit de extra kilo's af (tas, boodschappen…). Nauwkeurigheid ongeveer ±5 kg: het is een indicatie.";
 "Pour enregistrer le GPS téléphone verrouillé, autorise la localisation « Toujours »." = "Sta locatie « Altijd » toe om gps op te nemen met vergrendelde telefoon.";
 "Pour les roues des clients : pas de connexion automatique à tes roues, rien n'est mémorisé dans « Mes roues », aucun trajet enregistré." = "Voor wielen van klanten: geen automatische verbinding met je wielen, niets bewaard in « Mijn wielen », geen ritten opgenomen.";
 "Pour que l'atelier te reconnaisse" = "Zodat de werkplaats je herkent";
@@ -473,6 +485,7 @@
 "Promo" = "Promo";
 "Prénom et nom" = "Voor- en achternaam";
 "Préparer la demande" = "Aanvraag voorbereiden";
+"Prévenir si la charge est lourde" = "Waarschuwen bij zware last";
 "Prêts de roue" = "Uitleningen van wielen";
 "Publier la sortie" = "Rit publiceren";
 "Publiée le" = "Gepubliceerd op";

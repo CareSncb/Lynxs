@@ -72,6 +72,9 @@ struct SettingsView: View {
                             Button("Oublier", role: .destructive) { ble.forgetWheel(id) }
                         }
                     }
+                    NavigationLink { PayloadView() } label: {
+                        Label("Poids embarqué (sac, courses…)", systemImage: "scalemass.fill")
+                    }
                     NavigationLink { SettingsShareView() } label: {
                         Label("Partager mes réglages (QR code)", systemImage: "qrcode")
                     }

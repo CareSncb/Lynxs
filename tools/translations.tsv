@@ -685,3 +685,16 @@ Reconstitution 3D	3D-reconstructie	3D reconstruction
 Analyse automatique des 5 secondes avant et 10 secondes après l'incident. C'est une aide au diagnostic, pas une expertise.	Automatische analyse van de 5 seconden voor en 10 seconden na het incident. Het is een hulpmiddel bij de diagnose, geen expertise.	Automatic analysis of the 5 seconds before and 10 seconds after the incident. It is a diagnostic aid, not an expert report.
 0 s = incident	0 s = incident	0 s = incident
 Rappel sécurité	Veiligheidsterugroeping	Safety recall
+Poids embarqué (sac, courses…)	Meegenomen gewicht (tas, boodschappen…)	Carried weight (bag, shopping…)
+Poids embarqué	Meegenomen gewicht	Carried weight
+Pas encore calibré pour cette roue.	Nog niet gekalibreerd voor dit wiel.	Not calibrated for this wheel yet.
+Charge en plus estimée	Geschatte extra last	Estimated extra load
+Autonomie	Bereik	Range
+Charge lourde : alarmes de marge avancées de 5 points	Zware last: marge-alarmen 5 punten vroeger	Heavy load: margin alarms 5 points earlier
+Mesure en cours : roule normalement quelques minutes.	Meting bezig: rij een paar minuten normaal.	Measuring: ride normally for a few minutes.
+Maintenant	Nu	Now
+Calibrage	Kalibratie	Calibration
+Calibrer (je roule seul, sans sac)	Kalibreren (ik rij alleen, zonder tas)	Calibrate (riding alone, no bag)
+Calibrage en cours… roule 3 à 5 min	Kalibratie bezig… rij 3 à 5 min	Calibrating… ride 3 to 5 min
+Prévenir si la charge est lourde	Waarschuwen bij zware last	Warn if the load is heavy
+Pour calibrer : sans sac, sur du plat, roule normalement avec quelques accélérations. Ensuite, à chaque sortie, l'appli compare l'effort du moteur pour accélérer et en déduit les kilos en plus (sac, courses, enfant sur les épaules…). Précision de l'ordre de ±5 kg : c'est une indication.	Om te kalibreren: zonder tas, op vlak terrein, rij normaal met enkele versnellingen. Daarna vergelijkt de app bij elke rit de motorinspanning bij het optrekken en leidt daaruit de extra kilo's af (tas, boodschappen…). Nauwkeurigheid ongeveer ±5 kg: het is een indicatie.	To calibrate: no bag, on flat ground, ride normally with a few accelerations. Afterwards, on every ride, the app compares the motor effort when accelerating and deduces the extra kilos (bag, shopping…). Accuracy around ±5 kg: it is an indication.

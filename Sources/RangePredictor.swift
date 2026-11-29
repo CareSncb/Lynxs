@@ -76,7 +76,9 @@ enum RangePredictor {
             let w = min(1, recorder.currentDistance / 15)
             predicted = predicted.map { $0 * (1 - w) + live * w } ?? live
         }
-        guard let c = predicted, c > 0 else { return nil }
+        guard var c = predicted, c > 0 else { return nil }
+        // Charge lourde (sac, courses…) : consommation plus forte, sauf si le trajet en cours l'intègre déjà
+        if recorder.liveConsumption == nil || recorder.currentDistance < 3 { c *= PayloadEstimator.shared.consumptionFactor }
         return Estimate(km: max(0, battery - 5) / c, consumption: c, basedOn: n)
     }
 }

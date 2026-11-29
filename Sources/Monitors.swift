@@ -36,6 +36,9 @@ struct WheelProfile: Codable {
     var speedFactorSamples: Int?
     /// Capacité réelle du pack apprise par la jauge d'énergie (Wh).
     var capacityWh: Double?
+    /// Poids embarqué : pente courant / accélération mesurée seul (calibrage) et masse totale à ce moment.
+    var payloadBetaCal: Double?
+    var payloadMassCal: Double?
 }
 
 final class ProfileStore {

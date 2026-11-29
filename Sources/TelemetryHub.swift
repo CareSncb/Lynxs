@@ -62,6 +62,7 @@ final class TelemetryHub {
         BatteryGauge.shared.ingest(d, manager: manager)
         ProximityLock.shared.ingest(d, manager: manager)
         WinterMode.shared.ingest(d, manager: manager)
+        PayloadEstimator.shared.ingest(d, manager: manager)
         RainAlert.shared.tick()
         SurfaceMap.shared.ingest(d)
         HazardReporter.shared.ingest(d)
