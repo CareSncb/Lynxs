@@ -183,8 +183,12 @@ final class WinterMode: ObservableObject {
         guard enabled else { active = false; return }
         if wheelID != manager.currentWheelID { wheelID = manager.currentWheelID; announced = false }
         // Température batterie (BMS) si la roue l'envoie, sinon température extérieure
-        let bms = d.bmsTemps?.flatMap { $0 }.filter { $0 > -40 && $0 < 90 && $0 != 0 }
-        let t: Double? = bms?.isEmpty == false ? bms!.min() : RideWeather.shared.forecast?.temperature
+        var bms: [Double] = []
+        for pack in d.bmsTemps ?? [] {
+            for v in pack where v > -40 && v < 90 && v != 0 { bms.append(v) }
+        }
+        let ambient: Double? = RideWeather.shared.forecast?.temperature
+        let t: Double? = bms.isEmpty ? ambient : bms.min()
         batteryTemp = t
         guard let temp = t else { return }
         if !active, temp < 5 {

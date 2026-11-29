@@ -233,8 +233,10 @@ struct IncidentReplay3D: View {
         // Inclinaison avant / arrière (pitch) si la roue l'envoie
         body3D.eulerAngles.x = Float((s.pitch ?? 0) * .pi / 180)
         // Couleur de la coque : rouge quand la puissance est à bout
-        let p = (s.pwm ?? 0) / 100
-        body3D.childNodes.first?.geometry?.firstMaterial?.diffuse.contents =
-            UIColor(red: 0.85, green: CGFloat(0.85 * (1 - max(0, p - 0.6) * 2.5)), blue: CGFloat(0.85 * (1 - max(0, p - 0.6) * 2.5)), alpha: 1)
+        let p: Double = (s.pwm ?? 0) / 100
+        let over: Double = max(0, p - 0.6) * 2.5
+        let gb = CGFloat(0.85 * max(0, 1 - over))
+        let color = UIColor(red: 0.85, green: gb, blue: gb, alpha: 1)
+        body3D.childNodes.first?.geometry?.firstMaterial?.diffuse.contents = color
     }
 }

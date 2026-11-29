@@ -356,7 +356,8 @@ final class NewsStore: ObservableObject {
 
     /// Marques de mes roues (d'après mes trajets et la roue connectée).
     static func myBrands() -> Set<String> {
-        var families = Set(TripStore.shared.trips.prefix(200).map(\.brand.lowercased()))
+        var families = Set<String>()
+        for t in TripStore.shared.trips.prefix(200) { families.insert(t.brand.lowercased()) }
         families.insert(BLEManager.shared.activeBrand.rawValue)
         var names: Set<String> = []
         for f in families {
