@@ -45,11 +45,13 @@
 "Allume ta roue, on s'occupe du reste" = "Turn on your wheel, we'll handle the rest";
 "Allumé" = "On";
 "Ambiance" = "Ambience";
+"Ampérage de freinage (BA)" = "Braking amperage (BA)";
 "Améliorations et corrections" = "Improvements and fixes";
 "Analyse automatique des 5 secondes avant et 10 secondes après l'incident. C'est une aide au diagnostic, pas une expertise." = "Automatic analysis of the 5 seconds before and 10 seconds after the incident. It is a diagnostic aid, not an expert report.";
 "Analyse de tes trajets…" = "Analysing your rides…";
 "Ancienne commande texte" = "Old text command";
 "Angle actuel" = "Current angle";
+"Angle de rotation custom (rs)" = "Custom rotation angle (rs)";
 "Angle des pédales" = "Pedal angle";
 "Annoncer les zones" = "Announce zones";
 "Annonces dans les écouteurs" = "Announcements in your earphones";
@@ -124,6 +126,8 @@
 "Batterie réelle" = "True battery";
 "Batterie réelle et vitesse économe" = "True battery and eco speed";
 "Batterie sous 50 % : charge la roue avant la mise à jour." = "Battery below 50 %: charge the wheel before updating.";
+"Begode : mode expert PID (danger)" = "Begode: PID expert mode (danger)";
+"Begode expert" = "Begode expert";
 "Bienvenue" = "Welcome";
 "Bip envoyé" = "Beep sent";
 "Bips progressifs dans les écouteurs" = "Progressive beeps in your earphones";
@@ -183,6 +187,7 @@
 "Cellules de la batterie" = "Battery cells";
 "Certificat de bridage (PDF)" = "Speed-limit certificate (PDF)";
 "Ces informations apparaissent en en-tête des devis, factures et fiches diagnostic." = "This information appears in the header of quotes, invoices and diagnostic reports.";
+"Ces réglages modifient la boucle d'équilibre et de courant du moteur. Une valeur erronée peut faire osciller ou coucher la roue. À n'utiliser que sur une roue d'essai, posée, moteur libre — jamais avec quelqu'un dessus et jamais en roulant. L'échelle des valeurs n'est pas encore confirmée : avance par très petits pas et vérifie à chaque fois." = "These settings change the balance and motor-current loops. A wrong value can make the wheel oscillate or collapse. Use only on a test wheel, stood up, motor free — never with someone on it and never while riding. The value scale isn't confirmed yet: move in tiny steps and check each time.";
 "Ces réglages modifient le comportement du moteur. La vitesse maximale reste fixée par le bridage 25 km/h de l'appli." = "These settings change how the motor behaves. Max speed stays fixed by the app's 25 km/h limiter.";
 "Ces réglages modifient le comportement. La vitesse maximale reste fixée par le bridage 25 km/h." = "These settings change behaviour. Max speed stays fixed by the 25 km/h limiter.";
 "Ces réglages vont être remplacés" = "These settings will be replaced";
@@ -230,7 +235,10 @@
 "Commence par ça : si la P6 bipe, toute la trame est bonne et le reste suivra." = "Start here: if the P6 beeps, the whole frame is correct and the rest will follow.";
 "Comparer au modèle" = "Compare to model";
 "Comparer aux roues du même modèle" = "Compare with wheels of the same model";
+"Compensation d'accélération (ac)" = "Acceleration compensation (ac)";
 "Compensation d'angle : %lld" = "Angle compensation: %lld";
+"Compensation de virage (tc)" = "Turn compensation (tc)";
+"Compensation dynamique (hc)" = "Dynamic compensation (hc)";
 "Compteur" = "Odometer";
 "Conditions idéales pour rouler" = "Ideal riding conditions";
 "Conduite" = "Riding";
@@ -249,6 +257,7 @@
 "Connecte une Nosfet pour accéder à ses réglages." = "Connect a Nosfet to access its settings.";
 "Connecte une Nosfet." = "Connect a Nosfet.";
 "Connecte une roue Begode, Gotway ou Extreme Bull." = "Connect a Begode, Gotway or Extreme Bull wheel.";
+"Connecte une roue Begode." = "Connect a Begode wheel.";
 "Connecte une roue Kingsong." = "Connect a Kingsong wheel.";
 "Connecte une roue Leaperkim ou Nosfet récente pour accéder à ses réglages." = "Connect a recent Leaperkim or Nosfet wheel to access its settings.";
 "Connecte une roue Leaperkim ou Nosfet récente." = "Connect a recent Leaperkim or Nosfet wheel.";
@@ -275,6 +284,10 @@
 "Courant de charge" = "Charge current";
 "Courant de phase max" = "Max phase current";
 "Courant moteur" = "Motor current";
+"Courant moteur — gain DI (di)" = "Motor current — DI gain (di)";
+"Courant moteur — gain DP (dp)" = "Motor current — DP gain (dp)";
+"Courant moteur — gain I (ci)" = "Motor current — I gain (ci)";
+"Courant moteur — gain P (cp)" = "Motor current — P gain (cp)";
 "Coût moyen" = "Average cost";
 "Création de la carte postale…" = "Creating the postcard…";
 "Création de la vidéo…" = "Creating the video…";
@@ -397,6 +410,7 @@
 "Fichier illisible ou trop petit." = "File unreadable or too small.";
 "Figer les 60 dernières secondes" = "Freeze the last 60 seconds";
 "Filme ta sortie avec l'appareil photo de l'iPhone (sur le torse ou le guidon). L'appli retrouve les meilleurs moments (pointes de vitesse, accélérations, effort) grâce à l'heure de la vidéo, garde jusqu'à 10 passages de 6 s et incruste la vitesse, le PWM et la batterie." = "Film your ride with the iPhone camera (on your chest or handlebar). The app finds the best moments (top speed, accelerations, effort) using the video's time, keeps up to 10 clips of 6 s and overlays speed, PWM and battery.";
+"Filtre de compensation (hf)" = "Compensation filter (hf)";
 "Fin" = "End";
 "Finalisation…" = "Finishing…";
 "Firmware" = "Firmware";
@@ -436,6 +450,7 @@
 "Itinéraire à pied" = "Walking directions";
 "Itinéraire éclairé" = "Lit route";
 "Itinéraire éclairé (nuit)" = "Lit route (night)";
+"J'ai compris, afficher les réglages" = "I understand, show the settings";
 "Je ne viens plus" = "I'm not coming anymore";
 "Je vais bien" = "I'm OK";
 "Je viens !" = "I'm coming!";
@@ -497,6 +512,7 @@
 "Lignes" = "Lines";
 "Limite" = "Limit";
 "Limite actuelle" = "Current limit";
+"Limite de PWM (WP)" = "PWM limit (WP)";
 "Limite de courant : %lld" = "Current limit: %lld";
 "Limite envoyée à la roue quand le casque la débride. Sans casque, la roue reste à 25 km/h." = "Limit sent to the wheel when the helmet unlocks it. Without the helmet, the wheel stays at 25 km/h.";
 "Limite lue sur la roue : 25 km/h" = "Limit read from the wheel: 25 km/h";
@@ -817,6 +833,7 @@
 "Réglages d'origine (Kingsong)" = "Factory settings (Kingsong)";
 "Réglages d'origine (Leaperkim / Nosfet)" = "Factory settings (Leaperkim / Nosfet)";
 "Réglages d'origine de la roue" = "Factory wheel settings";
+"Réglages dangereux" = "Dangerous settings";
 "Réglages de conduite et de la roue" = "Riding and wheel settings";
 "Réglages de la Nosfet" = "Nosfet settings";
 "Réglages de la roue" = "Wheel settings";
@@ -1036,6 +1053,9 @@
 "Égaliseur envoyé" = "Equalizer sent";
 "Énergie par km (à vitesse égale)" = "Energy per km (at equal speed)";
 "Équilibre" = "Balance";
+"Équilibre — gain D (hd)" = "Balance — D gain (hd)";
+"Équilibre — gain I (hi)" = "Balance — I gain (hi)";
+"Équilibre — gain P (hp)" = "Balance — P gain (hp)";
 "Étapes" = "Steps";
 "État" = "Status";
 "État au départ (rayures, pneu…)" = "Condition at departure (scratches, tire…)";

@@ -45,11 +45,13 @@
 "Allume ta roue, on s'occupe du reste" = "Zet je wiel aan, wij doen de rest";
 "Allumé" = "Aan";
 "Ambiance" = "Sfeer";
+"Ampérage de freinage (BA)" = "Remstroom (BA)";
 "Améliorations et corrections" = "Verbeteringen en correcties";
 "Analyse automatique des 5 secondes avant et 10 secondes après l'incident. C'est une aide au diagnostic, pas une expertise." = "Automatische analyse van de 5 seconden voor en 10 seconden na het incident. Het is een hulpmiddel bij de diagnose, geen expertise.";
 "Analyse de tes trajets…" = "Je ritten worden geanalyseerd…";
 "Ancienne commande texte" = "Oude tekstopdracht";
 "Angle actuel" = "Huidige hoek";
+"Angle de rotation custom (rs)" = "Aangepaste rotatiehoek (rs)";
 "Angle des pédales" = "Pedaalhoek";
 "Annoncer les zones" = "Zones aankondigen";
 "Annonces dans les écouteurs" = "Meldingen in je oortjes";
@@ -124,6 +126,8 @@
 "Batterie réelle" = "Echte batterij";
 "Batterie réelle et vitesse économe" = "Echte batterij en zuinige snelheid";
 "Batterie sous 50 % : charge la roue avant la mise à jour." = "Batterij onder 50 %: laad het wiel op vóór de update.";
+"Begode : mode expert PID (danger)" = "Begode: PID-expertmodus (gevaar)";
+"Begode expert" = "Begode expert";
 "Bienvenue" = "Welkom";
 "Bip envoyé" = "Piep verzonden";
 "Bips progressifs dans les écouteurs" = "Oplopende piepjes in je oortjes";
@@ -183,6 +187,7 @@
 "Cellules de la batterie" = "Batterijcellen";
 "Certificat de bridage (PDF)" = "Begrenzingscertificaat (pdf)";
 "Ces informations apparaissent en en-tête des devis, factures et fiches diagnostic." = "Deze gegevens verschijnen bovenaan offertes, facturen en diagnosefiches.";
+"Ces réglages modifient la boucle d'équilibre et de courant du moteur. Une valeur erronée peut faire osciller ou coucher la roue. À n'utiliser que sur une roue d'essai, posée, moteur libre — jamais avec quelqu'un dessus et jamais en roulant. L'échelle des valeurs n'est pas encore confirmée : avance par très petits pas et vérifie à chaque fois." = "Deze instellingen wijzigen de balans- en motorstroomregeling. Een foute waarde kan het wiel laten oscilleren of neerleggen. Alleen op een testwiel gebruiken, opgebokt, motor vrij — nooit met iemand erop en nooit tijdens het rijden. De schaal van de waarden is nog niet bevestigd: ga in heel kleine stappen en controleer telkens.";
 "Ces réglages modifient le comportement du moteur. La vitesse maximale reste fixée par le bridage 25 km/h de l'appli." = "Deze instellingen wijzigen het gedrag van de motor. De maximumsnelheid blijft vastgelegd door de 25 km/u-begrenzing van de app.";
 "Ces réglages modifient le comportement. La vitesse maximale reste fixée par le bridage 25 km/h." = "Deze instellingen wijzigen het gedrag. De maximumsnelheid blijft vastgelegd door de 25 km/u-begrenzing.";
 "Ces réglages vont être remplacés" = "Deze instellingen worden vervangen";
@@ -230,7 +235,10 @@
 "Commence par ça : si la P6 bipe, toute la trame est bonne et le reste suivra." = "Begin hiermee: als de P6 piept, klopt het hele frame en volgt de rest.";
 "Comparer au modèle" = "Vergelijken met model";
 "Comparer aux roues du même modèle" = "Vergelijken met wielen van hetzelfde model";
+"Compensation d'accélération (ac)" = "Acceleratiecompensatie (ac)";
 "Compensation d'angle : %lld" = "Hoekcompensatie: %lld";
+"Compensation de virage (tc)" = "Bochtcompensatie (tc)";
+"Compensation dynamique (hc)" = "Dynamische compensatie (hc)";
 "Compteur" = "Kilometerteller";
 "Conditions idéales pour rouler" = "Ideale omstandigheden om te rijden";
 "Conduite" = "Rijden";
@@ -249,6 +257,7 @@
 "Connecte une Nosfet pour accéder à ses réglages." = "Verbind een Nosfet om de instellingen te openen.";
 "Connecte une Nosfet." = "Verbind een Nosfet.";
 "Connecte une roue Begode, Gotway ou Extreme Bull." = "Verbind een Begode-, Gotway- of Extreme Bull-wiel.";
+"Connecte une roue Begode." = "Verbind een Begode-wiel.";
 "Connecte une roue Kingsong." = "Verbind een Kingsong-wiel.";
 "Connecte une roue Leaperkim ou Nosfet récente pour accéder à ses réglages." = "Verbind een recent Leaperkim- of Nosfet-wiel om de instellingen te openen.";
 "Connecte une roue Leaperkim ou Nosfet récente." = "Verbind een recent Leaperkim- of Nosfet-wiel.";
@@ -275,6 +284,10 @@
 "Courant de charge" = "Laadstroom";
 "Courant de phase max" = "Max. fasestroom";
 "Courant moteur" = "Motorstroom";
+"Courant moteur — gain DI (di)" = "Motorstroom — DI-gain (di)";
+"Courant moteur — gain DP (dp)" = "Motorstroom — DP-gain (dp)";
+"Courant moteur — gain I (ci)" = "Motorstroom — I-gain (ci)";
+"Courant moteur — gain P (cp)" = "Motorstroom — P-gain (cp)";
 "Coût moyen" = "Gemiddelde kosten";
 "Création de la carte postale…" = "Postkaart wordt gemaakt…";
 "Création de la vidéo…" = "Video wordt gemaakt…";
@@ -397,6 +410,7 @@
 "Fichier illisible ou trop petit." = "Bestand onleesbaar of te klein.";
 "Figer les 60 dernières secondes" = "Laatste 60 seconden vastleggen";
 "Filme ta sortie avec l'appareil photo de l'iPhone (sur le torse ou le guidon). L'appli retrouve les meilleurs moments (pointes de vitesse, accélérations, effort) grâce à l'heure de la vidéo, garde jusqu'à 10 passages de 6 s et incruste la vitesse, le PWM et la batterie." = "Film je rit met de camera van de iPhone (op de borst of het stuur). De app vindt de beste momenten (topsnelheid, versnellingen, inspanning) via het tijdstip van de video, houdt tot 10 fragmenten van 6 s en toont snelheid, PWM en batterij in beeld.";
+"Filtre de compensation (hf)" = "Compensatiefilter (hf)";
 "Fin" = "Einde";
 "Finalisation…" = "Afronden…";
 "Firmware" = "Firmware";
@@ -436,6 +450,7 @@
 "Itinéraire à pied" = "Wandelroute";
 "Itinéraire éclairé" = "Verlichte route";
 "Itinéraire éclairé (nuit)" = "Verlichte route ('s nachts)";
+"J'ai compris, afficher les réglages" = "Ik begrijp het, toon de instellingen";
 "Je ne viens plus" = "Ik kom niet meer";
 "Je vais bien" = "Alles in orde";
 "Je viens !" = "Ik kom!";
@@ -497,6 +512,7 @@
 "Lignes" = "Regels";
 "Limite" = "Limiet";
 "Limite actuelle" = "Huidige limiet";
+"Limite de PWM (WP)" = "PWM-limiet (WP)";
 "Limite de courant : %lld" = "Stroomlimiet: %lld";
 "Limite envoyée à la roue quand le casque la débride. Sans casque, la roue reste à 25 km/h." = "Limiet die naar het wiel wordt gestuurd als de helm het ontgrendelt. Zonder helm blijft het wiel op 25 km/u.";
 "Limite lue sur la roue : 25 km/h" = "Limiet gelezen op het wiel: 25 km/u";
@@ -817,6 +833,7 @@
 "Réglages d'origine (Kingsong)" = "Originele instellingen (Kingsong)";
 "Réglages d'origine (Leaperkim / Nosfet)" = "Originele instellingen (Leaperkim / Nosfet)";
 "Réglages d'origine de la roue" = "Originele instellingen van het wiel";
+"Réglages dangereux" = "Gevaarlijke instellingen";
 "Réglages de conduite et de la roue" = "Rij- en wielinstellingen";
 "Réglages de la Nosfet" = "Instellingen van de Nosfet";
 "Réglages de la roue" = "Wielinstellingen";
@@ -1036,6 +1053,9 @@
 "Égaliseur envoyé" = "Equalizer verzonden";
 "Énergie par km (à vitesse égale)" = "Energie per km (bij gelijke snelheid)";
 "Équilibre" = "Balans";
+"Équilibre — gain D (hd)" = "Balans — D-gain (hd)";
+"Équilibre — gain I (hi)" = "Balans — I-gain (hi)";
+"Équilibre — gain P (hp)" = "Balans — P-gain (hp)";
 "Étapes" = "Stappen";
 "État" = "Status";
 "État au départ (rayures, pneu…)" = "Staat bij vertrek (krassen, band…)";

@@ -1056,3 +1056,23 @@ Bleu envoyé	Blauw verzonden	Blue sent
 Blanc envoyé	Wit verzonden	White sent
 Effets lumineux (à vérifier)	Lichteffecten (te controleren)	Light effects (to verify)
 Couleurs RGB et égaliseur décodés de DarknessBot ; le format exact reste à confirmer sur une roue.	RGB-kleuren en equalizer gedecodeerd uit DarknessBot; het exacte formaat moet op een wiel worden bevestigd.	RGB colors and equalizer decoded from DarknessBot; the exact format still needs confirming on a wheel.
+Begode : mode expert PID (danger)	Begode: PID-expertmodus (gevaar)	Begode: PID expert mode (danger)
+Begode expert	Begode expert	Begode expert
+Connecte une roue Begode.	Verbind een Begode-wiel.	Connect a Begode wheel.
+Réglages dangereux	Gevaarlijke instellingen	Dangerous settings
+Ces réglages modifient la boucle d'équilibre et de courant du moteur. Une valeur erronée peut faire osciller ou coucher la roue. À n'utiliser que sur une roue d'essai, posée, moteur libre — jamais avec quelqu'un dessus et jamais en roulant. L'échelle des valeurs n'est pas encore confirmée : avance par très petits pas et vérifie à chaque fois.	Deze instellingen wijzigen de balans- en motorstroomregeling. Een foute waarde kan het wiel laten oscilleren of neerleggen. Alleen op een testwiel gebruiken, opgebokt, motor vrij — nooit met iemand erop en nooit tijdens het rijden. De schaal van de waarden is nog niet bevestigd: ga in heel kleine stappen en controleer telkens.	These settings change the balance and motor-current loops. A wrong value can make the wheel oscillate or collapse. Use only on a test wheel, stood up, motor free — never with someone on it and never while riding. The value scale isn't confirmed yet: move in tiny steps and check each time.
+J'ai compris, afficher les réglages	Ik begrijp het, toon de instellingen	I understand, show the settings
+Équilibre — gain P (hp)	Balans — P-gain (hp)	Balance — P gain (hp)
+Équilibre — gain I (hi)	Balans — I-gain (hi)	Balance — I gain (hi)
+Équilibre — gain D (hd)	Balans — D-gain (hd)	Balance — D gain (hd)
+Courant moteur — gain P (cp)	Motorstroom — P-gain (cp)	Motor current — P gain (cp)
+Courant moteur — gain I (ci)	Motorstroom — I-gain (ci)	Motor current — I gain (ci)
+Courant moteur — gain DP (dp)	Motorstroom — DP-gain (dp)	Motor current — DP gain (dp)
+Courant moteur — gain DI (di)	Motorstroom — DI-gain (di)	Motor current — DI gain (di)
+Compensation dynamique (hc)	Dynamische compensatie (hc)	Dynamic compensation (hc)
+Filtre de compensation (hf)	Compensatiefilter (hf)	Compensation filter (hf)
+Compensation d'accélération (ac)	Acceleratiecompensatie (ac)	Acceleration compensation (ac)
+Compensation de virage (tc)	Bochtcompensatie (tc)	Turn compensation (tc)
+Angle de rotation custom (rs)	Aangepaste rotatiehoek (rs)	Custom rotation angle (rs)
+Ampérage de freinage (BA)	Remstroom (BA)	Braking amperage (BA)
+Limite de PWM (WP)	PWM-limiet (WP)	PWM limit (WP)

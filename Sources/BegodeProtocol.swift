@@ -166,4 +166,33 @@ final class BegodeProtocol: WheelProtocol {
     func begodeRunModeSwitch() -> [WheelCommand] { seq([0x2B, 0x2D]) }                    // '+' '-'
     func begodeCalibrate() -> [WheelCommand] { seq([0x63, 0x79]) }                        // 'c' 'y'
     func begodeUnits(miles: Bool) -> [WheelCommand] { seq([miles ? 0x6D : 0x67]) }        // 'm' / 'g'
+
+    // MARK: - Mode EXPERT (décodé de DarknessBot) — réglage fin PID. DANGEREUX.
+    // Code à deux lettres + valeur en chiffres ASCII, comme les commandes 'W_' officielles.
+    // L'échelle exacte des valeurs reste à confirmer sur une roue d'essai.
+
+    /// Envoie un code expert à deux lettres suivi de la valeur en chiffres (ex. "hp" + "42").
+    func begodeExpert(_ code: String, _ value: Int) -> [WheelCommand] {
+        var bytes = Array(code.utf8)
+        bytes += Array(String(max(0, value)).utf8)
+        return seq(bytes)
+    }
+
+    /// Codes du mode expert Begode (confirmés : WB=volume, WM=ambiance, cy=calibrage concordent avec l'officiel).
+    static let expertCodes: [(code: String, label: String, range: ClosedRange<Int>)] = [
+        ("hp", "Équilibre — gain P (hp)", 0...99),
+        ("hi", "Équilibre — gain I (hi)", 0...99),
+        ("hd", "Équilibre — gain D (hd)", 0...99),
+        ("cp", "Courant moteur — gain P (cp)", 0...99),
+        ("ci", "Courant moteur — gain I (ci)", 0...99),
+        ("dp", "Courant moteur — gain DP (dp)", 0...99),
+        ("di", "Courant moteur — gain DI (di)", 0...99),
+        ("hc", "Compensation dynamique (hc)", 0...99),
+        ("hf", "Filtre de compensation (hf)", 0...99),
+        ("ac", "Compensation d'accélération (ac)", 0...99),
+        ("tc", "Compensation de virage (tc)", 0...99),
+        ("rs", "Angle de rotation custom (rs)", 0...99),
+        ("BA", "Ampérage de freinage (BA)", 0...99),
+        ("WP", "Limite de PWM (WP)", 30...100),
+    ]
 }
