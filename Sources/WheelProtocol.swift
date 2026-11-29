@@ -42,7 +42,14 @@ struct WheelData: Equatable {
     var hasPitch = false
     /// Courant batterie disponible (InMotion) : permet de calculer la puissance réelle.
     var hasBatteryCurrent = false
-    var power: Double? { hasBatteryCurrent ? voltage * phaseCurrent : nil }
+    /// Courant batterie mesuré séparément (Leaperkim / Nosfet récentes, octets 38-39), A.
+    var batteryCurrent: Double?
+    var power: Double? {
+        if let b = batteryCurrent { return voltage * b }
+        return hasBatteryCurrent ? voltage * phaseCurrent : nil
+    }
+    /// Niveau de charge calculé par le BMS de la roue (Nosfet / Leaperkim récentes), %.
+    var bmsSOC: Double?
     var batteryPercent: Double = 0
     var chargeMode: Int = 0
     var pedalsMode: Int = 0

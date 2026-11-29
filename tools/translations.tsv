@@ -768,3 +768,55 @@ Dernier message	Laatste bericht	Last message
 Quand l'appli voit que tu te rapproches de la maison (au moins 400 m en 3 minutes, à plus d'1 km), elle envoie l'heure d'arrivée à ton proche par l'appli gratuite ntfy, puis une mise à jour en cas de retard de plus de 5 min, et « bien arrivé » à la fin. Ton proche s'abonne au sujet dans ntfy.	Als de app ziet dat je dichter bij huis komt (minstens 400 m in 3 minuten, op meer dan 1 km), stuurt ze je aankomsttijd naar je naaste via de gratis app ntfy, daarna een update bij meer dan 5 min vertraging, en « goed aangekomen » op het einde. Je naaste abonneert zich op het onderwerp in ntfy.	When the app sees you getting closer to home (at least 400 m in 3 minutes, more than 1 km away), it sends your arrival time to your loved one via the free ntfy app, then an update if you're more than 5 min late, and « arrived safely » at the end. Your loved one subscribes to the topic in ntfy.
 Phare automatique en tunnel	Automatische koplamp in tunnels	Automatic headlight in tunnels
 Tunnel : en journée, si le GPS décroche d'un coup en roulant, le phare s'allume, puis s'éteint 5 s après la sortie. Groupe : pendant une sortie de groupe en direct, celui de devant entend « Karim est à 400 m derrière, ralentis » et celui qui décroche entend la direction prise par le groupe.	Tunnel: overdag gaat de koplamp aan als de gps plots wegvalt tijdens het rijden, en 5 s na de uitgang weer uit. Groep: tijdens een live groepsrit hoort de voorste « Karim is 400 m achter, vertraag » en hoort wie achterop raakt welke richting de groep uitgaat.	Tunnel: in daytime, if the GPS suddenly drops while riding, the headlight turns on, then off 5 s after the exit. Group: during a live group ride, the rider in front hears « Karim is 400 m behind, slow down » and whoever falls behind hears which direction the group took.
+Réglages de la Nosfet	Instellingen van de Nosfet	Nosfet settings
+Nosfet : réglages avancés	Nosfet: geavanceerde instellingen	Nosfet: advanced settings
+Réglages Nosfet	Nosfet-instellingen	Nosfet settings
+Nosfet avancé	Nosfet geavanceerd	Nosfet advanced
+Connecte une Nosfet pour accéder à ses réglages.	Verbind een Nosfet om de instellingen te openen.	Connect a Nosfet to access its settings.
+Lecture des réglages de la roue…	Instellingen van het wiel lezen…	Reading the wheel's settings…
+Lecture des réglages…	Instellingen lezen…	Reading settings…
+Connecte une Nosfet.	Verbind een Nosfet.	Connect a Nosfet.
+Relire	Opnieuw lezen	Read again
+Mode des pédales	Pedaalmodus	Pedal mode
+Souple	Zacht	Soft
+Moyen	Gemiddeld	Medium
+Ferme	Stevig	Firm
+Fermeté fine	Fijne stevigheid	Fine firmness
+Inclinaison des pédales	Pedaalhelling	Pedal tilt
+Conduite	Rijden	Riding
+L'inclinaison règle l'angle de repos des pédales (négatif = nez vers le bas).	De helling regelt de rusthoek van de pedalen (negatief = neus omlaag).	Tilt sets the pedals' resting angle (negative = nose down).
+Luminosité de l'écran	Helderheid van het scherm	Screen brightness
+Volume de la roue	Volume van het wiel	Wheel volume
+Protection chute latérale	Bescherming bij zijwaartse val	Side-fall protection
+Mode transport (coupe le moteur à l'arrêt)	Transportmodus (motor uit bij stilstand)	Transport mode (motor off when stopped)
+Mode basse vitesse	Lagesnelheidsmodus	Low-speed mode
+Roue	Wiel	Wheel
+Protection chute latérale : angle au-delà duquel le moteur se coupe quand la roue tombe sur le côté.	Bescherming bij zijwaartse val: hoek waarboven de motor uitvalt wanneer het wiel op zijn zij valt.	Side-fall protection: angle beyond which the motor cuts out when the wheel falls on its side.
+Calibrer le niveau (gyroscope)	Waterpas kalibreren (gyroscoop)	Calibrate level (gyroscope)
+Mettre la roue à l'heure	Klok van het wiel instellen	Set the wheel's clock
+Remettre le trajet à zéro	Rit op nul zetten	Reset trip
+Outils	Hulpmiddelen	Tools
+Remettre le compteur de trajet de la roue à zéro ?	Ritteller van het wiel op nul zetten?	Reset the wheel's trip counter?
+Remettre à zéro	Op nul zetten	Reset
+Mesures de la roue	Metingen van het wiel	Wheel measurements
+Courant batterie	Batterijstroom	Battery current
+Puissance réelle	Werkelijk vermogen	Real power
+Charge (BMS de la roue)	Lading (BMS van het wiel)	Charge (wheel BMS)
+Courant moteur	Motorstroom	Motor current
+Angle actuel	Huidige hoek	Current angle
+Calibrage terminé ✓	Kalibratie voltooid ✓	Calibration complete ✓
+Calibrage en cours… garde la roue immobile.	Kalibratie bezig… houd het wiel stil.	Calibrating… keep the wheel still.
+Pose la roue à l'arrêt, pédales bien à l'horizontale (contre un mur ou sur un support), puis lance le calibrage.	Zet het wiel stil met de pedalen mooi horizontaal (tegen een muur of op een steun) en start dan de kalibratie.	Stand the wheel still with the pedals level (against a wall or on a stand), then start calibration.
+Lancer le calibrage	Kalibratie starten	Start calibration
+Calibrage du niveau	Waterpaskalibratie	Level calibration
+Alerte de vitesse	Snelheidsalarm	Speed alert
+Alerte PWM	PWM-alarm	PWM alert
+Alerte surtension	Overspanningsalarm	Overvoltage alert
+Alertes	Alarmen	Alerts
+Assistance à l'accélération	Acceleratiehulp	Acceleration assist
+Intensité du sprint	Sprintintensiteit	Sprint intensity
+Correction de tension	Spanningscorrectie	Voltage correction
+Moteur	Motor	Motor
+La vitesse maximale n'est pas réglable ici : elle reste fixée par le bridage 25 km/h de l'appli.	De maximumsnelheid is hier niet instelbaar: ze blijft vastgelegd door de 25 km/u-begrenzing van de app.	Max speed can't be set here: it stays fixed by the app's 25 km/h limiter.
+Appliquer %lld modification(s)	%lld wijziging(en) toepassen	Apply %lld change(s)
+Annuler	Annuleren	Cancel

@@ -489,6 +489,34 @@ final class BLEManager: NSObject, ObservableObject {
 
     var supportsLock: Bool { proto?.supportsLock ?? false }
 
+    // MARK: Nosfet (protocole de l'appli officielle Nosfet 2.0)
+
+    var isNosfet: Bool { (connectedName ?? "").uppercased().hasPrefix("NF") && proto is VeteranDecoder }
+    var nosfetConfig: [Int]? { (proto as? VeteranDecoder)?.config }
+
+    /// Demande à la roue d'envoyer ses réglages (page 8).
+    func nosfetRequestConfig() {
+        guard isNosfet, state == .connected else { return }
+        send([WheelCommand(VeteranDecoder.ldAp(command: 0, category: 2))])
+    }
+
+    /// Écrit des réglages (index → valeur brute). Les index absents ne sont pas modifiés.
+    func nosfetWrite(_ values: [Int: Int]) {
+        guard isNosfet, state == .connected, !values.isEmpty else { return }
+        send([WheelCommand(VeteranDecoder.ldAp(command: 16, category: 2, values: values), delayAfter: 0.3)])
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) { self.nosfetRequestConfig() }
+    }
+
+    /// Met la roue à l'heure (sert à dater son journal d'événements).
+    func nosfetSetTime() {
+        guard isNosfet, state == .connected else { return }
+        let c = Calendar.current.dateComponents([.year, .month, .day, .hour, .minute, .second], from: Date())
+        let tz = TimeZone.current.secondsFromGMT() / 3600
+        let v: [Int: Int] = [0: (c.year ?? 2026) % 100, 1: c.month ?? 1, 2: c.day ?? 1, 3: c.hour ?? 0,
+                             4: c.minute ?? 0, 5: c.second ?? 0, 6: tz]
+        send([WheelCommand(VeteranDecoder.ldAp(command: 128, category: 5, values: v))])
+    }
+
     /// Verrouille / déverrouille la roue. Refusé si la roue roule (sécurité).
     @discardableResult
     func setLock(_ on: Bool) -> Bool {
@@ -578,7 +606,11 @@ final class BLEManager: NSObject, ObservableObject {
         }
         consecutiveRejects = 0
         autoCorrectCells(d)
-        d.batteryPercent = BatterySmoother.shared.smooth(d, wheelID: currentWheelID)
+        if isNosfet, let soc = d.bmsSOC {
+            d.batteryPercent = soc                 // % du BMS de la roue : déjà stable et exact
+        } else {
+            d.batteryPercent = BatterySmoother.shared.smooth(d, wheelID: currentWheelID)
+        }
         enforcePermanentLimit(d)
         lastAccepted = d
         lastAcceptedDate = Date()
@@ -939,6 +971,7 @@ extension BLEManager: CBCentralManagerDelegate {
         state = .connected
         connectedName = peripheral.name ?? knownWheels[peripheral.identifier.uuidString] ?? connectedName
         ProximityLock.shared.wheelConnected(self)
+        DispatchQueue.main.asyncAfter(deadline: .now() + 5) { [weak self] in self?.nosfetSetTime() }
         prepareForNewConnection()
         if !Prefs.workshopMode {
             rememberWheel(peripheral)

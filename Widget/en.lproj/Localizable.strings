@@ -27,8 +27,11 @@
 "Alarmes de sécurité" = "Safety alarms";
 "Alarmes du téléphone (son + vibration)" = "Phone alarms (sound + vibration)";
 "Alerte PWM" = "PWM alert";
+"Alerte de vitesse" = "Speed alert";
 "Alerte météo au départ" = "Weather alert when leaving";
 "Alerte panique" = "Panic alert";
+"Alerte surtension" = "Overvoltage alert";
+"Alertes" = "Alerts";
 "Alertes charge et température" = "Charge and temperature alerts";
 "Alertes instantanées (ntfy)" = "Instant alerts (ntfy)";
 "Allume ou éteint le phare de ta gyroroue." = "Turns your wheel's headlight on or off.";
@@ -39,6 +42,7 @@
 "Analyse automatique des 5 secondes avant et 10 secondes après l'incident. C'est une aide au diagnostic, pas une expertise." = "Automatic analysis of the 5 seconds before and 10 seconds after the incident. It is a diagnostic aid, not an expert report.";
 "Analyse de tes trajets…" = "Analysing your rides…";
 "Ancienne commande texte" = "Old text command";
+"Angle actuel" = "Current angle";
 "Annoncer les zones" = "Announce zones";
 "Annonces dans les écouteurs" = "Announcements in your earphones";
 "Annonces vocales" = "Voice announcements";
@@ -47,6 +51,7 @@
 "Année" = "Year";
 "Appeler" = "Call";
 "Appliquer" = "Apply";
+"Appliquer %lld modification(s)" = "Apply %lld change(s)";
 "Appliquer la vitesse max" = "Apply max speed";
 "Appuyer pour parler" = "Push to talk";
 "Après 4 s de pavés, la roue passe en pédales souples ; après 15 s de route lisse, elle revient au réglage choisi. Une annonce vocale prévient à chaque changement. Teste d'abord à faible vitesse : certaines roues réagissent fort au changement de pédales." = "After 4 s of cobbles, the wheel switches to soft pedals; after 15 s of smooth road, it returns to the chosen setting. A voice announcement warns at each change. Test at low speed first: some wheels react strongly to a pedal change.";
@@ -56,6 +61,7 @@
 "Arrêter" = "Stop";
 "Arrêter l'alerte" = "Stop the alert";
 "Arrêts où tu perds le plus de temps" = "Stops where you lose the most time";
+"Assistance à l'accélération" = "Acceleration assist";
 "Associer un client" = "Pair a customer";
 "Astuce : note l'heure de début de ta vidéo GoPro pour caler le passage. L'heure de chaque instant du trajet s'affiche ci-dessus." = "Tip: note the start time of your GoPro video to line up the section. The time of each moment of the ride is shown above.";
 "Atelier" = "Workshop";
@@ -109,8 +115,12 @@
 "Calibrage" = "Calibration";
 "Calibrage GPS" = "GPS calibration";
 "Calibrage GPS de la vitesse (25 km/h réels)" = "GPS speed calibration (true 25 km/h)";
+"Calibrage du niveau" = "Level calibration";
+"Calibrage en cours… garde la roue immobile." = "Calibrating… keep the wheel still.";
 "Calibrage en cours… roule 3 à 5 min" = "Calibrating… ride 3 to 5 min";
+"Calibrage terminé ✓" = "Calibration complete ✓";
 "Calibrer (je roule seul, sans sac)" = "Calibrate (riding alone, no bag)";
+"Calibrer le niveau (gyroscope)" = "Calibrate level (gyroscope)";
 "Capacité apprise du pack" = "Learned pack capacity";
 "Capacité batterie" = "Battery capacity";
 "Carnet de santé pour la revente (PDF)" = "Health report for resale (PDF)";
@@ -135,6 +145,7 @@
 "Changer de lien" = "Change link";
 "Changer la photo" = "Change the photo";
 "Chaque participant entre le même code (ex. ride-bruxelles-0612). La position, la vitesse et la batterie sont partagées toutes les 10 s via le service gratuit ntfy.sh, tant que la sortie est active. Choisis un code difficile à deviner." = "Every participant enters the same code (e.g. ride-brussels-0612). Location, speed and battery are shared every 10 s through the free ntfy.sh service while the ride is active. Pick a code that's hard to guess.";
+"Charge (BMS de la roue)" = "Charge (wheel BMS)";
 "Charge en plus estimée" = "Estimated extra load";
 "Charge et coût" = "Charging and cost";
 "Charge lourde : alarmes de marge avancées de 5 points" = "Heavy load: margin alarms 5 points earlier";
@@ -168,6 +179,7 @@
 "Comparer aux roues du même modèle" = "Compare with wheels of the same model";
 "Compteur" = "Odometer";
 "Conditions idéales pour rouler" = "Ideal riding conditions";
+"Conduite" = "Riding";
 "Confirmer" = "Confirm";
 "Connecte d'abord tes roues une fois pour pouvoir les déclarer." = "Connect your wheels once first to be able to report them.";
 "Connecte la roue de prêt pour démarrer ou clôturer un prêt." = "Connect the loan wheel to start or close a loan.";
@@ -177,6 +189,8 @@
 "Connecte la roue pour voir son entretien." = "Connect the wheel to see its maintenance.";
 "Connecte ta roue pour comparer avec ta batterie actuelle." = "Connect your wheel to compare with your current battery.";
 "Connecte ta roue pour joindre son diagnostic automatiquement" = "Connect your wheel to attach its diagnostics automatically";
+"Connecte une Nosfet pour accéder à ses réglages." = "Connect a Nosfet to access its settings.";
+"Connecte une Nosfet." = "Connect a Nosfet.";
 "Connecte une roue pour la voir ici." = "Connect a wheel to see it here.";
 "Connectée" = "Connected";
 "Connexion" = "Connection";
@@ -187,9 +201,12 @@
 "Coordonnées" = "Contact details";
 "Coordonnées de l'atelier" = "Workshop details";
 "Copier le sujet ntfy" = "Copy ntfy topic";
+"Correction de tension" = "Voltage correction";
 "Couper l'intercom" = "Turn off intercom";
 "Couper la sirène" = "Stop the siren";
+"Courant batterie" = "Battery current";
 "Courant de phase max" = "Max phase current";
+"Courant moteur" = "Motor current";
 "Coût moyen" = "Average cost";
 "Création de la carte postale…" = "Creating the postcard…";
 "Création de la vidéo…" = "Creating the video…";
@@ -287,7 +304,9 @@
 "Fais scanner ce QR code avec LynxDash sur un autre iPhone. Il contient les alarmes, annonces, klaxon, son moteur et profils, jamais le bridage, le code atelier, ton contact d'urgence ni ton club." = "Have this QR code scanned with LynxDash on another iPhone. It contains alarms, announcements, horn, engine sound and profiles, never the speed limit, the workshop code, your emergency contact or your club.";
 "Fait" = "Done";
 "Fait klaxonner ta gyroroue." = "Makes your wheel honk.";
+"Ferme" = "Firm";
 "Fermer" = "Close";
+"Fermeté fine" = "Fine firmness";
 "Feux et itinéraires" = "Lights and routes";
 "Feux rouges et meilleur itinéraire" = "Traffic lights and best route";
 "Fiche diagnostic" = "Diagnostic report";
@@ -316,10 +335,12 @@
 "InMotion : seule la P6 est gérée. La P6 ne communique pas sa limite actuelle : règle ta « Limite normale » ci-dessous avant le premier bridage pour pouvoir débrider ensuite." = "InMotion: only the P6 is supported. The P6 doesn't report its current limit: set your « Normal limit » below before the first limiting so you can unlock afterwards.";
 "Incident" = "Incident";
 "Incidents" = "Incidents";
+"Inclinaison des pédales" = "Pedal tilt";
 "Inclure les profils de conduite" = "Include riding profiles";
 "Infos (horaires, consommation…)" = "Info (opening hours, food & drinks…)";
 "Installe-la ensuite comme d'habitude (Signulous, Sideloadly…). Tes réglages et trajets sont conservés." = "Then install it as usual (Signulous, Sideloadly…). Your settings and rides are kept.";
 "Installer l'appli ntfy" = "Install the ntfy app";
+"Intensité du sprint" = "Sprint intensity";
 "Intercom" = "Intercom";
 "Intercom de groupe" = "Group intercom";
 "Interventions" = "Repairs";
@@ -341,6 +362,7 @@
 "Klaxonner" = "Honk";
 "Km parcourus" = "Km ridden";
 "L'atelier verra : modèle et kilométrage de la roue, batterie, santé des cellules, erreurs enregistrées et débridages détectés. Jamais ta position ni tes trajets. Les données sont chiffrées : seul l'atelier peut les lire. Tu peux arrêter à tout moment dans Réglages." = "The workshop will see: the wheel's model and mileage, battery, cell health, logged errors and detected unlocks. Never your location or your rides. The data is encrypted: only the workshop can read it. You can stop at any time in Settings.";
+"L'inclinaison règle l'angle de repos des pédales (négatif = nez vers le bas)." = "Tilt sets the pedals' resting angle (negative = nose down).";
 "La boîte noire garde en permanence la dernière minute de télémétrie. Elle se fige toute seule en cas de chute détectée, de coupure Bluetooth en roulant, de PWM au-delà de 90 %, de surchauffe ou de chute de tension anormale." = "The black box always keeps the last minute of telemetry. It freezes automatically on a detected fall, a Bluetooth drop while riding, PWM above 90 %, overheating or an abnormal voltage drop.";
 "La marge de sécurité est la réserve de puissance restante (100 % − PWM). Sous le seuil, les bips s'accélèrent et montent dans les aigus à mesure que la marge fond. Sans PWM envoyé par la roue, elle est estimée avec la vitesse max à pleine charge. Les alarmes vitesse et PWM de la roue utilisent les mêmes bips." = "The safety margin is the remaining power reserve (100 % − PWM). Below the threshold, beeps speed up and rise in pitch as the margin shrinks. Without PWM from the wheel, it's estimated from the top speed at full charge. The speed and PWM alarms use the same beeps.";
 "La position est mémorisée chaque fois qu'une roue se déconnecte (GPS actif pendant le trajet)." = "The location is saved every time a wheel disconnects (GPS active during the ride).";
@@ -348,7 +370,9 @@
 "La roue doit rester connectée à l'iPhone pendant la charge. L'alerte température prévient aussi quand la température monte vite." = "The wheel must stay connected to the iPhone while charging. The temperature alert also warns when the temperature rises quickly.";
 "La roue est repérée quand elle est allumée sans être connectée à un téléphone (garée, en charge, en vente). Garde aussi l'AirTag : les deux se complètent." = "The wheel is spotted when it is powered on without being connected to a phone (parked, charging, for sale). Keep the AirTag too: they complement each other.";
 "La roue se verrouille seulement si elle est immobile depuis au moins 10 s et que tu es loin depuis 8 s. Elle se déverrouille quand le signal redevient fort ou quand tu te reconnectes. Jamais en roulant." = "The wheel only locks if it has been still for at least 10 s and you have been away for 8 s. It unlocks when the signal is strong again or when you reconnect. Never while riding.";
+"La vitesse maximale n'est pas réglable ici : elle reste fixée par le bridage 25 km/h de l'appli." = "Max speed can't be set here: it stays fixed by the app's 25 km/h limiter.";
 "Lancer" = "Start";
+"Lancer le calibrage" = "Start calibration";
 "Lancer un défi collectif pour ce mois" = "Start a group challenge for this month";
 "Le choix est enregistré pour cette roue et utilisé par le klaxon, la montre, Siri et le bouton guidon." = "The choice is saved for this wheel and used by the horn, the watch, Siri and the handlebar button.";
 "Le client scanne ce QR code avec l'appareil photo de son iPhone (ou ouvre le lien), puis accepte. Son appli envoie ensuite l'état de sa roue, chiffré : seul cet iPhone peut le lire." = "The customer scans this QR code with their iPhone camera (or opens the link), then accepts. Their app then sends the wheel's status, encrypted: only this iPhone can read it.";
@@ -364,6 +388,8 @@
 "Le total des kilomètres de tous les membres ce mois-ci." = "Total kilometers of all members this month.";
 "Le vrai pourcentage s'affiche après 20 s à l'arrêt, roue connectée." = "The true percentage appears after 20 s at rest with the wheel connected.";
 "Leaperkim/Nosfet, Begode et Kingsong sont reconnues automatiquement. Déconnecte d'abord toute autre appli, comme EUC World." = "Leaperkim/Nosfet, Begode and Kingsong are recognized automatically. First disconnect any other app, such as EUC World.";
+"Lecture des réglages de la roue…" = "Reading the wheel's settings…";
+"Lecture des réglages…" = "Reading settings…";
 "Les deux à la suite" = "Both in a row";
 "Les infos de la roue (batterie, firmware, erreurs) seront jointes" = "The wheel's info (battery, firmware, errors) will be attached";
 "Les itinéraires possibles sont comparés à l'éclairage public renseigné dans OpenStreetMap. Une rue non renseignée compte pour moitié. Garde ton phare allumé même sur un itinéraire éclairé." = "Possible routes are compared with the street lighting recorded in OpenStreetMap. A street without data counts for half. Keep your headlight on even on a lit route.";
@@ -382,6 +408,7 @@
 "Lire le journal d'erreurs de la roue" = "Read the wheel's error log";
 "Lisse" = "Smooth";
 "Live Activity (Dynamic Island + montre)" = "Live Activity (Dynamic Island + watch)";
+"Luminosité de l'écran" = "Screen brightness";
 "Lynx S : 36S (151,2 V). InMotion P6 : 56S (235,2 V). Corrigé automatiquement si la tension mesurée dépasse le pack choisi. Sur Begode, ce réglage sert aussi à calculer la tension. Le pourcentage est une estimation." = "Lynx S: 36S (151.2 V). InMotion P6: 56S (235.2 V). Corrected automatically if the measured voltage exceeds the chosen pack. On Begode, this setting is also used to calculate the voltage. The percentage is an estimate.";
 "Ma maison" = "My home";
 "Ma maison = ma position actuelle" = "My home = my current position";
@@ -397,20 +424,27 @@
 "Mesure" = "Measurement";
 "Mesure en cours" = "Measuring";
 "Mesure en cours : roule normalement quelques minutes." = "Measuring: ride normally for a few minutes.";
+"Mesures de la roue" = "Wheel measurements";
 "Mesuré par les vibrations de l'iPhone pendant que tu roules (au guidon ou en poche), et partagé anonymement avec ton club, ou avec tous les utilisateurs si tu n'as pas de club." = "Measured from the iPhone's vibrations while you ride (on the handlebar or in your pocket) and shared anonymously with your club, or with all users if you have no club.";
+"Mettre la roue à l'heure" = "Set the wheel's clock";
 "Mise à jour" = "Update";
 "Mode" = "Mode";
 "Mode EDM : 25 km/h, vitesse maximale des engins de déplacement motorisés autorisés sur la voie publique en Belgique" = "PLEV mode: 25 km/h, the maximum speed for personal light electric vehicles on public roads in Belgium";
 "Mode atelier" = "Workshop mode";
 "Mode autorisé sur la voie publique en Belgique (engin de déplacement motorisé)" = "Mode allowed on public roads in Belgium (personal light electric vehicle)";
+"Mode basse vitesse" = "Low-speed mode";
+"Mode des pédales" = "Pedal mode";
 "Mode pluie actif" = "Rain mode active";
 "Mode pluie automatique" = "Automatic rain mode";
+"Mode transport (coupe le moteur à l'arrêt)" = "Transport mode (motor off when stopped)";
 "Modifier le défi" = "Edit the challenge";
 "Modèle" = "Model";
 "Modèle (firmware)" = "Model (firmware)";
 "Modèle, kilométrage, batterie, cellules, erreurs et débridages détectés, chiffrés. Jamais ta position." = "Model, mileage, battery, cells, errors and detected unlocks, encrypted. Never your location.";
 "Mon garage" = "My garage";
+"Moteur" = "Motor";
 "Motif" = "Reason";
+"Moyen" = "Medium";
 "Moyennes" = "Medium";
 "Médiane du modèle" = "Model median";
 "Météo du jour…" = "Today's weather…";
@@ -427,6 +461,8 @@
 "Nom du client" = "Customer name";
 "Nom du défi" = "Challenge name";
 "Normale" = "Normal";
+"Nosfet : réglages avancés" = "Nosfet: advanced settings";
+"Nosfet avancé" = "Nosfet advanced";
 "Notification Brider / Débrider" = "Limit / Unlock notification";
 "Notification chaque matin" = "Notification every morning";
 "Notifications des nouveautés" = "New item notifications";
@@ -451,6 +487,7 @@
 "Ou touche la carte à l'endroit voulu. Les prises sont partagées avec ton club (chiffrées avec son code)." = "Or tap the map at the desired spot. Outlets are shared with your club (encrypted with its code).";
 "Oublier" = "Forget";
 "Oui, elle a été volée" = "Yes, it was stolen";
+"Outils" = "Tools";
 "Ouvrir l'itinéraire dans Plans" = "Open the route in Maps";
 "Ouvrir la caméra de direct" = "Open the live camera";
 "Ouvrir les réglages iOS" = "Open iOS Settings";
@@ -505,6 +542,7 @@
 "Plus tu roules vite, plus les annonces vocales sont fortes pour couvrir le vent (le volume n'est jamais baissé)." = "The faster you ride, the louder the voice announcements to cover the wind (volume is never lowered).";
 "Poids embarqué" = "Carried weight";
 "Poids embarqué (sac, courses…)" = "Carried weight (bag, shopping…)";
+"Pose la roue à l'arrêt, pédales bien à l'horizontale (contre un mur ou sur un support), puis lance le calibrage." = "Stand the wheel still with the pedals level (against a wall or on a stand), then start calibration.";
 "Pour arriver à destination" = "To reach your destination";
 "Pour calibrer : sans sac, sur du plat, roule normalement avec quelques accélérations. Ensuite, à chaque sortie, l'appli compare l'effort du moteur pour accélérer et en déduit les kilos en plus (sac, courses, enfant sur les épaules…). Précision de l'ordre de ±5 kg : c'est une indication." = "To calibrate: no bag, on flat ground, ride normally with a few accelerations. Afterwards, on every ride, the app compares the motor effort when accelerating and deduces the extra kilos (bag, shopping…). Accuracy around ±5 kg: it is an indication.";
 "Pour enregistrer le GPS téléphone verrouillé, autorise la localisation « Toujours »." = "To record GPS with the phone locked, allow location « Always ».";
@@ -520,6 +558,8 @@
 "Prochaine révision" = "Next service";
 "Profils de conduite" = "Riding profiles";
 "Promo" = "Deal";
+"Protection chute latérale" = "Side-fall protection";
+"Protection chute latérale : angle au-delà duquel le moteur se coupe quand la roue tombe sur le côté." = "Side-fall protection: angle beyond which the motor cuts out when the wheel falls on its side.";
 "Prénom et nom" = "First and last name";
 "Préparer la demande" = "Prepare the request";
 "Prévenir quand je rentre" = "Notify when I'm heading home";
@@ -528,6 +568,7 @@
 "Prêts de roue" = "Wheel loans";
 "Publier la sortie" = "Publish ride";
 "Publiée le" = "Published on";
+"Puissance réelle" = "Real power";
 "Pédales" = "Pedals";
 "Pédales souples automatiques sur les pavés" = "Automatic soft pedals on cobbles";
 "Pédales souples sous la pluie (à l'arrêt)" = "Soft pedals in the rain (when stopped)";
@@ -559,10 +600,14 @@
 "Rejouer" = "Replay";
 "Rejouer le trajet" = "Replay the ride";
 "Relances clients" = "Customer reminders";
+"Relire" = "Read again";
 "Remarques" = "Notes";
 "Remarques (circonstances, témoins…)" = "Notes (circumstances, witnesses…)";
 "Remettre la vitesse max à zéro" = "Reset max speed";
+"Remettre le compteur de trajet de la roue à zéro ?" = "Reset the wheel's trip counter?";
+"Remettre le trajet à zéro" = "Reset trip";
 "Remettre les sources par défaut" = "Restore default sources";
+"Remettre à zéro" = "Reset";
 "Remplacer les données actuelles ?" = "Replace the current data?";
 "Rendez-vous" = "Appointment";
 "Reporter d'1 mois" = "Postpone 1 month";
@@ -597,9 +642,11 @@
 "Rumeur" = "Rumour";
 "Rédaction du journal…" = "Writing the logbook…";
 "Réglages" = "Settings";
+"Réglages Nosfet" = "Nosfet settings";
 "Réglages appliqués ✓" = "Settings applied ✓";
 "Réglages avancés" = "Advanced settings";
 "Réglages avancés (montre, alarmes, diagnostic)" = "Advanced settings (watch, alarms, diagnostics)";
+"Réglages de la Nosfet" = "Nosfet settings";
 "Réglages de la roue" = "Wheel settings";
 "Réglages lus dans la roue" = "Settings read from the wheel";
 "Réglages reçus" = "Received settings";
@@ -635,6 +682,7 @@
 "Sortie audio actuelle" = "Current audio output";
 "Sortie de groupe" = "Group ride";
 "Sorties de groupe" = "Group rides";
+"Souple" = "Soft";
 "Sources" = "Sources";
 "Sources et alertes" = "Sources and alerts";
 "Style" = "Style";
@@ -727,6 +775,7 @@
 "Voir l'endroit" = "See the spot";
 "Voir l'endroit sur Plans" = "See the spot in Maps";
 "Volume" = "Volume";
+"Volume de la roue" = "Wheel volume";
 "Volume des annonces selon la vitesse" = "Announcement volume by speed";
 "Véhicule" = "Vehicle";
 "Vérification de la limite…" = "Checking the limit…";

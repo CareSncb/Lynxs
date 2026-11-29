@@ -144,6 +144,9 @@ struct SettingsView: View {
                         Text("Téléphone seulement").tag("phone")
                     }
                     NavigationLink { HornTestView() } label: { Label("Tester le klaxon de la roue", systemImage: "speaker.wave.2") }
+                    if ble.isNosfet {
+                        NavigationLink { NosfetSettingsView() } label: { Label("Réglages de la Nosfet", systemImage: "slider.horizontal.3") }
+                    }
                     Toggle("Son moteur virtuel", isOn: $engineSound)
                     if engineSound {
                         Picker("Style", selection: $engineStyle) {

@@ -13,6 +13,10 @@ final class VeteranDecoder: WheelProtocol {
 
     private var buffer: [UInt8] = []
     private var last = WheelData()
+    /// Dernier niveau de charge donné par le BMS (page 2, octet 50) et réglages (page 8).
+    private(set) var bmsSOC: Double?
+    private(set) var config: [Int]?
+    private(set) var configDate: Date?
     private var events: [VeteranEvent] = []
     /// BMS intelligent (Lynx = modèle 5, Sherman L = 6, Lynx S = 9…) : 2 packs, jusqu'à 42 cellules.
     private var bmsCells: [[Double]] = [Array(repeating: 0, count: 42), Array(repeating: 0, count: 42)]
@@ -151,6 +155,8 @@ final class VeteranDecoder: WheelProtocol {
         d.hasPitch      = true
         d.pwm           = Double(Bytes.u16be(f, 34)) / 100.0
         d.hasPWM        = true
+        // Courant batterie (appli officielle Nosfet : « busCurrent », 0,1 A), même signe que le courant moteur
+        if f.count >= 44 { d.batteryCurrent = Double(Bytes.s16be(f, 38)) / 10.0 * currentSign }
 
         guard d.voltage > 20, d.voltage < 220 else { return nil }
         guard abs(d.speed) < 150 else { return nil }
@@ -175,10 +181,38 @@ final class VeteranDecoder: WheelProtocol {
 
         parseSmartBMS(f, model: modelId)
         if bmsSeen { d.bmsCells = bmsCells; d.bmsTemps = bmsTemps }
+        parseNosfetPages(f)
+        d.bmsSOC = bmsSOC
 
         d.batteryPercent = estimateBattery(voltage: d.voltage, cells: cellCount)
         if d.newProtocol, let entries = VeteranEvent.parse(frame: f) { events.append(contentsOf: entries) }
         return d
+    }
+
+    /// Pages lues par l'appli officielle Nosfet 2.0 (octet 46 = numéro de page) :
+    /// page 2 → octet 50 = niveau de charge du BMS (%) ; page 8 → 24 octets de réglages à partir de 48.
+    private func parseNosfetPages(_ f: [UInt8]) {
+        guard f.count > 72 else { return }
+        switch Int(f[46]) {
+        case 2:
+            let soc = Int(f[50])
+            if (1...100).contains(soc) { bmsSOC = Double(soc) }
+        case 8:
+            config = Array(f[48..<72]).map(Int.init)
+            configDate = Date()
+        default: break
+        }
+    }
+
+    /// Trame de commande « LdAp » de l'appli Nosfet : en-tête, longueur totale (35), commande,
+    /// catégorie, 24 octets (0x80 = ne pas modifier), CRC32 big-endian.
+    static func ldAp(command: UInt8, category: UInt8, values: [Int: Int] = [:]) -> [UInt8] {
+        var payload = [UInt8](repeating: 0x80, count: 24)
+        for (i, v) in values where i >= 0 && i < 24 { payload[i] = UInt8(truncatingIfNeeded: v) }
+        var f: [UInt8] = [0x4C, 0x64, 0x41, 0x70, 35, command, category] + payload
+        let c = crc32(f[0..<f.count])
+        f += [UInt8(c >> 24 & 0xFF), UInt8(c >> 16 & 0xFF), UInt8(c >> 8 & 0xFF), UInt8(c & 0xFF)]
+        return f
     }
 
     /// BMS intelligent, d'après WheelLog (open source) : l'octet 46 indique le paquet

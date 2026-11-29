@@ -1,0 +1,206 @@
+import SwiftUI
+
+/// Réglages des roues Nosfet, d'après le protocole de l'appli officielle Nosfet 2.0
+/// (trames « LdAp », catégorie 2 : lecture = commande 0, écriture = commande 16).
+enum NosfetField: Int, CaseIterable {
+    case headLight = 0, clearTrip = 1, pedalMode = 2, pedalRange = 3, pedalAngle = 4,
+         tiltBack = 5, highPWM = 6, alertSpeed = 7, backlight = 8, levelCalib = 9,
+         transport = 10, imperial = 11, voltCorrection = 12, lowSpeed = 13, highSpeed = 14,
+         sideTilt = 15, volume = 16, chargeOffset = 17, accelAssist = 19, sprint = 21, overVolt = 22
+
+    var signed: Bool { self == .pedalAngle || self == .voltCorrection }
+
+    func value(_ cfg: [Int]?) -> Int? {
+        guard let cfg, rawValue < cfg.count else { return nil }
+        let v = cfg[rawValue]
+        return signed && v > 127 ? v - 256 : v
+    }
+}
+
+/// Réglage numérique : lu dans la roue, modifié localement, envoyé sur « Appliquer ».
+private struct NosfetStepper: View {
+    @EnvironmentObject var ble: BLEManager
+    let title: LocalizedStringKey
+    let field: NosfetField
+    let range: ClosedRange<Int>
+    var step = 1
+    var unit = ""
+    var scale: Double = 1
+    @Binding var pending: [Int: Int]
+
+    var body: some View {
+        let current = pending[field.rawValue] ?? field.value(ble.nosfetConfig) ?? range.lowerBound
+        Stepper(value: Binding(get: { min(max(current, range.lowerBound), range.upperBound) },
+                               set: { pending[field.rawValue] = $0 }),
+                in: range, step: step) {
+            HStack {
+                Text(title)
+                Spacer()
+                Text(scale == 1 ? "\(current)\(unit)" : String(format: "%.1f%@", Double(current) * scale, unit))
+                    .foregroundStyle(pending[field.rawValue] != nil ? Color.orange : Color.secondary)
+                    .monospacedDigit()
+            }
+        }
+    }
+}
+
+private struct NosfetApplyRow: View {
+    @EnvironmentObject var ble: BLEManager
+    @Binding var pending: [Int: Int]
+    var body: some View {
+        if !pending.isEmpty {
+            Button {
+                ble.nosfetWrite(pending)
+                pending.removeAll()
+            } label: {
+                Label("Appliquer \(pending.count) modification(s)", systemImage: "checkmark.circle.fill")
+            }
+            Button("Annuler", role: .cancel) { pending.removeAll() }
+        }
+    }
+}
+
+/// Réglages de confort, accessibles à tous.
+struct NosfetSettingsView: View {
+    @EnvironmentObject var ble: BLEManager
+    @State private var pending: [Int: Int] = [:]
+    @State private var confirmClear = false
+
+    private var cfg: [Int]? { ble.nosfetConfig }
+
+    var body: some View {
+        List {
+            if !ble.isNosfet {
+                Section { Text("Connecte une Nosfet pour accéder à ses réglages.").foregroundStyle(.secondary) }
+            } else if cfg == nil {
+                Section {
+                    HStack { ProgressView(); Text("Lecture des réglages de la roue…") }
+                    Button("Relire") { ble.nosfetRequestConfig() }
+                }
+            } else {
+                Section {
+                    Picker("Mode des pédales", selection: Binding(
+                        get: { pending[NosfetField.pedalMode.rawValue] ?? max(1, NosfetField.pedalMode.value(cfg) ?? 1) },
+                        set: { pending[NosfetField.pedalMode.rawValue] = $0 })) {
+                        Text("Souple").tag(1); Text("Moyen").tag(2); Text("Ferme").tag(3)
+                    }
+                    NosfetStepper(title: "Fermeté fine", field: .pedalRange, range: 0...100, step: 5, unit: " %", pending: $pending)
+                    NosfetStepper(title: "Inclinaison des pédales", field: .pedalAngle, range: -8...8, pending: $pending)
+                } header: { Text("Conduite") } footer: {
+                    Text("L'inclinaison règle l'angle de repos des pédales (négatif = nez vers le bas).")
+                }
+
+                Section {
+                    NosfetStepper(title: "Luminosité de l'écran", field: .backlight, range: 0...100, step: 10, unit: " %", pending: $pending)
+                    NosfetStepper(title: "Volume de la roue", field: .volume, range: 0...100, step: 10, unit: " %", pending: $pending)
+                    NosfetStepper(title: "Protection chute latérale", field: .sideTilt, range: 35...75, step: 5, unit: "°", pending: $pending)
+                    Toggle("Mode transport (coupe le moteur à l'arrêt)", isOn: Binding(
+                        get: { (pending[NosfetField.transport.rawValue] ?? NosfetField.transport.value(cfg) ?? 0) == 1 },
+                        set: { pending[NosfetField.transport.rawValue] = $0 ? 1 : 0 }))
+                    Toggle("Mode basse vitesse", isOn: Binding(
+                        get: { (pending[NosfetField.lowSpeed.rawValue] ?? NosfetField.lowSpeed.value(cfg) ?? 0) == 1 },
+                        set: { pending[NosfetField.lowSpeed.rawValue] = $0 ? 1 : 0 }))
+                } header: { Text("Roue") } footer: {
+                    Text("Protection chute latérale : angle au-delà duquel le moteur se coupe quand la roue tombe sur le côté.")
+                }
+
+                Section { NosfetApplyRow(pending: $pending) }
+
+                Section {
+                    NavigationLink { NosfetLevelView() } label: { Label("Calibrer le niveau (gyroscope)", systemImage: "level") }
+                    Button { ble.nosfetSetTime() } label: { Label("Mettre la roue à l'heure", systemImage: "clock.arrow.circlepath") }
+                    Button(role: .destructive) { confirmClear = true } label: { Label("Remettre le trajet à zéro", systemImage: "arrow.counterclockwise") }
+                } header: { Text("Outils") }
+
+                NosfetLiveSection()
+            }
+        }
+        .themedList()
+        .navigationTitle("Réglages Nosfet")
+        .onAppear { ble.nosfetRequestConfig() }
+        .confirmationDialog("Remettre le compteur de trajet de la roue à zéro ?", isPresented: $confirmClear, titleVisibility: .visible) {
+            Button("Remettre à zéro", role: .destructive) { ble.nosfetWrite([NosfetField.clearTrip.rawValue: 0]) }
+        }
+    }
+}
+
+/// Mesures supplémentaires envoyées par les Nosfet (courant batterie réel, % du BMS).
+struct NosfetLiveSection: View {
+    @EnvironmentObject var ble: BLEManager
+    var body: some View {
+        Section("Mesures de la roue") {
+            if let b = ble.data.batteryCurrent {
+                LabeledContent("Courant batterie", value: String(format: "%.1f A", b))
+                LabeledContent("Puissance réelle", value: String(format: "%.0f W", b * ble.data.voltage))
+            }
+            if let s = ble.data.bmsSOC { LabeledContent("Charge (BMS de la roue)", value: String(format: "%.0f %%", s)) }
+            LabeledContent("Courant moteur", value: String(format: "%.1f A", ble.data.phaseCurrent))
+        }
+    }
+}
+
+/// Calibrage du niveau : roue posée bien droite à l'arrêt, la roue mémorise l'angle actuel comme zéro.
+struct NosfetLevelView: View {
+    @EnvironmentObject var ble: BLEManager
+    @State private var started = false
+
+    private var status: Int? { NosfetField.levelCalib.value(ble.nosfetConfig) }
+
+    var body: some View {
+        List {
+            Section {
+                LabeledContent("Angle actuel", value: String(format: "%.1f°", ble.data.pitchAngle))
+                if started {
+                    Text(status == 2 ? "Calibrage terminé ✓" : "Calibrage en cours… garde la roue immobile.")
+                        .foregroundStyle(status == 2 ? .green : .orange)
+                }
+            } footer: {
+                Text("Pose la roue à l'arrêt, pédales bien à l'horizontale (contre un mur ou sur un support), puis lance le calibrage.")
+            }
+            Section {
+                Button {
+                    started = true
+                    ble.nosfetWrite([NosfetField.levelCalib.rawValue: 1])
+                } label: { Label("Lancer le calibrage", systemImage: "scope") }
+                .disabled(abs(ble.data.speed) > 0.5 || ble.state != .connected)
+            }
+        }
+        .themedList()
+        .navigationTitle("Calibrage du niveau")
+    }
+}
+
+/// Réglages avancés (menu atelier) : alertes, PWM, assistance, correction de tension.
+/// La vitesse max reste gérée par le bridage 25 km/h de l'appli.
+struct NosfetExpertView: View {
+    @EnvironmentObject var ble: BLEManager
+    @State private var pending: [Int: Int] = [:]
+
+    var body: some View {
+        List {
+            if !ble.isNosfet || ble.nosfetConfig == nil {
+                Section {
+                    Text(ble.isNosfet ? "Lecture des réglages…" : "Connecte une Nosfet.").foregroundStyle(.secondary)
+                    if ble.isNosfet { Button("Relire") { ble.nosfetRequestConfig() } }
+                }
+            } else {
+                Section {
+                    NosfetStepper(title: "Alerte de vitesse", field: .alertSpeed, range: 10...max(10, ble.restrictedTarget), unit: " km/h", pending: $pending)
+                    NosfetStepper(title: "Alerte PWM", field: .highPWM, range: 30...100, step: 5, unit: " %", pending: $pending)
+                    NosfetStepper(title: "Alerte surtension", field: .overVolt, range: 80...125, step: 5, unit: " %", pending: $pending)
+                } header: { Text("Alertes") }
+                Section {
+                    NosfetStepper(title: "Assistance à l'accélération", field: .accelAssist, range: 0...100, step: 5, unit: " %", pending: $pending)
+                    NosfetStepper(title: "Intensité du sprint", field: .sprint, range: 0...100, step: 5, unit: " %", pending: $pending)
+                    NosfetStepper(title: "Correction de tension", field: .voltCorrection, range: -15...15, unit: " V", scale: 0.1, pending: $pending)
+                } header: { Text("Moteur") } footer: {
+                    Text("La vitesse maximale n'est pas réglable ici : elle reste fixée par le bridage 25 km/h de l'appli.")
+                }
+                Section { NosfetApplyRow(pending: $pending) }
+            }
+        }
+        .themedList()
+        .navigationTitle("Nosfet avancé")
+        .onAppear { ble.nosfetRequestConfig() }
+    }
+}
