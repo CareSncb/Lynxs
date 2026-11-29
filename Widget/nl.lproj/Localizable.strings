@@ -28,6 +28,7 @@
 "Alarmes du téléphone (son + vibration)" = "Telefoonalarmen (geluid + trillen)";
 "Alerte PWM" = "PWM-alarm";
 "Alerte météo au départ" = "Weeralarm bij vertrek";
+"Alerte panique" = "Paniekalarm";
 "Alertes charge et température" = "Laad- en temperatuurmeldingen";
 "Alertes instantanées (ntfy)" = "Directe meldingen (ntfy)";
 "Allume ou éteint le phare de ta gyroroue." = "Zet de koplamp van je monowiel aan of uit.";
@@ -53,6 +54,7 @@
 "Armer" = "Inschakelen";
 "Armer l'antivol ?" = "Antidiefstal inschakelen?";
 "Arrêter" = "Stoppen";
+"Arrêter l'alerte" = "Alarm stoppen";
 "Arrêts où tu perds le plus de temps" = "Stops waar je het meeste tijd verliest";
 "Associer un client" = "Een klant koppelen";
 "Astuce : note l'heure de début de ta vidéo GoPro pour caler le passage. L'heure de chaque instant du trajet s'affiche ci-dessus." = "Tip: noteer het beginuur van je GoPro-video om het fragment af te stemmen. Het tijdstip van elk moment van de rit staat hierboven.";
@@ -112,6 +114,7 @@
 "Capacité apprise du pack" = "Geleerde capaciteit van het pack";
 "Capacité batterie" = "Batterijcapaciteit";
 "Carnet de santé pour la revente (PDF)" = "Gezondheidsrapport voor verkoop (PDF)";
+"Carte de l'effort (PWM)" = "Inspanningskaart (PWM)";
 "Carte de mes trajets et radar de pluie" = "Kaart van mijn ritten en regenradar";
 "Carte des revêtements (pavés)" = "Kaart van wegdekken (kasseien)";
 "Carte des trajets" = "Rittenkaart";
@@ -139,6 +142,7 @@
 "Chercher ma roue" = "Mijn wiel zoeken";
 "Chercher une roue" = "Een wiel zoeken";
 "Choisir la roue" = "Wiel kiezen";
+"Choisir la vidéo filmée pendant ce trajet" = "Kies de video die tijdens deze rit is gefilmd";
 "Chute détectée ?" = "Val gedetecteerd?";
 "Chute totale" = "Totale val";
 "Classement" = "Klassement";
@@ -250,6 +254,7 @@
 "Enregistrer" = "Opslaan";
 "Enregistrer / partager la vidéo" = "Video opslaan / delen";
 "Enregistrer cette adresse" = "Dit adres opslaan";
+"Enregistrer dans Photos" = "Opslaan in Foto's";
 "Enregistrer et créer le PDF" = "Opslaan en pdf maken";
 "Enregistrer la sauvegarde (Fichiers, AirDrop…)" = "Back-up bewaren (Bestanden, AirDrop…)";
 "Enregistrer la zone" = "Zone opslaan";
@@ -269,6 +274,7 @@
 "Erreurs uniquement" = "Alleen fouten";
 "Est-ce que j'y arrive ?" = "Kom ik er?";
 "Estimation à partir de la tension et du courant envoyés par la roue (le courant batterie est déduit du courant de phase et du PWM quand la roue ne l'envoie pas). C'est un indicateur de tendance, pas une mesure de laboratoire." = "Schatting op basis van de spanning en stroom die het wiel doorstuurt (de batterijstroom wordt afgeleid uit de fasestroom en de PWM als het wiel hem niet stuurt). Het is een trendindicator, geen labometing.";
+"Et si j'avais roulé à 22 km/h ?" = "Wat als ik 22 km/u had gereden?";
 "Exporter" = "Exporteren";
 "Exporter en CSV" = "Exporteren als CSV";
 "Facturation" = "Facturatie";
@@ -286,6 +292,7 @@
 "Fiche diagnostic de la roue connectée" = "Diagnosefiche van het verbonden wiel";
 "Fiches clients" = "Klantenfiches";
 "Figer les 60 dernières secondes" = "Laatste 60 seconden vastleggen";
+"Filme ta sortie avec l'appareil photo de l'iPhone (sur le torse ou le guidon). L'appli retrouve les meilleurs moments (pointes de vitesse, accélérations, effort) grâce à l'heure de la vidéo, garde jusqu'à 10 passages de 6 s et incruste la vitesse, le PWM et la batterie." = "Film je rit met de camera van de iPhone (op de borst of het stuur). De app vindt de beste momenten (topsnelheid, versnellingen, inspanning) via het tijdstip van de video, houdt tot 10 fragmenten van 6 s en toont snelheid, PWM en batterij in beeld.";
 "Fin" = "Einde";
 "Firmware" = "Firmware";
 "Fixe une télécommande selfie Bluetooth au guidon et associe-la dans Réglages → Bluetooth. 1 appui = klaxon, 2 appuis rapides = phare, 3 appuis = parler à l’intercom. Bouton Flic : dans l'appli Flic, choisis l'action Raccourcis puis « Klaxonner » ou « Phare »." = "Bevestig een Bluetooth-selfieknop aan het stuur en koppel hem in Instellingen → Bluetooth. 1 druk = claxon, 2 snelle drukken = koplamp, 3 drukken = spreken via de intercom. Flic-knop: kies in de Flic-app de actie Opdrachten en dan « Klaxonner » of « Phare ».";
@@ -294,6 +301,7 @@
 "Fond vert : dans CapCut, ajoute la vidéo en incrustation puis « Supprimer l'arrière-plan › Clé chromatique ». Transparent : directement superposable dans iMovie, LumaFusion ou Final Cut." = "Groene achtergrond: voeg in CapCut de video toe als overlay en kies « Achtergrond verwijderen › Chromakey ». Transparant: direct te overlappen in iMovie, LumaFusion of Final Cut.";
 "Format" = "Formaat";
 "GYROCARE" = "GYROCARE";
+"Gonflé le" = "Opgepompt op";
 "Heure" = "Uur";
 "Historique" = "Geschiedenis";
 "Historique de cette roue" = "Geschiedenis van dit wiel";
@@ -321,6 +329,7 @@
 "Je ne viens plus" = "Ik kom niet meer";
 "Je vais bien" = "Alles in orde";
 "Je viens !" = "Ik kom!";
+"Je viens de gonfler mon pneu" = "Ik heb net mijn band opgepompt";
 "Journal d'erreurs" = "Foutenlogboek";
 "Journal d'erreurs (Leaperkim)" = "Foutenlogboek (Leaperkim)";
 "Journal de bord" = "Logboek";
@@ -377,7 +386,9 @@
 "Ma roue est retrouvée" = "Mijn wiel is teruggevonden";
 "Mains libres (détection de voix)" = "Handsfree (spraakdetectie)";
 "Maintenant" = "Nu";
+"Maintiens 2 s pour l'alerte panique" = "Houd 2 s ingedrukt voor het paniekalarm";
 "Maintiens pour parler" = "Ingedrukt houden om te praten";
+"Maintiens…" = "Houd ingedrukt…";
 "Marque" = "Merk";
 "Mes roues" = "Mijn wielen";
 "Mes réglages" = "Mijn instellingen";
@@ -390,6 +401,8 @@
 "Mode EDM : 25 km/h, vitesse maximale des engins de déplacement motorisés autorisés sur la voie publique en Belgique" = "Modus GV: 25 km/u, maximumsnelheid voor gemotoriseerde voortbewegingstoestellen op de openbare weg in België";
 "Mode atelier" = "Werkplaatsmodus";
 "Mode autorisé sur la voie publique en Belgique (engin de déplacement motorisé)" = "Modus toegestaan op de openbare weg in België (gemotoriseerd voortbewegingstoestel)";
+"Mode pluie actif" = "Regenmodus actief";
+"Mode pluie automatique" = "Automatische regenmodus";
 "Modifier le défi" = "Uitdaging wijzigen";
 "Modèle" = "Model";
 "Modèle (firmware)" = "Model (firmware)";
@@ -415,6 +428,7 @@
 "Notification Brider / Débrider" = "Melding Begrenzen / Ontgrendelen";
 "Notification chaque matin" = "Elke ochtend een melding";
 "Notifications des nouveautés" = "Meldingen bij nieuwigheden";
+"Noté ✓" = "Genoteerd ✓";
 "Nouveau code (4 à 6 chiffres)" = "Nieuwe code (4 tot 6 cijfers)";
 "Nouveau devis" = "Nieuwe offerte";
 "Nouveau modèle" = "Nieuw model";
@@ -460,6 +474,7 @@
 "Partager le carnet de santé (PDF)" = "Gezondheidsrapport delen (PDF)";
 "Partager le certificat de bridage (PDF)" = "Begrenzingscertificaat delen (pdf)";
 "Partager le rapport (PDF)" = "Rapport delen (pdf)";
+"Partager le résumé" = "Samenvatting delen";
 "Partager mes réglages" = "Mijn instellingen delen";
 "Partager mes réglages (QR code)" = "Mijn instellingen delen (QR-code)";
 "Participants" = "Deelnemers";
@@ -492,6 +507,8 @@
 "Pour enregistrer le GPS téléphone verrouillé, autorise la localisation « Toujours »." = "Sta locatie « Altijd » toe om gps op te nemen met vergrendelde telefoon.";
 "Pour les roues des clients : pas de connexion automatique à tes roues, rien n'est mémorisé dans « Mes roues », aucun trajet enregistré." = "Voor wielen van klanten: geen automatische verbinding met je wielen, niets bewaard in « Mijn wielen », geen ritten opgenomen.";
 "Pour que l'atelier te reconnaisse" = "Zodat de werkplaats je herkent";
+"Pression des pneus" = "Bandenspanning";
+"Pression estimée aujourd'hui" = "Geschatte druk vandaag";
 "Prises partagées" = "Gedeelde stopcontacten";
 "Prises partagées du club" = "Gedeelde stopcontacten van de club";
 "Prix" = "Prijs";
@@ -509,15 +526,20 @@
 "Publiée le" = "Gepubliceerd op";
 "Pédales" = "Pedalen";
 "Pédales souples automatiques sur les pavés" = "Automatisch zachte pedalen op kasseien";
+"Pédales souples sous la pluie (à l'arrêt)" = "Zachte pedalen bij regen (bij stilstand)";
 "Pédales sur route lisse" = "Pedalen op glad wegdek";
 "Quand" = "Wanneer";
+"Quand le radar détecte de la pluie à ta position : annonce, alarmes avancées de 8 points, et pédales souples au prochain arrêt (jamais en roulant). Fin après 30 min sans pluie." = "Als de radar regen op je positie ziet: melding, alarmen 8 punten vroeger en zachte pedalen bij de volgende stop (nooit tijdens het rijden). Stopt na 30 min zonder regen.";
 "Quand tu gares la roue loin de chez toi, l'appli calcule le trajet du retour et le compare à l'autonomie restante (avec 15 % de marge). Si ça ne suffit pas : notification et annonce vocale pour recharger avant de repartir." = "Als je het wiel ver van huis parkeert, berekent de app de terugweg en vergelijkt die met het resterende bereik (met 15 % marge). Is dat niet genoeg: melding en gesproken waarschuwing om eerst te laden.";
+"Quand tu gares la roue à la maison le soir avec moins de 70 %, rappel à l'heure des heures creuses (tarif bi-horaire). Le week-end, c'est heures creuses toute la journée. Définis ta maison dans « Retour à la maison »." = "Als je het wiel 's avonds thuis parkeert met minder dan 70 %, herinnering bij het begin van de daluren (tweevoudig tarief). In het weekend is het de hele dag daltarief. Stel je huis in bij « Terug naar huis ».";
 "Quand un véhicule arrive par l'arrière : 2 bips, annonce vocale et alerte sur la montre. Bip aigu s'il est à moins de 20 m. Le radar ne doit pas être connecté en même temps à un compteur Garmin." = "Als er een voertuig van achteren komt: 2 piepjes, gesproken melding en waarschuwing op het horloge. Hoge piep als het op minder dan 20 m is. De radar mag niet tegelijk met een Garmin-teller verbonden zijn.";
 "Quitter la sortie" = "Rit verlaten";
 "Radar" = "Radar";
 "Radar arrière Garmin Varia" = "Garmin Varia-achterradar";
 "Radar de pluie" = "Regenradar";
+"Rappel de charge en heures creuses" = "Laadherinnering in daluren";
 "Rappel de stockage (2 semaines)" = "Opslagherinnering (2 weken)";
+"Rappel quand la température change" = "Herinnering bij temperatuurwijziging";
 "Rappel sécurité" = "Veiligheidsterugroeping";
 "Rapport pour l'assurance" = "Rapport voor de verzekering";
 "Recherche des roues… Allume ta roue." = "Wielen zoeken… Zet je wiel aan.";
@@ -584,6 +606,8 @@
 "Résistance interne" = "Interne weerstand";
 "Résultat" = "Resultaat";
 "Résumé" = "Overzicht";
+"Résumé vidéo" = "Videosamenvatting";
+"Résumé vidéo automatique" = "Automatische videosamenvatting";
 "SMS" = "Sms";
 "SOS lumineux après une chute (la nuit)" = "Licht-SOS na een val ('s nachts)";
 "Sans app montre : l'écran « À l'écoute » de la Watch affiche la vitesse. Lecture/Pause = brider ou débrider (appuie 2 fois pour confirmer), Suivant = klaxon, Précédent = annonce vocale. La télécommande met ta musique en pause tant que la roue est connectée : désactive-la si tu écoutes de la musique." = "Zonder watch-app: het scherm « Speelt nu » van de Watch toont de snelheid. Afspelen/Pauze = begrenzen of ontgrendelen (druk 2 keer om te bevestigen), Volgende = claxon, Vorige = gesproken melding. De afstandsbediening pauzeert je muziek zolang het wiel verbonden is: schakel ze uit als je muziek luistert.";
@@ -600,6 +624,7 @@
 "Signal actuel" = "Huidig signaal";
 "Signaler un danger ici" = "Hier een gevaar melden";
 "Siri : « Appliquer un profil de conduite » dans Raccourcis, ou bouton Action › Raccourci › LynxDash." = "Siri: « Rijprofiel toepassen » in Opdrachten, of Actieknop › Opdracht › LynxDash.";
+"Sirène forte 1 min, phare stroboscopique, position en direct et alerte à ton contact d'urgence (ntfy + SMS). Aussi : « Dis Siri, alerte panique avec LynxDash », ou 4 appuis sur le bouton guidon." = "Luide sirene 1 min, stroboscopische koplamp, live positie en waarschuwing naar je noodcontact (ntfy + sms). Ook: « Hé Siri, alerte panique avec LynxDash » of 4 keer op de stuurknop.";
 "Site web" = "Website";
 "Son moteur virtuel" = "Virtueel motorgeluid";
 "Sortie audio actuelle" = "Huidige audio-uitgang";
@@ -615,6 +640,8 @@
 "Supprimer le code personnel" = "Persoonlijke code verwijderen";
 "Sur la P6, seuls la limite de vitesse et la télémétrie sont confirmés. Les autres réglages de l'appli InMotion (phares, son, pédales, verrouillage…) arriveront après une capture Bluetooth de l'appli officielle." = "Op de P6 zijn enkel de snelheidslimiet en de telemetrie bevestigd. De andere instellingen van de InMotion-app (lichten, geluid, pedalen, vergrendeling…) volgen na een Bluetooth-opname van de officiële app.";
 "Sécurité" = "Veiligheid";
+"Sécurité et confort" = "Veiligheid en comfort";
+"Sécurité et confort : panique, pluie, pneus, heures creuses" = "Veiligheid en comfort: paniek, regen, banden, daluren";
 "Ta roue" = "Jouw wiel";
 "Tableau de bord" = "Dashboard";
 "Temps réel" = "Realtime";
@@ -672,6 +699,7 @@
 "Téléphone seulement" = "Alleen telefoon";
 "Un code personnel s'ajoute au code atelier (les deux fonctionnent). Il protège le débridage, l'antivol et la vitesse maximale. Stocké dans le trousseau sécurisé de l'iPhone." = "Een persoonlijke code komt bovenop de werkplaatscode (beide werken). Ze beschermt het ontgrendelen, de antidiefstal en de maximumsnelheid. Bewaard in de beveiligde sleutelhanger van de iPhone.";
 "Un gros choc en roulant (nid-de-poule, bordure) est ajouté sur la carte. En approchant d'un danger connu, l'appli te prévient à voix haute. Les dangers sont partagés avec ton club (ou avec tous les utilisateurs de l'appli sans club), sans ton nom, et s'effacent après 3 semaines." = "Een harde schok tijdens het rijden (put, stoeprand) wordt op de kaart gezet. Als je een gekend gevaar nadert, waarschuwt de app je hardop. Gevaren worden gedeeld met je club (of met alle gebruikers zonder club), zonder je naam, en verdwijnen na 3 weken.";
+"Un pneu perd environ 0,1 bar quand la température baisse de 10 °C. L'appli te prévient quand l'écart devient important." = "Een band verliest ongeveer 0,1 bar als de temperatuur 10 °C daalt. De app waarschuwt als het verschil groot wordt.";
 "Une chaîne YouTube : https://www.youtube.com/feeds/videos.xml?channel_id=… — un sujet du forum ou un blog de marque : son adresse RSS." = "Een YouTube-kanaal: https://www.youtube.com/feeds/videos.xml?channel_id=… — een forumtopic of merkblog: het RSS-adres.";
 "Une résistance qui grimpe au fil des semaines signale des cellules qui vieillissent ou un connecteur qui chauffe." = "Een weerstand die over de weken stijgt wijst op verouderende cellen of een connector die opwarmt.";
 "Usure" = "Slijtage";

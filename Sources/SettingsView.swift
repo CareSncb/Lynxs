@@ -72,6 +72,9 @@ struct SettingsView: View {
                             Button("Oublier", role: .destructive) { ble.forgetWheel(id) }
                         }
                     }
+                    NavigationLink { RiderExtrasView() } label: {
+                        Label("Sécurité et confort : panique, pluie, pneus, heures creuses", systemImage: "shield.checkered")
+                    }
                     NavigationLink { ReturnHomeView() } label: {
                         Label("Retour à la maison (autonomie)", systemImage: "house.and.flag.fill")
                     }

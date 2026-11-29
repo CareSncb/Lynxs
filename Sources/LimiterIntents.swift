@@ -121,6 +121,18 @@ struct SignalerDangerIntent: AppIntent {
     }
 }
 
+struct PanicIntent: AppIntent {
+    static var title: LocalizedStringResource = "Alerte panique"
+    static var description = IntentDescription("Sirène, phare stroboscopique et alerte à ton contact avec ta position.")
+    static var openAppWhenRun: Bool = false
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ProvidesDialog {
+        Panic.shared.trigger()
+        return .result(dialog: IntentDialog("Alerte envoyée"))
+    }
+}
+
 struct LynxShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(intent: BriderIntent(),
@@ -149,6 +161,10 @@ struct LynxShortcuts: AppShortcutsProvider {
                     phrases: ["Batterie de la roue avec \(.applicationName)", "Batterie \(.applicationName)"],
                     shortTitle: "Batterie",
                     systemImageName: "battery.75percent")
+        AppShortcut(intent: PanicIntent(),
+                    phrases: ["Alerte panique avec \(.applicationName)", "Au secours \(.applicationName)"],
+                    shortTitle: "Alerte panique",
+                    systemImageName: "light.beacon.max.fill")
         AppShortcut(intent: SignalerDangerIntent(),
                     phrases: ["Signale un danger avec \(.applicationName)", "Danger \(.applicationName)"],
                     shortTitle: "Signaler un danger",

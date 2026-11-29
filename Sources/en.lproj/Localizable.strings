@@ -28,6 +28,7 @@
 "Alarmes du téléphone (son + vibration)" = "Phone alarms (sound + vibration)";
 "Alerte PWM" = "PWM alert";
 "Alerte météo au départ" = "Weather alert when leaving";
+"Alerte panique" = "Panic alert";
 "Alertes charge et température" = "Charge and temperature alerts";
 "Alertes instantanées (ntfy)" = "Instant alerts (ntfy)";
 "Allume ou éteint le phare de ta gyroroue." = "Turns your wheel's headlight on or off.";
@@ -53,6 +54,7 @@
 "Armer" = "Arm";
 "Armer l'antivol ?" = "Arm the anti-theft?";
 "Arrêter" = "Stop";
+"Arrêter l'alerte" = "Stop the alert";
 "Arrêts où tu perds le plus de temps" = "Stops where you lose the most time";
 "Associer un client" = "Pair a customer";
 "Astuce : note l'heure de début de ta vidéo GoPro pour caler le passage. L'heure de chaque instant du trajet s'affiche ci-dessus." = "Tip: note the start time of your GoPro video to line up the section. The time of each moment of the ride is shown above.";
@@ -112,6 +114,7 @@
 "Capacité apprise du pack" = "Learned pack capacity";
 "Capacité batterie" = "Battery capacity";
 "Carnet de santé pour la revente (PDF)" = "Health report for resale (PDF)";
+"Carte de l'effort (PWM)" = "Effort map (PWM)";
 "Carte de mes trajets et radar de pluie" = "Map of my rides and rain radar";
 "Carte des revêtements (pavés)" = "Road surface map (cobbles)";
 "Carte des trajets" = "Ride map";
@@ -139,6 +142,7 @@
 "Chercher ma roue" = "Find my wheel";
 "Chercher une roue" = "Search for a wheel";
 "Choisir la roue" = "Choose the wheel";
+"Choisir la vidéo filmée pendant ce trajet" = "Choose the video filmed during this ride";
 "Chute détectée ?" = "Fall detected?";
 "Chute totale" = "Total drop";
 "Classement" = "Leaderboard";
@@ -250,6 +254,7 @@
 "Enregistrer" = "Save";
 "Enregistrer / partager la vidéo" = "Save / share the video";
 "Enregistrer cette adresse" = "Save this address";
+"Enregistrer dans Photos" = "Save to Photos";
 "Enregistrer et créer le PDF" = "Save and create the PDF";
 "Enregistrer la sauvegarde (Fichiers, AirDrop…)" = "Save the backup (Files, AirDrop…)";
 "Enregistrer la zone" = "Save the zone";
@@ -269,6 +274,7 @@
 "Erreurs uniquement" = "Errors only";
 "Est-ce que j'y arrive ?" = "Can I make it?";
 "Estimation à partir de la tension et du courant envoyés par la roue (le courant batterie est déduit du courant de phase et du PWM quand la roue ne l'envoie pas). C'est un indicateur de tendance, pas une mesure de laboratoire." = "Estimate based on the voltage and current sent by the wheel (battery current is derived from phase current and PWM when the wheel doesn't send it). It's a trend indicator, not a lab measurement.";
+"Et si j'avais roulé à 22 km/h ?" = "What if I had ridden at 22 km/h?";
 "Exporter" = "Export";
 "Exporter en CSV" = "Export as CSV";
 "Facturation" = "Billing";
@@ -286,6 +292,7 @@
 "Fiche diagnostic de la roue connectée" = "Diagnostic report for the connected wheel";
 "Fiches clients" = "Customer files";
 "Figer les 60 dernières secondes" = "Freeze the last 60 seconds";
+"Filme ta sortie avec l'appareil photo de l'iPhone (sur le torse ou le guidon). L'appli retrouve les meilleurs moments (pointes de vitesse, accélérations, effort) grâce à l'heure de la vidéo, garde jusqu'à 10 passages de 6 s et incruste la vitesse, le PWM et la batterie." = "Film your ride with the iPhone camera (on your chest or handlebar). The app finds the best moments (top speed, accelerations, effort) using the video's time, keeps up to 10 clips of 6 s and overlays speed, PWM and battery.";
 "Fin" = "End";
 "Firmware" = "Firmware";
 "Fixe une télécommande selfie Bluetooth au guidon et associe-la dans Réglages → Bluetooth. 1 appui = klaxon, 2 appuis rapides = phare, 3 appuis = parler à l’intercom. Bouton Flic : dans l'appli Flic, choisis l'action Raccourcis puis « Klaxonner » ou « Phare »." = "Mount a Bluetooth selfie remote on the handlebar and pair it in Settings → Bluetooth. 1 press = horn, 2 quick presses = headlight, 3 presses = talk on the intercom. Flic button: in the Flic app, choose the Shortcuts action then « Klaxonner » or « Phare ».";
@@ -294,6 +301,7 @@
 "Fond vert : dans CapCut, ajoute la vidéo en incrustation puis « Supprimer l'arrière-plan › Clé chromatique ». Transparent : directement superposable dans iMovie, LumaFusion ou Final Cut." = "Green background: in CapCut, add the video as an overlay, then « Remove background › Chroma key ». Transparent: overlay it directly in iMovie, LumaFusion or Final Cut.";
 "Format" = "Format";
 "GYROCARE" = "GYROCARE";
+"Gonflé le" = "Inflated on";
 "Heure" = "Time";
 "Historique" = "History";
 "Historique de cette roue" = "This wheel's history";
@@ -321,6 +329,7 @@
 "Je ne viens plus" = "I'm not coming anymore";
 "Je vais bien" = "I'm OK";
 "Je viens !" = "I'm coming!";
+"Je viens de gonfler mon pneu" = "I just inflated my tyre";
 "Journal d'erreurs" = "Error log";
 "Journal d'erreurs (Leaperkim)" = "Error log (Leaperkim)";
 "Journal de bord" = "Logbook";
@@ -377,7 +386,9 @@
 "Ma roue est retrouvée" = "My wheel has been found";
 "Mains libres (détection de voix)" = "Hands-free (voice detection)";
 "Maintenant" = "Now";
+"Maintiens 2 s pour l'alerte panique" = "Hold 2 s for the panic alert";
 "Maintiens pour parler" = "Hold to talk";
+"Maintiens…" = "Keep holding…";
 "Marque" = "Brand";
 "Mes roues" = "My wheels";
 "Mes réglages" = "My settings";
@@ -390,6 +401,8 @@
 "Mode EDM : 25 km/h, vitesse maximale des engins de déplacement motorisés autorisés sur la voie publique en Belgique" = "PLEV mode: 25 km/h, the maximum speed for personal light electric vehicles on public roads in Belgium";
 "Mode atelier" = "Workshop mode";
 "Mode autorisé sur la voie publique en Belgique (engin de déplacement motorisé)" = "Mode allowed on public roads in Belgium (personal light electric vehicle)";
+"Mode pluie actif" = "Rain mode active";
+"Mode pluie automatique" = "Automatic rain mode";
 "Modifier le défi" = "Edit the challenge";
 "Modèle" = "Model";
 "Modèle (firmware)" = "Model (firmware)";
@@ -415,6 +428,7 @@
 "Notification Brider / Débrider" = "Limit / Unlock notification";
 "Notification chaque matin" = "Notification every morning";
 "Notifications des nouveautés" = "New item notifications";
+"Noté ✓" = "Noted ✓";
 "Nouveau code (4 à 6 chiffres)" = "New code (4 to 6 digits)";
 "Nouveau devis" = "New quote";
 "Nouveau modèle" = "New model";
@@ -460,6 +474,7 @@
 "Partager le carnet de santé (PDF)" = "Share health report (PDF)";
 "Partager le certificat de bridage (PDF)" = "Share the speed-limit certificate (PDF)";
 "Partager le rapport (PDF)" = "Share the report (PDF)";
+"Partager le résumé" = "Share the highlights";
 "Partager mes réglages" = "Share my settings";
 "Partager mes réglages (QR code)" = "Share my settings (QR code)";
 "Participants" = "Participants";
@@ -492,6 +507,8 @@
 "Pour enregistrer le GPS téléphone verrouillé, autorise la localisation « Toujours »." = "To record GPS with the phone locked, allow location « Always ».";
 "Pour les roues des clients : pas de connexion automatique à tes roues, rien n'est mémorisé dans « Mes roues », aucun trajet enregistré." = "For customers' wheels: no automatic connection to your wheels, nothing saved in « My wheels », no rides recorded.";
 "Pour que l'atelier te reconnaisse" = "So the workshop recognizes you";
+"Pression des pneus" = "Tyre pressure";
+"Pression estimée aujourd'hui" = "Estimated pressure today";
 "Prises partagées" = "Shared outlets";
 "Prises partagées du club" = "Club's shared outlets";
 "Prix" = "Price";
@@ -509,15 +526,20 @@
 "Publiée le" = "Published on";
 "Pédales" = "Pedals";
 "Pédales souples automatiques sur les pavés" = "Automatic soft pedals on cobbles";
+"Pédales souples sous la pluie (à l'arrêt)" = "Soft pedals in the rain (when stopped)";
 "Pédales sur route lisse" = "Pedals on smooth roads";
 "Quand" = "When";
+"Quand le radar détecte de la pluie à ta position : annonce, alarmes avancées de 8 points, et pédales souples au prochain arrêt (jamais en roulant). Fin après 30 min sans pluie." = "When the radar detects rain at your position: announcement, alarms 8 points earlier, and soft pedals at the next stop (never while riding). Ends after 30 min without rain.";
 "Quand tu gares la roue loin de chez toi, l'appli calcule le trajet du retour et le compare à l'autonomie restante (avec 15 % de marge). Si ça ne suffit pas : notification et annonce vocale pour recharger avant de repartir." = "When you park the wheel far from home, the app calculates the way back and compares it with the remaining range (with a 15 % margin). If it's not enough: a notification and voice warning to charge before leaving.";
+"Quand tu gares la roue à la maison le soir avec moins de 70 %, rappel à l'heure des heures creuses (tarif bi-horaire). Le week-end, c'est heures creuses toute la journée. Définis ta maison dans « Retour à la maison »." = "When you park the wheel at home in the evening with less than 70 %, a reminder at the start of off-peak hours (dual tariff). At weekends it's off-peak all day. Set your home in « Back home ».";
 "Quand un véhicule arrive par l'arrière : 2 bips, annonce vocale et alerte sur la montre. Bip aigu s'il est à moins de 20 m. Le radar ne doit pas être connecté en même temps à un compteur Garmin." = "When a vehicle approaches from behind: 2 beeps, voice announcement and a watch alert. High beep if it is closer than 20 m. The radar must not be connected to a Garmin computer at the same time.";
 "Quitter la sortie" = "Leave the ride";
 "Radar" = "Radar";
 "Radar arrière Garmin Varia" = "Garmin Varia rear radar";
 "Radar de pluie" = "Rain radar";
+"Rappel de charge en heures creuses" = "Off-peak charging reminder";
 "Rappel de stockage (2 semaines)" = "Storage reminder (2 weeks)";
+"Rappel quand la température change" = "Reminder when the temperature changes";
 "Rappel sécurité" = "Safety recall";
 "Rapport pour l'assurance" = "Report for the insurance";
 "Recherche des roues… Allume ta roue." = "Searching for wheels… Turn on your wheel.";
@@ -584,6 +606,8 @@
 "Résistance interne" = "Internal resistance";
 "Résultat" = "Result";
 "Résumé" = "Summary";
+"Résumé vidéo" = "Video highlights";
+"Résumé vidéo automatique" = "Automatic video highlights";
 "SMS" = "Text message";
 "SOS lumineux après une chute (la nuit)" = "Light SOS after a fall (at night)";
 "Sans app montre : l'écran « À l'écoute » de la Watch affiche la vitesse. Lecture/Pause = brider ou débrider (appuie 2 fois pour confirmer), Suivant = klaxon, Précédent = annonce vocale. La télécommande met ta musique en pause tant que la roue est connectée : désactive-la si tu écoutes de la musique." = "No watch app needed: the Watch's « Now Playing » screen shows your speed. Play/Pause = limit or unlock (press twice to confirm), Next = horn, Previous = voice announcement. The remote pauses your music while the wheel is connected: turn it off if you listen to music.";
@@ -600,6 +624,7 @@
 "Signal actuel" = "Current signal";
 "Signaler un danger ici" = "Report a hazard here";
 "Siri : « Appliquer un profil de conduite » dans Raccourcis, ou bouton Action › Raccourci › LynxDash." = "Siri: « Apply a riding profile » in Shortcuts, or Action button › Shortcut › LynxDash.";
+"Sirène forte 1 min, phare stroboscopique, position en direct et alerte à ton contact d'urgence (ntfy + SMS). Aussi : « Dis Siri, alerte panique avec LynxDash », ou 4 appuis sur le bouton guidon." = "Loud siren 1 min, strobe headlight, live position and alert to your emergency contact (ntfy + SMS). Also: « Hey Siri, alerte panique avec LynxDash », or 4 presses on the handlebar button.";
 "Site web" = "Website";
 "Son moteur virtuel" = "Virtual engine sound";
 "Sortie audio actuelle" = "Current audio output";
@@ -615,6 +640,8 @@
 "Supprimer le code personnel" = "Remove the personal code";
 "Sur la P6, seuls la limite de vitesse et la télémétrie sont confirmés. Les autres réglages de l'appli InMotion (phares, son, pédales, verrouillage…) arriveront après une capture Bluetooth de l'appli officielle." = "On the P6, only the speed limit and telemetry are confirmed. The InMotion app's other settings (lights, sound, pedals, lock…) will come after a Bluetooth capture of the official app.";
 "Sécurité" = "Safety";
+"Sécurité et confort" = "Safety and comfort";
+"Sécurité et confort : panique, pluie, pneus, heures creuses" = "Safety and comfort: panic, rain, tyres, off-peak";
 "Ta roue" = "Your wheel";
 "Tableau de bord" = "Dashboard";
 "Temps réel" = "Live";
@@ -672,6 +699,7 @@
 "Téléphone seulement" = "Phone only";
 "Un code personnel s'ajoute au code atelier (les deux fonctionnent). Il protège le débridage, l'antivol et la vitesse maximale. Stocké dans le trousseau sécurisé de l'iPhone." = "A personal code adds to the workshop code (both work). It protects unlocking, the anti-theft and the max speed. Stored in the iPhone's secure keychain.";
 "Un gros choc en roulant (nid-de-poule, bordure) est ajouté sur la carte. En approchant d'un danger connu, l'appli te prévient à voix haute. Les dangers sont partagés avec ton club (ou avec tous les utilisateurs de l'appli sans club), sans ton nom, et s'effacent après 3 semaines." = "A hard impact while riding (pothole, kerb) is added to the map. When you approach a known hazard, the app warns you out loud. Hazards are shared with your club (or with all users without a club), without your name, and expire after 3 weeks.";
+"Un pneu perd environ 0,1 bar quand la température baisse de 10 °C. L'appli te prévient quand l'écart devient important." = "A tyre loses about 0.1 bar when the temperature drops by 10 °C. The app warns you when the difference becomes large.";
 "Une chaîne YouTube : https://www.youtube.com/feeds/videos.xml?channel_id=… — un sujet du forum ou un blog de marque : son adresse RSS." = "A YouTube channel: https://www.youtube.com/feeds/videos.xml?channel_id=… — a forum thread or brand blog: its RSS address.";
 "Une résistance qui grimpe au fil des semaines signale des cellules qui vieillissent ou un connecteur qui chauffe." = "A resistance that climbs over the weeks points to aging cells or a connector heating up.";
 "Usure" = "Wear";

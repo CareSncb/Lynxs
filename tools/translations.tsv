@@ -730,3 +730,31 @@ Aujourd'hui	Vandaag	Today
 Météo indisponible (pas de position ou pas de réseau).	Weer niet beschikbaar (geen positie of geen netwerk).	Weather unavailable (no position or no network).
 Notification chaque matin	Elke ochtend een melding	Notification every morning
 Envoyée une fois par jour, entre 6 h et 10 h, quand iOS laisse l'appli se réveiller (ou dès que tu l'ouvres). Météo : Open-Meteo, autour de ta maison.	Eén keer per dag verstuurd, tussen 6 en 10 uur, wanneer iOS de app laat ontwaken (of zodra je ze opent). Weer: Open-Meteo, rond je huis.	Sent once a day, between 6 and 10 am, when iOS lets the app wake up (or as soon as you open it). Weather: Open-Meteo, around your home.
+Résumé vidéo automatique	Automatische videosamenvatting	Automatic video highlights
+Carte de l'effort (PWM)	Inspanningskaart (PWM)	Effort map (PWM)
+Sécurité et confort : panique, pluie, pneus, heures creuses	Veiligheid en comfort: paniek, regen, banden, daluren	Safety and comfort: panic, rain, tyres, off-peak
+Sécurité et confort	Veiligheid en comfort	Safety and comfort
+Alerte panique	Paniekalarm	Panic alert
+Arrêter l'alerte	Alarm stoppen	Stop the alert
+Maintiens…	Houd ingedrukt…	Keep holding…
+Maintiens 2 s pour l'alerte panique	Houd 2 s ingedrukt voor het paniekalarm	Hold 2 s for the panic alert
+Sirène forte 1 min, phare stroboscopique, position en direct et alerte à ton contact d'urgence (ntfy + SMS). Aussi : « Dis Siri, alerte panique avec LynxDash », ou 4 appuis sur le bouton guidon.	Luide sirene 1 min, stroboscopische koplamp, live positie en waarschuwing naar je noodcontact (ntfy + sms). Ook: « Hé Siri, alerte panique avec LynxDash » of 4 keer op de stuurknop.	Loud siren 1 min, strobe headlight, live position and alert to your emergency contact (ntfy + SMS). Also: « Hey Siri, alerte panique avec LynxDash », or 4 presses on the handlebar button.
+Mode pluie automatique	Automatische regenmodus	Automatic rain mode
+Pédales souples sous la pluie (à l'arrêt)	Zachte pedalen bij regen (bij stilstand)	Soft pedals in the rain (when stopped)
+Mode pluie actif	Regenmodus actief	Rain mode active
+Quand le radar détecte de la pluie à ta position : annonce, alarmes avancées de 8 points, et pédales souples au prochain arrêt (jamais en roulant). Fin après 30 min sans pluie.	Als de radar regen op je positie ziet: melding, alarmen 8 punten vroeger en zachte pedalen bij de volgende stop (nooit tijdens het rijden). Stopt na 30 min zonder regen.	When the radar detects rain at your position: announcement, alarms 8 points earlier, and soft pedals at the next stop (never while riding). Ends after 30 min without rain.
+Je viens de gonfler mon pneu	Ik heb net mijn band opgepompt	I just inflated my tyre
+Noté ✓	Genoteerd ✓	Noted ✓
+Gonflé le	Opgepompt op	Inflated on
+Pression estimée aujourd'hui	Geschatte druk vandaag	Estimated pressure today
+Rappel quand la température change	Herinnering bij temperatuurwijziging	Reminder when the temperature changes
+Pression des pneus	Bandenspanning	Tyre pressure
+Un pneu perd environ 0,1 bar quand la température baisse de 10 °C. L'appli te prévient quand l'écart devient important.	Een band verliest ongeveer 0,1 bar als de temperatuur 10 °C daalt. De app waarschuwt als het verschil groot wordt.	A tyre loses about 0.1 bar when the temperature drops by 10 °C. The app warns you when the difference becomes large.
+Rappel de charge en heures creuses	Laadherinnering in daluren	Off-peak charging reminder
+Quand tu gares la roue à la maison le soir avec moins de 70 %, rappel à l'heure des heures creuses (tarif bi-horaire). Le week-end, c'est heures creuses toute la journée. Définis ta maison dans « Retour à la maison ».	Als je het wiel 's avonds thuis parkeert met minder dan 70 %, herinnering bij het begin van de daluren (tweevoudig tarief). In het weekend is het de hele dag daltarief. Stel je huis in bij « Terug naar huis ».	When you park the wheel at home in the evening with less than 70 %, a reminder at the start of off-peak hours (dual tariff). At weekends it's off-peak all day. Set your home in « Back home ».
+Et si j'avais roulé à 22 km/h ?	Wat als ik 22 km/u had gereden?	What if I had ridden at 22 km/h?
+Résumé vidéo	Videosamenvatting	Video highlights
+Choisir la vidéo filmée pendant ce trajet	Kies de video die tijdens deze rit is gefilmd	Choose the video filmed during this ride
+Partager le résumé	Samenvatting delen	Share the highlights
+Enregistrer dans Photos	Opslaan in Foto's	Save to Photos
+Filme ta sortie avec l'appareil photo de l'iPhone (sur le torse ou le guidon). L'appli retrouve les meilleurs moments (pointes de vitesse, accélérations, effort) grâce à l'heure de la vidéo, garde jusqu'à 10 passages de 6 s et incruste la vitesse, le PWM et la batterie.	Film je rit met de camera van de iPhone (op de borst of het stuur). De app vindt de beste momenten (topsnelheid, versnellingen, inspanning) via het tijdstip van de video, houdt tot 10 fragmenten van 6 s en toont snelheid, PWM en batterij in beeld.	Film your ride with the iPhone camera (on your chest or handlebar). The app finds the best moments (top speed, accelerations, effort) using the video's time, keeps up to 10 clips of 6 s and overlays speed, PWM and battery.

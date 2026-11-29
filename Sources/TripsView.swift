@@ -70,6 +70,9 @@ struct TripsView: View {
                     NavigationLink { StopLearningView() } label: {
                         Label("Feux rouges et meilleur itinéraire", systemImage: "light.beacon.max.fill")
                     }
+                    NavigationLink { EffortMapView() } label: {
+                        Label("Carte de l'effort (PWM)", systemImage: "flame")
+                    }
                     NavigationLink { OutfitView() } label: {
                         Label("Tenue du jour et meilleur créneau", systemImage: "cloud.sun.fill")
                     }
@@ -236,12 +239,17 @@ struct TripDetailView: View {
                 NavigationLink { OverlayVideoView(trip: trip) } label: {
                     Label("Vidéo de télémétrie à incruster", systemImage: "film.stack")
                 }
+                NavigationLink { HighlightReelView(trip: trip) } label: {
+                    Label("Résumé vidéo automatique", systemImage: "film")
+                }
                 if trip.coordinates.count > 1 {
                     NavigationLink { PostcardView(trip: trip) } label: {
                         Label("Carte postale du trajet", systemImage: "photo.artframe")
                     }
                 }
             }
+
+            WhatIfSection(trip: trip)
 
             Section("Résumé") {
                 row("Distance", String(format: "%.2f km", trip.distance))

@@ -97,7 +97,10 @@ final class HandlebarButton: ObservableObject {
     private func fire() {
         let n = presses
         presses = 0
-        if n >= 3 {
+        if n >= 4 {
+            Panic.shared.trigger()
+            lastPress = "Alerte panique"
+        } else if n == 3 {
             Intercom.shared.toggleTalk()
             lastPress = Intercom.shared.pushed ? "Intercom : tu parles" : "Intercom"
         } else if n == 2 {

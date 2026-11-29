@@ -233,6 +233,7 @@ final class RainAlert: ObservableObject {
             return await Self.rainAt(c, host: host, path: path)
         }
         guard let nowFrame = past.first, let now = await rainy(nowFrame) else { return }
+        await MainActor.run { RainMode.shared.update(raining: now) }
         guard !now else { return }        // il pleut déjà : pas d'annonce
         for f in future {
             guard let t = f["time"] as? Double, let wet = await rainy(f), wet else { continue }

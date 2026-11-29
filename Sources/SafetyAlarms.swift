@@ -44,7 +44,7 @@ final class SafetyAlarms: ObservableObject {
         if let load = Self.load(d, cells: manager.cellCount) {
             let m = max(0, 100 - load)
             margin = m
-            let threshold = Prefs.marginAlarm > 0 ? Prefs.marginAlarm + WinterMode.shared.extraMargin + PayloadEstimator.shared.extraMargin : 0
+            let threshold = Prefs.marginAlarm > 0 ? Prefs.marginAlarm + WinterMode.shared.extraMargin + PayloadEstimator.shared.extraMargin + RainMode.shared.extraMargin : 0
             if threshold > 0, m < threshold, abs(d.speed) > 5 {
                 level = max(level, min(1, (threshold - m) / threshold))
             }
