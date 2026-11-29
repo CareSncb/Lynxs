@@ -820,3 +820,18 @@ Moteur	Motor	Motor
 La vitesse maximale n'est pas réglable ici : elle reste fixée par le bridage 25 km/h de l'appli.	De maximumsnelheid is hier niet instelbaar: ze blijft vastgelegd door de 25 km/u-begrenzing van de app.	Max speed can't be set here: it stays fixed by the app's 25 km/h limiter.
 Appliquer %lld modification(s)	%lld wijziging(en) toepassen	Apply %lld change(s)
 Annuler	Annuleren	Cancel
+Pic de courant moteur	Piekstroom motor	Motor peak current
+Courant de charge	Laadstroom	Charge current
+Température MOSFET	MOSFET-temperatuur	MOSFET temperature
+Température de la puce	Chiptemperatuur	Chip temperature
+Inclinaison latérale	Zijwaartse helling	Side tilt
+Vitesse max	Max. snelheid	Max speed
+Bridée à %lld km/h	Begrensd op %lld km/u	Limited to %lld km/h
+Vitesse max (tiltback)	Max. snelheid (tiltback)	Max speed (tiltback)
+Mode haute vitesse	Hogesnelheidsmodus	High-speed mode
+Vitesse	Snelheid	Speed
+Réglables seulement quand le casque a débridé la roue. Au rebridage, le mode haute vitesse est coupé et la roue revient à 25 km/h.	Alleen instelbaar wanneer de helm het wiel heeft vrijgegeven. Bij het opnieuw begrenzen wordt de hogesnelheidsmodus uitgeschakeld en gaat het wiel terug naar 25 km/u.	Only adjustable once the helmet has unlocked the wheel. When re-limited, high-speed mode is turned off and the wheel goes back to 25 km/h.
+Surplus de fin de charge	Extra eindlaadspanning	End-of-charge offset
+Tension de fin de charge	Eindlaadspanning	End-of-charge voltage
+Charge	Laden	Charging
+Ne dépasse jamais la tension maximale des cellules (4,2 V × nombre de cellules en série).	Overschrijd nooit de maximale celspanning (4,2 V × aantal cellen in serie).	Never exceed the cells' maximum voltage (4.2 V × number of cells in series).

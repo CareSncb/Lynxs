@@ -106,6 +106,7 @@
 "Brider la roue à 25 km/h ?" = "Limit the wheel to 25 km/h?";
 "Bridée définitivement en atelier" = "Permanently limited by the workshop";
 "Bridée définitivement à 25 km/h" = "Permanently limited to 25 km/h";
+"Bridée à %lld km/h" = "Limited to %lld km/h";
 "Bridée à 25 km/h" = "Limited to 25 km/h";
 "C'est prêt ! Touche « Terminer »." = "All set! Tap « Finish ».";
 "CO₂ évité" = "CO₂ avoided";
@@ -145,6 +146,7 @@
 "Changer de lien" = "Change link";
 "Changer la photo" = "Change the photo";
 "Chaque participant entre le même code (ex. ride-bruxelles-0612). La position, la vitesse et la batterie sont partagées toutes les 10 s via le service gratuit ntfy.sh, tant que la sortie est active. Choisis un code difficile à deviner." = "Every participant enters the same code (e.g. ride-brussels-0612). Location, speed and battery are shared every 10 s through the free ntfy.sh service while the ride is active. Pick a code that's hard to guess.";
+"Charge" = "Charging";
 "Charge (BMS de la roue)" = "Charge (wheel BMS)";
 "Charge en plus estimée" = "Estimated extra load";
 "Charge et coût" = "Charging and cost";
@@ -205,6 +207,7 @@
 "Couper l'intercom" = "Turn off intercom";
 "Couper la sirène" = "Stop the siren";
 "Courant batterie" = "Battery current";
+"Courant de charge" = "Charge current";
 "Courant de phase max" = "Max phase current";
 "Courant moteur" = "Motor current";
 "Coût moyen" = "Average cost";
@@ -336,6 +339,7 @@
 "Incident" = "Incident";
 "Incidents" = "Incidents";
 "Inclinaison des pédales" = "Pedal tilt";
+"Inclinaison latérale" = "Side tilt";
 "Inclure les profils de conduite" = "Include riding profiles";
 "Infos (horaires, consommation…)" = "Info (opening hours, food & drinks…)";
 "Installe-la ensuite comme d'habitude (Signulous, Sideloadly…). Tes réglages et trajets sont conservés." = "Then install it as usual (Signulous, Sideloadly…). Your settings and rides are kept.";
@@ -434,6 +438,7 @@
 "Mode autorisé sur la voie publique en Belgique (engin de déplacement motorisé)" = "Mode allowed on public roads in Belgium (personal light electric vehicle)";
 "Mode basse vitesse" = "Low-speed mode";
 "Mode des pédales" = "Pedal mode";
+"Mode haute vitesse" = "High-speed mode";
 "Mode pluie actif" = "Rain mode active";
 "Mode pluie automatique" = "Automatic rain mode";
 "Mode transport (coupe le moteur à l'arrêt)" = "Transport mode (motor off when stopped)";
@@ -449,6 +454,7 @@
 "Médiane du modèle" = "Model median";
 "Météo du jour…" = "Today's weather…";
 "Météo indisponible (pas de position ou pas de réseau)." = "Weather unavailable (no position or no network).";
+"Ne dépasse jamais la tension maximale des cellules (4,2 V × nombre de cellules en série)." = "Never exceed the cells' maximum voltage (4.2 V × number of cells in series).";
 "Ne pas toucher" = "Don't change";
 "Ne plus être suivi par l'atelier" = "Stop being tracked by the workshop";
 "News" = "News";
@@ -533,6 +539,7 @@
 "Phare automatique (coucher du soleil)" = "Automatic headlight (sunset)";
 "Phare automatique en tunnel" = "Automatic headlight in tunnels";
 "Phare éteint" = "Headlight off";
+"Pic de courant moteur" = "Motor peak current";
 "Pièce ou prestation" = "Part or service";
 "Place-toi à la distance voulue (5 à 10 m) et regarde le signal actuel : règle le seuil juste au-dessus." = "Stand at the desired distance (5 to 10 m) and check the current signal: set the threshold just above it.";
 "Plus forte chute / cellule" = "Largest drop / cell";
@@ -641,6 +648,7 @@
 "Rugueux" = "Rough";
 "Rumeur" = "Rumour";
 "Rédaction du journal…" = "Writing the logbook…";
+"Réglables seulement quand le casque a débridé la roue. Au rebridage, le mode haute vitesse est coupé et la roue revient à 25 km/h." = "Only adjustable once the helmet has unlocked the wheel. When re-limited, high-speed mode is turned off and the wheel goes back to 25 km/h.";
 "Réglages" = "Settings";
 "Réglages Nosfet" = "Nosfet settings";
 "Réglages appliqués ✓" = "Settings applied ✓";
@@ -693,16 +701,20 @@
 "Supprimer" = "Delete";
 "Supprimer le code personnel" = "Remove the personal code";
 "Sur la P6, seuls la limite de vitesse et la télémétrie sont confirmés. Les autres réglages de l'appli InMotion (phares, son, pédales, verrouillage…) arriveront après une capture Bluetooth de l'appli officielle." = "On the P6, only the speed limit and telemetry are confirmed. The InMotion app's other settings (lights, sound, pedals, lock…) will come after a Bluetooth capture of the official app.";
+"Surplus de fin de charge" = "End-of-charge offset";
 "Sécurité" = "Safety";
 "Sécurité et confort" = "Safety and comfort";
 "Sécurité et confort : panique, pluie, pneus, heures creuses" = "Safety and comfort: panic, rain, tyres, off-peak";
 "Ta roue" = "Your wheel";
 "Tableau de bord" = "Dashboard";
 "Temps réel" = "Live";
+"Température MOSFET" = "MOSFET temperature";
+"Température de la puce" = "Chip temperature";
 "Températures : " = "Temperatures:";
 "Tension" = "Voltage";
 "Tension (V) et courant (A)" = "Voltage (V) and current (A)";
 "Tension au repos" = "Resting voltage";
+"Tension de fin de charge" = "End-of-charge voltage";
 "Tension mini" = "Min voltage";
 "Tension mini en charge" = "Min voltage under load";
 "Tenue du jour" = "Today's outfit";
@@ -771,6 +783,7 @@
 "Vitesse" = "Speed";
 "Vitesse et PWM" = "Speed and PWM";
 "Vitesse max" = "Max speed";
+"Vitesse max (tiltback)" = "Max speed (tiltback)";
 "Vitesse maximale et débridage" = "Max speed and unlocking";
 "Voir l'endroit" = "See the spot";
 "Voir l'endroit sur Plans" = "See the spot in Maps";

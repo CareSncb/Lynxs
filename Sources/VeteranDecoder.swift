@@ -16,6 +16,7 @@ final class VeteranDecoder: WheelProtocol {
     /// Dernier niveau de charge donné par le BMS (page 2, octet 50) et réglages (page 8).
     private(set) var bmsSOC: Double?
     private(set) var config: [Int]?
+    private var page4: (mos: Double, chip: Double, roll: Double, charge: Double, peak: Double)?
     private(set) var configDate: Date?
     private var events: [VeteranEvent] = []
     /// BMS intelligent (Lynx = modèle 5, Sherman L = 6, Lynx S = 9…) : 2 packs, jusqu'à 42 cellules.
@@ -183,6 +184,10 @@ final class VeteranDecoder: WheelProtocol {
         if bmsSeen { d.bmsCells = bmsCells; d.bmsTemps = bmsTemps }
         parseNosfetPages(f)
         d.bmsSOC = bmsSOC
+        if let p = page4 {
+            d.mosTemp = p.mos; d.chipTemp = p.chip; d.rollAngle = p.roll
+            d.chargeCurrent = p.charge; d.phasePeak = p.peak
+        }
 
         d.batteryPercent = estimateBattery(voltage: d.voltage, cells: cellCount)
         if d.newProtocol, let entries = VeteranEvent.parse(frame: f) { events.append(contentsOf: entries) }
@@ -197,6 +202,10 @@ final class VeteranDecoder: WheelProtocol {
         case 2:
             let soc = Int(f[50])
             if (1...100).contains(soc) { bmsSOC = Double(soc) }
+        case 4:
+            // 47-49 heure système, 50 index journal, 51 cadence, 52 état batterie, puis int16 ×0,1
+            func s(_ o: Int) -> Double { Double(Bytes.s16be(f, o)) / 10 }
+            page4 = (s(55), s(57), s(53), s(59), s(61))
         case 8:
             config = Array(f[48..<72]).map(Int.init)
             configDate = Date()
@@ -206,10 +215,10 @@ final class VeteranDecoder: WheelProtocol {
 
     /// Trame de commande « LdAp » de l'appli Nosfet : en-tête, longueur totale (35), commande,
     /// catégorie, 24 octets (0x80 = ne pas modifier), CRC32 big-endian.
-    static func ldAp(command: UInt8, category: UInt8, values: [Int: Int] = [:]) -> [UInt8] {
-        var payload = [UInt8](repeating: 0x80, count: 24)
-        for (i, v) in values where i >= 0 && i < 24 { payload[i] = UInt8(truncatingIfNeeded: v) }
-        var f: [UInt8] = [0x4C, 0x64, 0x41, 0x70, 35, command, category] + payload
+    static func ldAp(command: UInt8, category: UInt8, values: [Int: Int] = [:], length: Int = 24) -> [UInt8] {
+        var payload = [UInt8](repeating: 0x80, count: length)
+        for (i, v) in values where i >= 0 && i < length { payload[i] = UInt8(truncatingIfNeeded: v) }
+        var f: [UInt8] = [0x4C, 0x64, 0x41, 0x70, UInt8(length + 11), command, category] + payload
         let c = crc32(f[0..<f.count])
         f += [UInt8(c >> 24 & 0xFF), UInt8(c >> 16 & 0xFF), UInt8(c >> 8 & 0xFF), UInt8(c & 0xFF)]
         return f

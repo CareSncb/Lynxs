@@ -448,7 +448,15 @@ final class BLEManager: NSObject, ObservableObject {
         eventLog = []
         eventLogDownloading = true
         lastEventDate = Date()
-        send(p.eventLogRequest())
+        if isNosfet {
+            // Appli Nosfet : catégorie 0, commande 128, octet 8 = 1 (début) / 255 (fin)
+            send([WheelCommand(VeteranDecoder.ldAp(command: 128, category: 0, values: [8: 1], length: 19))])
+        } else {
+            send(p.eventLogRequest())
+        }
+        defer {
+            if isNosfet { send([WheelCommand(VeteranDecoder.ldAp(command: 128, category: 0, values: [8: 255], length: 19))]) }
+        }
         // Fin quand plus rien n'arrive pendant 4 s (ou au bout de 2 minutes)
         let deadline = Date().addingTimeInterval(120)
         while Date() < deadline {
@@ -503,6 +511,16 @@ final class BLEManager: NSObject, ObservableObject {
     /// Écrit des réglages (index → valeur brute). Les index absents ne sont pas modifiés.
     func nosfetWrite(_ values: [Int: Int]) {
         guard isNosfet, state == .connected, !values.isEmpty else { return }
+        var values = values
+        let locked = isLimited || isPermanentlyLimited
+        if locked {
+            // Bridage 25 km/h : pas de mode haute vitesse ni de vitesse/alerte au-dessus de la limite
+            values[NosfetField.highSpeed.rawValue] = values[NosfetField.highSpeed.rawValue].map { _ in 0 }
+            values[NosfetField.tiltBack.rawValue] = nil
+            if let a = values[NosfetField.alertSpeed.rawValue] { values[NosfetField.alertSpeed.rawValue] = min(a, restrictedTarget) }
+        } else if let t = values[NosfetField.tiltBack.rawValue] {
+            normalLimit = t
+        }
         send([WheelCommand(VeteranDecoder.ldAp(command: 16, category: 2, values: values), delayAfter: 0.3)])
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) { self.nosfetRequestConfig() }
     }
@@ -819,6 +837,7 @@ final class BLEManager: NSObject, ObservableObject {
         case .engage:
             rememberNormalLimit()
             error = await setSpeedLimit(restrictedTarget)
+            if isNosfet { nosfetWrite([NosfetField.highSpeed.rawValue: 0]) }   // mode haute vitesse coupé au bridage
         case .release:
             guard let target = normalLimit else { return .failed("Limite d'origine inconnue") }
             if target == 0 && activeBrand == .begode {

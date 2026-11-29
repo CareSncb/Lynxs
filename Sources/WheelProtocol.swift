@@ -50,6 +50,13 @@ struct WheelData: Equatable {
     }
     /// Niveau de charge calculé par le BMS de la roue (Nosfet / Leaperkim récentes), %.
     var bmsSOC: Double?
+    /// Mesures supplémentaires Nosfet (page 4) : températures MOSFET / puce (°C), roulis (°),
+    /// courant de charge et pic de courant moteur (A).
+    var mosTemp: Double?
+    var chipTemp: Double?
+    var rollAngle: Double?
+    var chargeCurrent: Double?
+    var phasePeak: Double?
     var batteryPercent: Double = 0
     var chargeMode: Int = 0
     var pedalsMode: Int = 0

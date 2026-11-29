@@ -106,6 +106,7 @@
 "Brider la roue à 25 km/h ?" = "Wiel begrenzen op 25 km/u?";
 "Bridée définitivement en atelier" = "Definitief begrensd in de werkplaats";
 "Bridée définitivement à 25 km/h" = "Definitief begrensd op 25 km/u";
+"Bridée à %lld km/h" = "Begrensd op %lld km/u";
 "Bridée à 25 km/h" = "Begrensd op 25 km/u";
 "C'est prêt ! Touche « Terminer »." = "Klaar! Tik op « Klaar ».";
 "CO₂ évité" = "Vermeden CO₂";
@@ -145,6 +146,7 @@
 "Changer de lien" = "Link wijzigen";
 "Changer la photo" = "Foto wijzigen";
 "Chaque participant entre le même code (ex. ride-bruxelles-0612). La position, la vitesse et la batterie sont partagées toutes les 10 s via le service gratuit ntfy.sh, tant que la sortie est active. Choisis un code difficile à deviner." = "Elke deelnemer voert dezelfde code in (bv. ride-brussel-0612). Locatie, snelheid en batterij worden elke 10 s gedeeld via de gratis dienst ntfy.sh zolang de rit actief is. Kies een moeilijk te raden code.";
+"Charge" = "Laden";
 "Charge (BMS de la roue)" = "Lading (BMS van het wiel)";
 "Charge en plus estimée" = "Geschatte extra last";
 "Charge et coût" = "Opladen en kosten";
@@ -205,6 +207,7 @@
 "Couper l'intercom" = "Intercom uitschakelen";
 "Couper la sirène" = "Sirene uitzetten";
 "Courant batterie" = "Batterijstroom";
+"Courant de charge" = "Laadstroom";
 "Courant de phase max" = "Max. fasestroom";
 "Courant moteur" = "Motorstroom";
 "Coût moyen" = "Gemiddelde kosten";
@@ -336,6 +339,7 @@
 "Incident" = "Incident";
 "Incidents" = "Incidenten";
 "Inclinaison des pédales" = "Pedaalhelling";
+"Inclinaison latérale" = "Zijwaartse helling";
 "Inclure les profils de conduite" = "Rijprofielen meenemen";
 "Infos (horaires, consommation…)" = "Info (openingsuren, consumptie…)";
 "Installe-la ensuite comme d'habitude (Signulous, Sideloadly…). Tes réglages et trajets sont conservés." = "Installeer ze daarna zoals gewoonlijk (Signulous, Sideloadly…). Je instellingen en ritten blijven bewaard.";
@@ -434,6 +438,7 @@
 "Mode autorisé sur la voie publique en Belgique (engin de déplacement motorisé)" = "Modus toegestaan op de openbare weg in België (gemotoriseerd voortbewegingstoestel)";
 "Mode basse vitesse" = "Lagesnelheidsmodus";
 "Mode des pédales" = "Pedaalmodus";
+"Mode haute vitesse" = "Hogesnelheidsmodus";
 "Mode pluie actif" = "Regenmodus actief";
 "Mode pluie automatique" = "Automatische regenmodus";
 "Mode transport (coupe le moteur à l'arrêt)" = "Transportmodus (motor uit bij stilstand)";
@@ -449,6 +454,7 @@
 "Médiane du modèle" = "Mediaan van het model";
 "Météo du jour…" = "Weer van vandaag…";
 "Météo indisponible (pas de position ou pas de réseau)." = "Weer niet beschikbaar (geen positie of geen netwerk).";
+"Ne dépasse jamais la tension maximale des cellules (4,2 V × nombre de cellules en série)." = "Overschrijd nooit de maximale celspanning (4,2 V × aantal cellen in serie).";
 "Ne pas toucher" = "Niet wijzigen";
 "Ne plus être suivi par l'atelier" = "Niet meer gevolgd worden door de werkplaats";
 "News" = "Nieuws";
@@ -533,6 +539,7 @@
 "Phare automatique (coucher du soleil)" = "Automatische koplamp (zonsondergang)";
 "Phare automatique en tunnel" = "Automatische koplamp in tunnels";
 "Phare éteint" = "Koplamp uit";
+"Pic de courant moteur" = "Piekstroom motor";
 "Pièce ou prestation" = "Onderdeel of dienst";
 "Place-toi à la distance voulue (5 à 10 m) et regarde le signal actuel : règle le seuil juste au-dessus." = "Ga op de gewenste afstand staan (5 à 10 m) en kijk naar het signaal: stel de drempel net erboven in.";
 "Plus forte chute / cellule" = "Grootste val / cel";
@@ -641,6 +648,7 @@
 "Rugueux" = "Ruw";
 "Rumeur" = "Gerucht";
 "Rédaction du journal…" = "Logboek wordt geschreven…";
+"Réglables seulement quand le casque a débridé la roue. Au rebridage, le mode haute vitesse est coupé et la roue revient à 25 km/h." = "Alleen instelbaar wanneer de helm het wiel heeft vrijgegeven. Bij het opnieuw begrenzen wordt de hogesnelheidsmodus uitgeschakeld en gaat het wiel terug naar 25 km/u.";
 "Réglages" = "Instellingen";
 "Réglages Nosfet" = "Nosfet-instellingen";
 "Réglages appliqués ✓" = "Instellingen toegepast ✓";
@@ -693,16 +701,20 @@
 "Supprimer" = "Verwijderen";
 "Supprimer le code personnel" = "Persoonlijke code verwijderen";
 "Sur la P6, seuls la limite de vitesse et la télémétrie sont confirmés. Les autres réglages de l'appli InMotion (phares, son, pédales, verrouillage…) arriveront après une capture Bluetooth de l'appli officielle." = "Op de P6 zijn enkel de snelheidslimiet en de telemetrie bevestigd. De andere instellingen van de InMotion-app (lichten, geluid, pedalen, vergrendeling…) volgen na een Bluetooth-opname van de officiële app.";
+"Surplus de fin de charge" = "Extra eindlaadspanning";
 "Sécurité" = "Veiligheid";
 "Sécurité et confort" = "Veiligheid en comfort";
 "Sécurité et confort : panique, pluie, pneus, heures creuses" = "Veiligheid en comfort: paniek, regen, banden, daluren";
 "Ta roue" = "Jouw wiel";
 "Tableau de bord" = "Dashboard";
 "Temps réel" = "Realtime";
+"Température MOSFET" = "MOSFET-temperatuur";
+"Température de la puce" = "Chiptemperatuur";
 "Températures : " = "Temperaturen: ";
 "Tension" = "Spanning";
 "Tension (V) et courant (A)" = "Spanning (V) en stroom (A)";
 "Tension au repos" = "Rustspanning";
+"Tension de fin de charge" = "Eindlaadspanning";
 "Tension mini" = "Min. spanning";
 "Tension mini en charge" = "Min. spanning onder belasting";
 "Tenue du jour" = "Outfit van de dag";
@@ -771,6 +783,7 @@
 "Vitesse" = "Snelheid";
 "Vitesse et PWM" = "Snelheid en PWM";
 "Vitesse max" = "Topsnelheid";
+"Vitesse max (tiltback)" = "Max. snelheid (tiltback)";
 "Vitesse maximale et débridage" = "Maximumsnelheid en ontgrendelen";
 "Voir l'endroit" = "Plek bekijken";
 "Voir l'endroit sur Plans" = "Plek bekijken in Kaarten";

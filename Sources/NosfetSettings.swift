@@ -6,7 +6,7 @@ enum NosfetField: Int, CaseIterable {
     case headLight = 0, clearTrip = 1, pedalMode = 2, pedalRange = 3, pedalAngle = 4,
          tiltBack = 5, highPWM = 6, alertSpeed = 7, backlight = 8, levelCalib = 9,
          transport = 10, imperial = 11, voltCorrection = 12, lowSpeed = 13, highSpeed = 14,
-         sideTilt = 15, volume = 16, chargeOffset = 17, accelAssist = 19, sprint = 21, overVolt = 22
+         sideTilt = 15, volume = 16, chargeOffset = 17, chargeBase = 18, accelAssist = 19, sprint = 21, overVolt = 22
 
     var signed: Bool { self == .pedalAngle || self == .voltCorrection }
 
@@ -135,6 +135,11 @@ struct NosfetLiveSection: View {
             }
             if let s = ble.data.bmsSOC { LabeledContent("Charge (BMS de la roue)", value: String(format: "%.0f %%", s)) }
             LabeledContent("Courant moteur", value: String(format: "%.1f A", ble.data.phaseCurrent))
+            if let p = ble.data.phasePeak { LabeledContent("Pic de courant moteur", value: String(format: "%.1f A", p)) }
+            if let c = ble.data.chargeCurrent, ble.data.isCharging { LabeledContent("Courant de charge", value: String(format: "%.1f A", c)) }
+            if let m = ble.data.mosTemp { LabeledContent("Température MOSFET", value: String(format: "%.1f °C", m)) }
+            if let c = ble.data.chipTemp { LabeledContent("Température de la puce", value: String(format: "%.1f °C", c)) }
+            if let r = ble.data.rollAngle { LabeledContent("Inclinaison latérale", value: String(format: "%.1f°", r)) }
         }
     }
 }
@@ -170,8 +175,8 @@ struct NosfetLevelView: View {
     }
 }
 
-/// Réglages avancés (menu atelier) : alertes, PWM, assistance, correction de tension.
-/// La vitesse max reste gérée par le bridage 25 km/h de l'appli.
+/// Réglages avancés (menu atelier) : vitesse (seulement débridé au casque), alertes, PWM,
+/// assistance, correction de tension, fin de charge.
 struct NosfetExpertView: View {
     @EnvironmentObject var ble: BLEManager
     @State private var pending: [Int: Int] = [:]
@@ -184,8 +189,21 @@ struct NosfetExpertView: View {
                     if ble.isNosfet { Button("Relire") { ble.nosfetRequestConfig() } }
                 }
             } else {
+                let locked = ble.isLimited || ble.isPermanentlyLimited
                 Section {
-                    NosfetStepper(title: "Alerte de vitesse", field: .alertSpeed, range: 10...max(10, ble.restrictedTarget), unit: " km/h", pending: $pending)
+                    if locked {
+                        LabeledContent("Vitesse max", value: "Bridée à \(ble.restrictedTarget) km/h")
+                    } else {
+                        NosfetStepper(title: "Vitesse max (tiltback)", field: .tiltBack, range: 10...120, unit: " km/h", pending: $pending)
+                        Toggle("Mode haute vitesse", isOn: Binding(
+                            get: { (pending[NosfetField.highSpeed.rawValue] ?? NosfetField.highSpeed.value(ble.nosfetConfig) ?? 0) == 1 },
+                            set: { pending[NosfetField.highSpeed.rawValue] = $0 ? 1 : 0 }))
+                    }
+                } header: { Text("Vitesse") } footer: {
+                    Text("Réglables seulement quand le casque a débridé la roue. Au rebridage, le mode haute vitesse est coupé et la roue revient à 25 km/h.")
+                }
+                Section {
+                    NosfetStepper(title: "Alerte de vitesse", field: .alertSpeed, range: 10...(locked ? max(10, ble.restrictedTarget) : 120), unit: " km/h", pending: $pending)
                     NosfetStepper(title: "Alerte PWM", field: .highPWM, range: 30...100, step: 5, unit: " %", pending: $pending)
                     NosfetStepper(title: "Alerte surtension", field: .overVolt, range: 80...125, step: 5, unit: " %", pending: $pending)
                 } header: { Text("Alertes") }
@@ -193,8 +211,15 @@ struct NosfetExpertView: View {
                     NosfetStepper(title: "Assistance à l'accélération", field: .accelAssist, range: 0...100, step: 5, unit: " %", pending: $pending)
                     NosfetStepper(title: "Intensité du sprint", field: .sprint, range: 0...100, step: 5, unit: " %", pending: $pending)
                     NosfetStepper(title: "Correction de tension", field: .voltCorrection, range: -15...15, unit: " V", scale: 0.1, pending: $pending)
-                } header: { Text("Moteur") } footer: {
-                    Text("La vitesse maximale n'est pas réglable ici : elle reste fixée par le bridage 25 km/h de l'appli.")
+                } header: { Text("Moteur") }
+                Section {
+                    NosfetStepper(title: "Surplus de fin de charge", field: .chargeOffset, range: 0...120, unit: " V", scale: 0.1, pending: $pending)
+                    if let base = NosfetField.chargeBase.value(ble.nosfetConfig), base > 0 {
+                        let off = pending[NosfetField.chargeOffset.rawValue] ?? NosfetField.chargeOffset.value(ble.nosfetConfig) ?? 0
+                        LabeledContent("Tension de fin de charge", value: String(format: "%.1f V", Double(base) + Double(off) / 10))
+                    }
+                } header: { Text("Charge") } footer: {
+                    Text("Ne dépasse jamais la tension maximale des cellules (4,2 V × nombre de cellules en série).")
                 }
                 Section { NosfetApplyRow(pending: $pending) }
             }
