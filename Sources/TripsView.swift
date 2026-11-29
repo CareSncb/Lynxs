@@ -70,6 +70,12 @@ struct TripsView: View {
                     NavigationLink { StopLearningView() } label: {
                         Label("Feux rouges et meilleur itinéraire", systemImage: "light.beacon.max.fill")
                     }
+                    NavigationLink { OutfitView() } label: {
+                        Label("Tenue du jour et meilleur créneau", systemImage: "cloud.sun.fill")
+                    }
+                    NavigationLink { LitRouteView() } label: {
+                        Label("Itinéraire éclairé (nuit)", systemImage: "lightbulb.max.fill")
+                    }
                     NavigationLink { JournalView() } label: {
                         Label("Journal de bord", systemImage: "book.fill")
                     }

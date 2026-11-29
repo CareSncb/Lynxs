@@ -461,7 +461,8 @@ final class BLEManager: NSObject, ObservableObject {
     // MARK: - Commandes de réglage
 
     var supportsSpecialLight: Bool { proto?.supportsSpecialLight ?? false }
-    var supportsLight: Bool { !(proto?.lightCommands(.on).isEmpty ?? true) }
+    // InMotion : la commande part par sa file d'attente → ne pas l'appeler juste pour tester
+    var supportsLight: Bool { proto is InMotionProtocol ? true : !(proto?.lightCommands(.on).isEmpty ?? true) }
     var supportsPedals: Bool { !(proto?.pedalsCommands(.medium).isEmpty ?? true) }
     var specialLightLabel: String { proto?.specialLightLabel ?? "" }
 

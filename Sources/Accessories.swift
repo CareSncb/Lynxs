@@ -283,6 +283,11 @@ struct AccessoriesView: View {
             }
 
             Section {
+                Toggle("SOS lumineux après une chute (la nuit)", isOn: Binding(get: { LightSOS.shared.enabled }, set: { LightSOS.shared.enabled = $0 }))
+            } footer: {
+                Text("Si une chute est détectée la nuit, le phare de la roue clignote en SOS (· · · — — — · · ·) jusqu'à « Je vais bien », 15 min maximum. Nécessite la détection de chute activée.")
+            }
+            Section {
                 Toggle("Volume des annonces selon la vitesse", isOn: $autoVolume)
             } footer: {
                 Text("Plus tu roules vite, plus les annonces vocales sont fortes pour couvrir le vent (le volume n'est jamais baissé).")

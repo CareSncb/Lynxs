@@ -83,6 +83,7 @@ final class SafetyMonitor: ObservableObject {
         notify(title: "Chute détectée ?", body: "\(reason). Ouvre LynxDash et touche « Je vais bien » sinon ton contact sera prévenu dans 30 s.")
         PhoneWatchBridge.shared.sendAlert("Chute détectée ? Touche « Je vais bien »")
         startSiren(seconds: 30)
+        LightSOS.shared.startIfDark()
         countdownTimer?.invalidate()
         countdownTimer = Timer.scheduledTimer(withTimeInterval: 1, repeats: true) { [weak self] timer in
             guard let self, let c = self.fallCountdown else { timer.invalidate(); return }
@@ -100,6 +101,7 @@ final class SafetyMonitor: ObservableObject {
         countdownTimer?.invalidate()
         fallCountdown = nil
         stopSiren()
+        LightSOS.shared.stop()
     }
 
     private func sendFallAlert(reason: String) {

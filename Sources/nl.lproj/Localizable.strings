@@ -68,6 +68,7 @@
 "Aucune news pour l'instant. Tire vers le bas pour actualiser." = "Nog geen nieuws. Trek naar beneden om te vernieuwen.";
 "Aucune roue enregistrée" = "Geen wielen opgeslagen";
 "Aucune sortie prévue." = "Geen ritten gepland.";
+"Aujourd'hui" = "Vandaag";
 "Automatique" = "Automatisch";
 "Autonomie" = "Bereik";
 "Autoriser la position" = "Locatie toestaan";
@@ -264,6 +265,7 @@
 "Envoyer le lien d'association" = "Koppellink versturen";
 "Envoyer par WhatsApp" = "Via WhatsApp versturen";
 "Envoyer par e-mail" = "Via e-mail versturen";
+"Envoyée une fois par jour, entre 6 h et 10 h, quand iOS laisse l'appli se réveiller (ou dès que tu l'ouvres). Météo : Open-Meteo, autour de ta maison." = "Eén keer per dag verstuurd, tussen 6 en 10 uur, wanneer iOS de app laat ontwaken (of zodra je ze opent). Weer: Open-Meteo, rond je huis.";
 "Erreurs uniquement" = "Alleen fouten";
 "Est-ce que j'y arrive ?" = "Kom ik er?";
 "Estimation à partir de la tension et du courant envoyés par la roue (le courant batterie est déduit du courant de phase et du PWM quand la roue ne l'envoie pas). C'est un indicateur de tendance, pas une mesure de laboratoire." = "Schatting op basis van de spanning en stroom die het wiel doorstuurt (de batterijstroom wordt afgeleid uit de fasestroom en de PWM als het wiel hem niet stuurt). Het is een trendindicator, geen labometing.";
@@ -314,6 +316,8 @@
 "Itinéraire" = "Route";
 "Itinéraire vers le rendez-vous" = "Route naar de verzamelplaats";
 "Itinéraire à pied" = "Wandelroute";
+"Itinéraire éclairé" = "Verlichte route";
+"Itinéraire éclairé (nuit)" = "Verlichte route ('s nachts)";
 "Je ne viens plus" = "Ik kom niet meer";
 "Je vais bien" = "Alles in orde";
 "Je viens !" = "Ik kom!";
@@ -351,6 +355,7 @@
 "Leaperkim/Nosfet, Begode et Kingsong sont reconnues automatiquement. Déconnecte d'abord toute autre appli, comme EUC World." = "Leaperkim/Nosfet, Begode en Kingsong worden automatisch herkend. Verbreek eerst elke andere app, zoals EUC World.";
 "Les deux à la suite" = "Beide na elkaar";
 "Les infos de la roue (batterie, firmware, erreurs) seront jointes" = "De gegevens van het wiel (batterij, firmware, fouten) worden toegevoegd";
+"Les itinéraires possibles sont comparés à l'éclairage public renseigné dans OpenStreetMap. Une rue non renseignée compte pour moitié. Garde ton phare allumé même sur un itinéraire éclairé." = "De mogelijke routes worden vergeleken met de straatverlichting in OpenStreetMap. Een straat zonder gegevens telt voor de helft. Houd je koplamp aan, ook op een verlichte route.";
 "Les news sont vérifiées à l'ouverture, toutes les 30 minutes quand une roue est connectée, et quelques fois par heure en arrière-plan quand iOS le permet." = "Het nieuws wordt gecontroleerd bij het openen, elke 30 minuten als een wiel verbonden is, en enkele keren per uur op de achtergrond als iOS dat toelaat.";
 "Les réglages et fichiers de la sauvegarde remplacent ceux de cet iPhone." = "De instellingen en bestanden van de back-up vervangen die van deze iPhone.";
 "Les titres et résumés sont traduits en français sur ton iPhone. L'article complet s'ouvre sur le site d'origine : touche « aA » dans la barre d'adresse puis « Traduire en français »." = "Titels en samenvattingen worden op je iPhone vertaald. Het volledige artikel opent op de oorspronkelijke site: tik op « aA » in de adresbalk en dan op « Vertalen ».";
@@ -393,6 +398,8 @@
 "Motif" = "Reden";
 "Moyennes" = "Gemiddeld";
 "Médiane du modèle" = "Mediaan van het model";
+"Météo du jour…" = "Weer van vandaag…";
+"Météo indisponible (pas de position ou pas de réseau)." = "Weer niet beschikbaar (geen positie of geen netwerk).";
 "Ne pas toucher" = "Niet wijzigen";
 "Ne plus être suivi par l'atelier" = "Niet meer gevolgd worden door de werkplaats";
 "News" = "Nieuws";
@@ -406,6 +413,7 @@
 "Nom du défi" = "Naam van de uitdaging";
 "Normale" = "Normaal";
 "Notification Brider / Débrider" = "Melding Begrenzen / Ontgrendelen";
+"Notification chaque matin" = "Elke ochtend een melding";
 "Notifications des nouveautés" = "Meldingen bij nieuwigheden";
 "Nouveau code (4 à 6 chiffres)" = "Nieuwe code (4 tot 6 cijfers)";
 "Nouveau devis" = "Nieuwe offerte";
@@ -431,6 +439,7 @@
 "Ouvrir la caméra de direct" = "Live-camera openen";
 "Ouvrir les réglages iOS" = "iOS-instellingen openen";
 "Où est ma roue ?" = "Waar is mijn wiel?";
+"Où vas-tu ?" = "Waar ga je naartoe?";
 "PDF" = "Pdf";
 "PWM" = "PWM";
 "PWM max" = "Max. PWM";
@@ -512,6 +521,7 @@
 "Rappel sécurité" = "Veiligheidsterugroeping";
 "Rapport pour l'assurance" = "Rapport voor de verzekering";
 "Recherche des roues… Allume ta roue." = "Wielen zoeken… Zet je wiel aan.";
+"Recherche des rues éclairées…" = "Verlichte straten zoeken…";
 "Recommencer" = "Opnieuw";
 "Recommencer le calibrage" = "Kalibratie opnieuw starten";
 "Reconnecter mes roues" = "Mijn wielen opnieuw verbinden";
@@ -575,6 +585,7 @@
 "Résultat" = "Resultaat";
 "Résumé" = "Overzicht";
 "SMS" = "Sms";
+"SOS lumineux après une chute (la nuit)" = "Licht-SOS na een val ('s nachts)";
 "Sans app montre : l'écran « À l'écoute » de la Watch affiche la vitesse. Lecture/Pause = brider ou débrider (appuie 2 fois pour confirmer), Suivant = klaxon, Précédent = annonce vocale. La télécommande met ta musique en pause tant que la roue est connectée : désactive-la si tu écoutes de la musique." = "Zonder watch-app: het scherm « Speelt nu » van de Watch toont de snelheid. Afspelen/Pauze = begrenzen of ontgrendelen (druk 2 keer om te bevestigen), Volgende = claxon, Vorige = gesproken melding. De afstandsbediening pauzeert je muziek zolang het wiel verbonden is: schakel ze uit als je muziek luistert.";
 "Sans le casque, toutes les roues restent bridées à 25 km/h. Ces réglages n'existent que sur cet iPhone." = "Zonder helm blijven alle wielen begrensd op 25 km/u. Deze instellingen bestaan alleen op deze iPhone.";
 "Santé de la batterie" = "Batterijgezondheid";
@@ -585,6 +596,7 @@
 "Selon le modèle de la roue" = "Volgens het model van het wiel";
 "Sensibilité" = "Gevoeligheid";
 "Session en cours" = "Huidige sessie";
+"Si une chute est détectée la nuit, le phare de la roue clignote en SOS (· · · — — — · · ·) jusqu'à « Je vais bien », 15 min maximum. Nécessite la détection de chute activée." = "Als 's nachts een val wordt gedetecteerd, knippert de koplamp van het wiel SOS (· · · — — — · · ·) tot « Alles goed », maximaal 15 min. Valdetectie moet aan staan.";
 "Signal actuel" = "Huidig signaal";
 "Signaler un danger ici" = "Hier een gevaar melden";
 "Siri : « Appliquer un profil de conduite » dans Raccourcis, ou bouton Action › Raccourci › LynxDash." = "Siri: « Rijprofiel toepassen » in Opdrachten, of Actieknop › Opdracht › LynxDash.";
@@ -612,6 +624,8 @@
 "Tension au repos" = "Rustspanning";
 "Tension mini" = "Min. spanning";
 "Tension mini en charge" = "Min. spanning onder belasting";
+"Tenue du jour" = "Outfit van de dag";
+"Tenue du jour et meilleur créneau" = "Outfit van de dag en beste moment";
 "Tes amis entrent le même code (ex. gyro-bxl-7421). Seuls ton prénom et tes kilomètres du mois sont partagés, chiffrés avec le code du club." = "Je vrienden voeren dezelfde code in (bv. gyro-bxl-7421). Alleen je voornaam en je kilometers van de maand worden gedeeld, versleuteld met de clubcode.";
 "Test de batterie" = "Batterijtest";
 "Test du klaxon" = "Claxontest";
@@ -690,6 +704,7 @@
 "Zones de bridage GPS" = "Gps-begrenzingszones";
 "Zones piétonnes" = "Voetgangerszones";
 "Zones piétonnes et de rencontre (auto)" = "Voetgangers- en woonerfzones (auto)";
+"conseillé" = "aanbevolen";
 "ex. 1800" = "bv. 1800";
 "iPhone de l'atelier" = "iPhone van de werkplaats";
 "incident" = "incident";
@@ -704,11 +719,13 @@
 "« Dis Siri, klaxonne avec LynxDash »" = "« Hé Siri, klaxonne avec LynxDash »";
 "« Dis Siri, signale un danger avec LynxDash »" = "« Hé Siri, signale un danger avec LynxDash »";
 "« Partager dès que je roule » : le partage démarre tout seul quand la roue dépasse 3 km/h, et s'arrête tout seul 1 minute après la déconnexion de la roue. Le lien reste le même d'un trajet à l'autre : envoie-le une fois à ta femme et garde-le en favori. Elle voit ta position, ton tracé, ta vitesse et ta batterie, mises à jour toutes les 5 secondes, uniquement quand le partage est actif." = "« Delen zodra ik rijd »: het delen start vanzelf als het wiel sneller gaat dan 3 km/u en stopt vanzelf 1 minuut nadat het wiel de verbinding verbreekt. De link blijft dezelfde van rit tot rit: stuur hem één keer door en bewaar hem als favoriet. Je ziet locatie, spoor, snelheid en batterij, elke 5 seconden bijgewerkt, alleen wanneer het delen actief is.";
+"À prévoir" = "Mee te nemen";
 "À surveiller" = "Op te volgen";
 "Écart mesuré" = "Gemeten afwijking";
 "Écran Contrôle (police)" = "Controlescherm (politie)";
 "Écran verrouillé et Apple Watch" = "Vergrendelscherm en Apple Watch";
 "Énergie par km (à vitesse égale)" = "Energie per km (bij gelijke snelheid)";
+"Étapes" = "Stappen";
 "État" = "Status";
 "État au départ (rayures, pneu…)" = "Staat bij vertrek (krassen, band…)";
 "État estimé" = "Geschatte staat";

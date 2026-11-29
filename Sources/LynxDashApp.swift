@@ -25,7 +25,7 @@ struct LynxDashApp: App {
             RootView()
                 .environmentObject(ble)
                 .preferredColorScheme(.dark)
-                .onAppear { HandlebarButton.shared.start() }
+                .onAppear { HandlebarButton.shared.start(); Outfit.morningCheck() }
                 .onOpenURL { url in
                     // lynxdash://brider · lynxdash://debrider · lynxdash://basculer
                     Task { @MainActor in

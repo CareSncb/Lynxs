@@ -402,6 +402,7 @@ final class NewsStore: ObservableObject {
             schedule()
             task.expirationHandler = { task.setTaskCompleted(success: false) }
             DispatchQueue.main.async {
+                Outfit.morningCheck()
                 NewsStore.shared.refresh { task.setTaskCompleted(success: true) }
             }
         }

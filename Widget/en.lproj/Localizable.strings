@@ -68,6 +68,7 @@
 "Aucune news pour l'instant. Tire vers le bas pour actualiser." = "No news yet. Pull down to refresh.";
 "Aucune roue enregistrée" = "No saved wheels";
 "Aucune sortie prévue." = "No rides planned.";
+"Aujourd'hui" = "Today";
 "Automatique" = "Automatic";
 "Autonomie" = "Range";
 "Autoriser la position" = "Allow location";
@@ -264,6 +265,7 @@
 "Envoyer le lien d'association" = "Send the pairing link";
 "Envoyer par WhatsApp" = "Send via WhatsApp";
 "Envoyer par e-mail" = "Send by email";
+"Envoyée une fois par jour, entre 6 h et 10 h, quand iOS laisse l'appli se réveiller (ou dès que tu l'ouvres). Météo : Open-Meteo, autour de ta maison." = "Sent once a day, between 6 and 10 am, when iOS lets the app wake up (or as soon as you open it). Weather: Open-Meteo, around your home.";
 "Erreurs uniquement" = "Errors only";
 "Est-ce que j'y arrive ?" = "Can I make it?";
 "Estimation à partir de la tension et du courant envoyés par la roue (le courant batterie est déduit du courant de phase et du PWM quand la roue ne l'envoie pas). C'est un indicateur de tendance, pas une mesure de laboratoire." = "Estimate based on the voltage and current sent by the wheel (battery current is derived from phase current and PWM when the wheel doesn't send it). It's a trend indicator, not a lab measurement.";
@@ -314,6 +316,8 @@
 "Itinéraire" = "Directions";
 "Itinéraire vers le rendez-vous" = "Directions to the meeting point";
 "Itinéraire à pied" = "Walking directions";
+"Itinéraire éclairé" = "Lit route";
+"Itinéraire éclairé (nuit)" = "Lit route (night)";
 "Je ne viens plus" = "I'm not coming anymore";
 "Je vais bien" = "I'm OK";
 "Je viens !" = "I'm coming!";
@@ -351,6 +355,7 @@
 "Leaperkim/Nosfet, Begode et Kingsong sont reconnues automatiquement. Déconnecte d'abord toute autre appli, comme EUC World." = "Leaperkim/Nosfet, Begode and Kingsong are recognized automatically. First disconnect any other app, such as EUC World.";
 "Les deux à la suite" = "Both in a row";
 "Les infos de la roue (batterie, firmware, erreurs) seront jointes" = "The wheel's info (battery, firmware, errors) will be attached";
+"Les itinéraires possibles sont comparés à l'éclairage public renseigné dans OpenStreetMap. Une rue non renseignée compte pour moitié. Garde ton phare allumé même sur un itinéraire éclairé." = "Possible routes are compared with the street lighting recorded in OpenStreetMap. A street without data counts for half. Keep your headlight on even on a lit route.";
 "Les news sont vérifiées à l'ouverture, toutes les 30 minutes quand une roue est connectée, et quelques fois par heure en arrière-plan quand iOS le permet." = "News is checked when the app opens, every 30 minutes while a wheel is connected, and a few times an hour in the background when iOS allows it.";
 "Les réglages et fichiers de la sauvegarde remplacent ceux de cet iPhone." = "The backup's settings and files replace those on this iPhone.";
 "Les titres et résumés sont traduits en français sur ton iPhone. L'article complet s'ouvre sur le site d'origine : touche « aA » dans la barre d'adresse puis « Traduire en français »." = "Titles and summaries are translated on your iPhone. The full article opens on the original site: tap « aA » in the address bar, then « Translate ».";
@@ -393,6 +398,8 @@
 "Motif" = "Reason";
 "Moyennes" = "Medium";
 "Médiane du modèle" = "Model median";
+"Météo du jour…" = "Today's weather…";
+"Météo indisponible (pas de position ou pas de réseau)." = "Weather unavailable (no position or no network).";
 "Ne pas toucher" = "Don't change";
 "Ne plus être suivi par l'atelier" = "Stop being tracked by the workshop";
 "News" = "News";
@@ -406,6 +413,7 @@
 "Nom du défi" = "Challenge name";
 "Normale" = "Normal";
 "Notification Brider / Débrider" = "Limit / Unlock notification";
+"Notification chaque matin" = "Notification every morning";
 "Notifications des nouveautés" = "New item notifications";
 "Nouveau code (4 à 6 chiffres)" = "New code (4 to 6 digits)";
 "Nouveau devis" = "New quote";
@@ -431,6 +439,7 @@
 "Ouvrir la caméra de direct" = "Open the live camera";
 "Ouvrir les réglages iOS" = "Open iOS Settings";
 "Où est ma roue ?" = "Where's my wheel?";
+"Où vas-tu ?" = "Where are you going?";
 "PDF" = "PDF";
 "PWM" = "PWM";
 "PWM max" = "Max PWM";
@@ -512,6 +521,7 @@
 "Rappel sécurité" = "Safety recall";
 "Rapport pour l'assurance" = "Report for the insurance";
 "Recherche des roues… Allume ta roue." = "Searching for wheels… Turn on your wheel.";
+"Recherche des rues éclairées…" = "Looking for lit streets…";
 "Recommencer" = "Start over";
 "Recommencer le calibrage" = "Restart calibration";
 "Reconnecter mes roues" = "Reconnect my wheels";
@@ -575,6 +585,7 @@
 "Résultat" = "Result";
 "Résumé" = "Summary";
 "SMS" = "Text message";
+"SOS lumineux après une chute (la nuit)" = "Light SOS after a fall (at night)";
 "Sans app montre : l'écran « À l'écoute » de la Watch affiche la vitesse. Lecture/Pause = brider ou débrider (appuie 2 fois pour confirmer), Suivant = klaxon, Précédent = annonce vocale. La télécommande met ta musique en pause tant que la roue est connectée : désactive-la si tu écoutes de la musique." = "No watch app needed: the Watch's « Now Playing » screen shows your speed. Play/Pause = limit or unlock (press twice to confirm), Next = horn, Previous = voice announcement. The remote pauses your music while the wheel is connected: turn it off if you listen to music.";
 "Sans le casque, toutes les roues restent bridées à 25 km/h. Ces réglages n'existent que sur cet iPhone." = "Without the helmet, all wheels stay limited to 25 km/h. These settings exist only on this iPhone.";
 "Santé de la batterie" = "Battery health";
@@ -585,6 +596,7 @@
 "Selon le modèle de la roue" = "Based on the wheel model";
 "Sensibilité" = "Sensitivity";
 "Session en cours" = "Current session";
+"Si une chute est détectée la nuit, le phare de la roue clignote en SOS (· · · — — — · · ·) jusqu'à « Je vais bien », 15 min maximum. Nécessite la détection de chute activée." = "If a fall is detected at night, the wheel's headlight flashes SOS (· · · — — — · · ·) until « I'm OK », 15 min maximum. Fall detection must be enabled.";
 "Signal actuel" = "Current signal";
 "Signaler un danger ici" = "Report a hazard here";
 "Siri : « Appliquer un profil de conduite » dans Raccourcis, ou bouton Action › Raccourci › LynxDash." = "Siri: « Apply a riding profile » in Shortcuts, or Action button › Shortcut › LynxDash.";
@@ -612,6 +624,8 @@
 "Tension au repos" = "Resting voltage";
 "Tension mini" = "Min voltage";
 "Tension mini en charge" = "Min voltage under load";
+"Tenue du jour" = "Today's outfit";
+"Tenue du jour et meilleur créneau" = "Today's outfit and best time slot";
 "Tes amis entrent le même code (ex. gyro-bxl-7421). Seuls ton prénom et tes kilomètres du mois sont partagés, chiffrés avec le code du club." = "Your friends enter the same code (e.g. gyro-bxl-7421). Only your first name and this month's kilometers are shared, encrypted with the club code.";
 "Test de batterie" = "Battery test";
 "Test du klaxon" = "Horn test";
@@ -690,6 +704,7 @@
 "Zones de bridage GPS" = "GPS speed-limit zones";
 "Zones piétonnes" = "Pedestrian zones";
 "Zones piétonnes et de rencontre (auto)" = "Pedestrian and shared zones (auto)";
+"conseillé" = "recommended";
 "ex. 1800" = "e.g. 1800";
 "iPhone de l'atelier" = "Workshop iPhone";
 "incident" = "incident";
@@ -704,11 +719,13 @@
 "« Dis Siri, klaxonne avec LynxDash »" = "« Hey Siri, klaxonne avec LynxDash »";
 "« Dis Siri, signale un danger avec LynxDash »" = "« Hey Siri, signale un danger avec LynxDash »";
 "« Partager dès que je roule » : le partage démarre tout seul quand la roue dépasse 3 km/h, et s'arrête tout seul 1 minute après la déconnexion de la roue. Le lien reste le même d'un trajet à l'autre : envoie-le une fois à ta femme et garde-le en favori. Elle voit ta position, ton tracé, ta vitesse et ta batterie, mises à jour toutes les 5 secondes, uniquement quand le partage est actif." = "« Share as soon as I ride »: sharing starts on its own when the wheel goes above 3 km/h, and stops on its own 1 minute after the wheel disconnects. The link stays the same from ride to ride: send it once and keep it as a favorite. It shows your location, track, speed and battery, updated every 5 seconds, only while sharing is on.";
+"À prévoir" = "To bring";
 "À surveiller" = "Keep an eye on";
 "Écart mesuré" = "Measured deviation";
 "Écran Contrôle (police)" = "Control screen (police)";
 "Écran verrouillé et Apple Watch" = "Lock screen and Apple Watch";
 "Énergie par km (à vitesse égale)" = "Energy per km (at equal speed)";
+"Étapes" = "Steps";
 "État" = "Status";
 "État au départ (rayures, pneu…)" = "Condition at departure (scratches, tire…)";
 "État estimé" = "Estimated condition";

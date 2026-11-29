@@ -65,6 +65,7 @@ final class TelemetryHub {
         PayloadEstimator.shared.ingest(d, manager: manager)
         CellBalance.ingest(d, manager: manager)
         RainAlert.shared.tick()
+        Outfit.morningCheck()
         SurfaceMap.shared.ingest(d)
         HazardReporter.shared.ingest(d)
         NewsStore.shared.tick()

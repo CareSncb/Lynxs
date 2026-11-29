@@ -713,3 +713,20 @@ Quand tu gares la roue loin de chez toi, l'appli calcule le trajet du retour et 
 Mon garage	Mijn garage	My garage
 Toutes tes roues : dernière batterie connue et charge en cours.	Al je wielen: laatst gekende batterij en laden.	All your wheels: last known battery and charging.
 Connecte une roue pour la voir ici.	Verbind een wiel om het hier te zien.	Connect a wheel to see it here.
+Tenue du jour et meilleur créneau	Outfit van de dag en beste moment	Today's outfit and best time slot
+Itinéraire éclairé (nuit)	Verlichte route ('s nachts)	Lit route (night)
+SOS lumineux après une chute (la nuit)	Licht-SOS na een val ('s nachts)	Light SOS after a fall (at night)
+Si une chute est détectée la nuit, le phare de la roue clignote en SOS (· · · — — — · · ·) jusqu'à « Je vais bien », 15 min maximum. Nécessite la détection de chute activée.	Als 's nachts een val wordt gedetecteerd, knippert de koplamp van het wiel SOS (· · · — — — · · ·) tot « Alles goed », maximaal 15 min. Valdetectie moet aan staan.	If a fall is detected at night, the wheel's headlight flashes SOS (· · · — — — · · ·) until « I'm OK », 15 min maximum. Fall detection must be enabled.
+Itinéraire éclairé	Verlichte route	Lit route
+Où vas-tu ?	Waar ga je naartoe?	Where are you going?
+Recherche des rues éclairées…	Verlichte straten zoeken…	Looking for lit streets…
+conseillé	aanbevolen	recommended
+Étapes	Stappen	Steps
+Les itinéraires possibles sont comparés à l'éclairage public renseigné dans OpenStreetMap. Une rue non renseignée compte pour moitié. Garde ton phare allumé même sur un itinéraire éclairé.	De mogelijke routes worden vergeleken met de straatverlichting in OpenStreetMap. Een straat zonder gegevens telt voor de helft. Houd je koplamp aan, ook op een verlichte route.	Possible routes are compared with the street lighting recorded in OpenStreetMap. A street without data counts for half. Keep your headlight on even on a lit route.
+Tenue du jour	Outfit van de dag	Today's outfit
+Météo du jour…	Weer van vandaag…	Today's weather…
+Aujourd'hui	Vandaag	Today
+À prévoir	Mee te nemen	To bring
+Météo indisponible (pas de position ou pas de réseau).	Weer niet beschikbaar (geen positie of geen netwerk).	Weather unavailable (no position or no network).
+Notification chaque matin	Elke ochtend een melding	Notification every morning
+Envoyée une fois par jour, entre 6 h et 10 h, quand iOS laisse l'appli se réveiller (ou dès que tu l'ouvres). Météo : Open-Meteo, autour de ta maison.	Eén keer per dag verstuurd, tussen 6 en 10 uur, wanneer iOS de app laat ontwaken (of zodra je ze opent). Weer: Open-Meteo, rond je huis.	Sent once a day, between 6 and 10 am, when iOS lets the app wake up (or as soon as you open it). Weather: Open-Meteo, around your home.
