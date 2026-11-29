@@ -57,6 +57,9 @@
 "Annuler" = "Annuleren";
 "Annuler la sortie" = "Rit annuleren";
 "Année" = "Jaar";
+"Antivol : déverrouiller" = "Antidiefstal: ontgrendelen";
+"Antivol : verrouiller" = "Antidiefstal: vergrendelen";
+"Antivol et extinction" = "Antidiefstal en uitschakeling";
 "Appeler" = "Bellen";
 "Appliquer" = "Toepassen";
 "Appliquer %lld modification(s)" = "%lld wijziging(en) toepassen";
@@ -316,6 +319,7 @@
 "Début" = "Begin";
 "Déclarer cette roue volée ?" = "Dit wiel als gestolen melden?";
 "Déclarée volée" = "Als gestolen gemeld";
+"Décodé de DarknessBot. À vérifier sur une Kingsong à l'atelier." = "Gedecodeerd uit DarknessBot. Te controleren op een Kingsong in de werkplaats.";
 "Déconnecter" = "Verbreken";
 "Défi collectif" = "Gezamenlijke uitdaging";
 "Défi réussi ! 🎉" = "Uitdaging gehaald! 🎉";
@@ -364,6 +368,7 @@
 "Et si j'avais roulé à 22 km/h ?" = "Wat als ik 22 km/u had gereden?";
 "Exporter" = "Exporteren";
 "Exporter en CSV" = "Exporteren als CSV";
+"Extinction envoyée" = "Uitschakeling verzonden";
 "Facturation" = "Facturatie";
 "Facultatif, modifiable plus tard dans Réglages." = "Optioneel, later te wijzigen in Instellingen.";
 "Faire biper la roue" = "Wiel laten piepen";
@@ -547,6 +552,10 @@
 "Motif" = "Reden";
 "Moyen" = "Gemiddeld";
 "Moyennes" = "Gemiddeld";
+"Musique OFF envoyé" = "Muziek UIT verzonden";
+"Musique ON envoyé" = "Muziek AAN verzonden";
+"Musique de la roue : activer" = "Muziek van het wiel: aan";
+"Musique de la roue : couper" = "Muziek van het wiel: uit";
 "Médiane du modèle" = "Mediaan van het model";
 "Météo du jour…" = "Weer van vandaag…";
 "Météo indisponible (pas de position ou pas de réseau)." = "Weer niet beschikbaar (geen positie of geen netwerk).";
@@ -650,6 +659,8 @@
 "Phare : allumer" = "Koplamp: aan";
 "Phare : allumé 10 min avant le coucher du soleil, éteint après le lever (calculé selon ta position). Un réglage manuel est respecté jusqu'au prochain changement jour/nuit." = "Koplamp: aan 10 min vóór zonsondergang, uit na zonsopgang (berekend volgens je locatie). Een handmatige instelling blijft gelden tot de volgende dag/nacht-wissel.";
 "Phare : éteindre" = "Koplamp: uit";
+"Phare OFF envoyé" = "Koplamp UIT verzonden";
+"Phare ON envoyé" = "Koplamp AAN verzonden";
 "Phare automatique (coucher du soleil)" = "Automatische koplamp (zonsondergang)";
 "Phare automatique en tunnel" = "Automatische koplamp in tunnels";
 "Phare éteint" = "Koplamp uit";
@@ -838,6 +849,8 @@
 "Souple" = "Zacht";
 "Sources" = "Bronnen";
 "Sources et alertes" = "Bronnen en meldingen";
+"Strobe envoyé" = "Strobe verzonden";
+"Stroboscope" = "Stroboscoop";
 "Style" = "Stijl";
 "Suivi par l'atelier" = "Opvolging door de werkplaats";
 "Sujet ntfy" = "ntfy-onderwerp";
@@ -933,6 +946,8 @@
 "Usure" = "Slijtage";
 "Usure (moteur, pneu, roulements)" = "Slijtage (motor, band, lagers)";
 "Valider" = "Bevestigen";
+"Verrou OFF envoyé" = "Vergrendeling UIT verzonden";
+"Verrou ON envoyé" = "Vergrendeling AAN verzonden";
 "Verrouillage" = "Vergrendeling";
 "Verrouillage automatique de proximité" = "Automatische vergrendeling bij afstand";
 "Verrouiller maintenant" = "Nu vergrendelen";
@@ -952,10 +967,14 @@
 "Voir l'endroit" = "Plek bekijken";
 "Voir l'endroit sur Plans" = "Plek bekijken in Kaarten";
 "Volume" = "Volume";
+"Volume +" = "Volume +";
+"Volume + envoyé" = "Volume + verzonden";
 "Volume : %lld %%" = "Volume: %lld %%";
 "Volume de la roue" = "Volume van het wiel";
 "Volume des annonces selon la vitesse" = "Volume van meldingen volgens snelheid";
 "Volume du buzzer : %lld" = "Buzzervolume: %lld";
+"Volume −" = "Volume −";
+"Volume − envoyé" = "Volume − verzonden";
 "Véhicule" = "Voertuig";
 "Vérification de la limite…" = "Limiet controleren…";
 "Vérifie d'abord la mise à jour." = "Controleer eerst op een update.";
@@ -992,6 +1011,7 @@
 "À utiliser seulement si la roue est restée en mode mise à jour." = "Alleen gebruiken als het wiel in updatemodus is gebleven.";
 "Écart mesuré" = "Gemeten afwijking";
 "Éclairage" = "Verlichting";
+"Éclairage et son" = "Verlichting en geluid";
 "Écran Contrôle (police)" = "Controlescherm (politie)";
 "Écran verrouillé et Apple Watch" = "Vergrendelscherm en Apple Watch";
 "Énergie par km (à vitesse égale)" = "Energie per km (bij gelijke snelheid)";
@@ -1000,4 +1020,5 @@
 "État" = "Status";
 "État au départ (rayures, pneu…)" = "Staat bij vertrek (krassen, band…)";
 "État estimé" = "Geschatte staat";
+"Éteindre la roue" = "Wiel uitschakelen";
 "▸ = prévision" = "▸ = voorspelling";

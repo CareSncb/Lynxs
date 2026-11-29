@@ -174,4 +174,22 @@ final class KingsongProtocol: WheelProtocol {
     /// Calibrage de l'horizontale des pédales (HorizontalCorrectionAct : commande 0x89, sans paramètre).
     /// À faire roue à l'arrêt, pédales bien à l'horizontale.
     func calibrateCommands() -> [WheelCommand] { [WheelCommand(KingsongProtocol.frame(0x89))] }
+
+    // MARK: - Commandes décodées de DarknessBot (protocole en clair, octets validés)
+    // Valeur à l'octet 2, commande à l'octet 16 — comme les commandes existantes.
+    // Octets confirmés : klaxon 0x88, phares 0x73, alarmes 0x85, pédales 0x87 concordent déjà.
+
+    private func ks(_ cmd: UInt8, _ v: [UInt8] = []) -> [WheelCommand] {
+        [WheelCommand(KingsongProtocol.frame(cmd) { f in for (i, b) in v.enumerated() where 2 + i < 18 { f[2 + i] = b } })]
+    }
+
+    func lightsToggle(_ on: Bool) -> [WheelCommand] { ks(0x6C, [on ? 1 : 0]) }      // allumer/éteindre le bandeau
+    func lightsMode(_ m: Int) -> [WheelCommand] { ks(0x50, [UInt8(clamping: m)]) }   // mode d'éclairage
+    func strobeMode(_ m: Int) -> [WheelCommand] { ks(0x53, [UInt8(clamping: m)]) }   // stroboscope
+    func musicMode(_ on: Bool) -> [WheelCommand] { ks(0x56, [on ? 1 : 0]) }          // musique de la roue
+    func volumeUp() -> [WheelCommand] { ks(0x95, [1]) }
+    func volumeDown() -> [WheelCommand] { ks(0x95, [0]) }
+    func shutdownTime(_ minutes: Int) -> [WheelCommand] { ks(0x3F, [UInt8(clamping: minutes)]) }
+    func turnOffCommands() -> [WheelCommand] { ks(0x40) }
+    func lockCommandsKS(_ on: Bool) -> [WheelCommand] { ks(0x5D, [on ? 1 : 0]) }     // antivol
 }

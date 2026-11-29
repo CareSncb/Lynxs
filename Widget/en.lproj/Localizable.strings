@@ -57,6 +57,9 @@
 "Annuler" = "Cancel";
 "Annuler la sortie" = "Cancel the ride";
 "Année" = "Year";
+"Antivol : déverrouiller" = "Anti-theft: unlock";
+"Antivol : verrouiller" = "Anti-theft: lock";
+"Antivol et extinction" = "Anti-theft and shutdown";
 "Appeler" = "Call";
 "Appliquer" = "Apply";
 "Appliquer %lld modification(s)" = "Apply %lld change(s)";
@@ -316,6 +319,7 @@
 "Début" = "Start";
 "Déclarer cette roue volée ?" = "Report this wheel stolen?";
 "Déclarée volée" = "Reported stolen";
+"Décodé de DarknessBot. À vérifier sur une Kingsong à l'atelier." = "Decoded from DarknessBot. To verify on a Kingsong in the workshop.";
 "Déconnecter" = "Disconnect";
 "Défi collectif" = "Group challenge";
 "Défi réussi ! 🎉" = "Challenge completed! 🎉";
@@ -364,6 +368,7 @@
 "Et si j'avais roulé à 22 km/h ?" = "What if I had ridden at 22 km/h?";
 "Exporter" = "Export";
 "Exporter en CSV" = "Export as CSV";
+"Extinction envoyée" = "Shutdown sent";
 "Facturation" = "Billing";
 "Facultatif, modifiable plus tard dans Réglages." = "Optional, you can change it later in Settings.";
 "Faire biper la roue" = "Make the wheel beep";
@@ -547,6 +552,10 @@
 "Motif" = "Reason";
 "Moyen" = "Medium";
 "Moyennes" = "Medium";
+"Musique OFF envoyé" = "Music OFF sent";
+"Musique ON envoyé" = "Music ON sent";
+"Musique de la roue : activer" = "Wheel music: on";
+"Musique de la roue : couper" = "Wheel music: off";
 "Médiane du modèle" = "Model median";
 "Météo du jour…" = "Today's weather…";
 "Météo indisponible (pas de position ou pas de réseau)." = "Weather unavailable (no position or no network).";
@@ -650,6 +659,8 @@
 "Phare : allumer" = "Headlight: on";
 "Phare : allumé 10 min avant le coucher du soleil, éteint après le lever (calculé selon ta position). Un réglage manuel est respecté jusqu'au prochain changement jour/nuit." = "Headlight: on 10 min before sunset, off after sunrise (calculated from your location). A manual setting is kept until the next day/night change.";
 "Phare : éteindre" = "Headlight: off";
+"Phare OFF envoyé" = "Headlight OFF sent";
+"Phare ON envoyé" = "Headlight ON sent";
 "Phare automatique (coucher du soleil)" = "Automatic headlight (sunset)";
 "Phare automatique en tunnel" = "Automatic headlight in tunnels";
 "Phare éteint" = "Headlight off";
@@ -838,6 +849,8 @@
 "Souple" = "Soft";
 "Sources" = "Sources";
 "Sources et alertes" = "Sources and alerts";
+"Strobe envoyé" = "Strobe sent";
+"Stroboscope" = "Strobe";
 "Style" = "Style";
 "Suivi par l'atelier" = "Workshop tracking";
 "Sujet ntfy" = "ntfy topic";
@@ -933,6 +946,8 @@
 "Usure" = "Wear";
 "Usure (moteur, pneu, roulements)" = "Wear (motor, tyre, bearings)";
 "Valider" = "Confirm";
+"Verrou OFF envoyé" = "Lock OFF sent";
+"Verrou ON envoyé" = "Lock ON sent";
 "Verrouillage" = "Lock";
 "Verrouillage automatique de proximité" = "Automatic proximity lock";
 "Verrouiller maintenant" = "Lock now";
@@ -952,10 +967,14 @@
 "Voir l'endroit" = "See the spot";
 "Voir l'endroit sur Plans" = "See the spot in Maps";
 "Volume" = "Volume";
+"Volume +" = "Volume +";
+"Volume + envoyé" = "Volume + sent";
 "Volume : %lld %%" = "Volume: %lld %%";
 "Volume de la roue" = "Wheel volume";
 "Volume des annonces selon la vitesse" = "Announcement volume by speed";
 "Volume du buzzer : %lld" = "Buzzer volume: %lld";
+"Volume −" = "Volume −";
+"Volume − envoyé" = "Volume − sent";
 "Véhicule" = "Vehicle";
 "Vérification de la limite…" = "Checking the limit…";
 "Vérifie d'abord la mise à jour." = "Check for the update first.";
@@ -992,6 +1011,7 @@
 "À utiliser seulement si la roue est restée en mode mise à jour." = "Only use this if the wheel stayed in update mode.";
 "Écart mesuré" = "Measured deviation";
 "Éclairage" = "Lighting";
+"Éclairage et son" = "Lighting and sound";
 "Écran Contrôle (police)" = "Control screen (police)";
 "Écran verrouillé et Apple Watch" = "Lock screen and Apple Watch";
 "Énergie par km (à vitesse égale)" = "Energy per km (at equal speed)";
@@ -1000,4 +1020,5 @@
 "État" = "Status";
 "État au départ (rayures, pneu…)" = "Condition at departure (scratches, tire…)";
 "État estimé" = "Estimated condition";
+"Éteindre la roue" = "Turn off the wheel";
 "▸ = prévision" = "▸ = forecast";

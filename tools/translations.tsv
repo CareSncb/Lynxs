@@ -1015,3 +1015,24 @@ Poignée de transport (bascule)	Transporthandvat (schakelaar)	Transport handle (
 Calibrer les pédales (à l'arrêt, bien droites)	Pedalen kalibreren (stil, recht)	Calibrate pedals (still, upright)
 Conduite (atelier)	Rijden (werkplaats)	Riding (workshop)
 Ces réglages modifient le comportement. La vitesse maximale reste fixée par le bridage 25 km/h.	Deze instellingen wijzigen het gedrag. De maximumsnelheid blijft vastgelegd door de 25 km/u-begrenzing.	These settings change behaviour. Max speed stays fixed by the 25 km/h limiter.
+Phare ON envoyé	Koplamp AAN verzonden	Headlight ON sent
+Phare OFF envoyé	Koplamp UIT verzonden	Headlight OFF sent
+Stroboscope	Stroboscoop	Strobe
+Strobe envoyé	Strobe verzonden	Strobe sent
+Musique de la roue : activer	Muziek van het wiel: aan	Wheel music: on
+Musique de la roue : couper	Muziek van het wiel: uit	Wheel music: off
+Musique ON envoyé	Muziek AAN verzonden	Music ON sent
+Musique OFF envoyé	Muziek UIT verzonden	Music OFF sent
+Volume +	Volume +	Volume +
+Volume −	Volume −	Volume −
+Volume + envoyé	Volume + verzonden	Volume + sent
+Volume − envoyé	Volume − verzonden	Volume − sent
+Éclairage et son	Verlichting en geluid	Lighting and sound
+Décodé de DarknessBot. À vérifier sur une Kingsong à l'atelier.	Gedecodeerd uit DarknessBot. Te controleren op een Kingsong in de werkplaats.	Decoded from DarknessBot. To verify on a Kingsong in the workshop.
+Antivol : verrouiller	Antidiefstal: vergrendelen	Anti-theft: lock
+Antivol : déverrouiller	Antidiefstal: ontgrendelen	Anti-theft: unlock
+Verrou ON envoyé	Vergrendeling AAN verzonden	Lock ON sent
+Verrou OFF envoyé	Vergrendeling UIT verzonden	Lock OFF sent
+Éteindre la roue	Wiel uitschakelen	Turn off the wheel
+Extinction envoyée	Uitschakeling verzonden	Shutdown sent
+Antivol et extinction	Antidiefstal en uitschakeling	Anti-theft and shutdown
