@@ -221,3 +221,54 @@ struct BatteryHealthView: View {
         .navigationTitle("Santé de la batterie")
     }
 }
+
+// MARK: - Pourcentage de batterie stable en roulant
+
+/// Le % calculé sur la tension chute en côte / accélération et remonte à l'arrêt (affichage qui
+/// saute de 46 à 73 %). En roulant on n'affiche que la tension « haute » des 45 dernières secondes
+/// (moments de faible effort, 80e centile pour ignorer la récupération en freinage), le chiffre ne
+/// remonte jamais en roulant et ne baisse pas de plus de 1 % par 10 s. À l'arrêt (8 s sans courant)
+/// on reprend la vraie valeur au repos.
+final class BatterySmoother {
+    static let shared = BatterySmoother()
+    private var display: Double?
+    private var window: [(Date, Double)] = []
+    private var restSince: Date?
+    private var lastUpdate = Date.distantPast
+    private var wheelID: String?
+
+    func smooth(_ d: WheelData, wheelID id: String?) -> Double {
+        let now = Date()
+        let raw = d.batteryPercent
+        if id != wheelID { wheelID = id; display = nil; window = []; restSince = nil }
+        defer { lastUpdate = now }
+        guard raw > 0 else { return raw }
+        if ChargeAssistant.shared.charging { display = raw; window = []; return raw }
+
+        let resting = abs(d.speed) < 1 && abs(d.phaseCurrent) < 2
+        if resting {
+            if restSince == nil { restSince = now }
+        } else {
+            restSince = nil
+        }
+        guard let shown = display else { display = raw; return raw }
+
+        if let r = restSince, now.timeIntervalSince(r) >= 8 {
+            // Au repos : la tension redevient fiable, on la suit en douceur
+            display = shown + (raw - shown) * 0.3
+            window = []
+            return display!
+        }
+        if resting { return shown }
+
+        window.append((now, raw))
+        window.removeAll { now.timeIntervalSince($0.0) > 45 }
+        let sorted = window.map(\.1).sorted()
+        let candidate = sorted[min(sorted.count - 1, Int(Double(sorted.count) * 0.8))]
+        let dt = min(2, now.timeIntervalSince(lastUpdate))
+        let maxDrop = 0.1 * dt                                   // 1 % par 10 s au plus
+        let next = max(shown - maxDrop, min(shown, candidate))   // jamais à la hausse en roulant
+        display = next
+        return next
+    }
+}

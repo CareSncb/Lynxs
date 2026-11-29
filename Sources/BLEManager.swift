@@ -569,7 +569,8 @@ final class BLEManager: NSObject, ObservableObject {
         cellCount = fit
     }
 
-    private func handle(_ d: WheelData) {
+    private func handle(_ input: WheelData) {
+        var d = input
         if !isPlausible(d) {
             consecutiveRejects += 1
             outliersRejected += 1
@@ -577,6 +578,7 @@ final class BLEManager: NSObject, ObservableObject {
         }
         consecutiveRejects = 0
         autoCorrectCells(d)
+        d.batteryPercent = BatterySmoother.shared.smooth(d, wheelID: currentWheelID)
         enforcePermanentLimit(d)
         lastAccepted = d
         lastAcceptedDate = Date()
