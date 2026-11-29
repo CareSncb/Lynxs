@@ -1,5 +1,6 @@
 import AVFoundation
 import CryptoKit
+import MultipeerConnectivity
 import SwiftUI
 
 // MARK: - Intercom de groupe (par internet, sans limite de portée)
@@ -181,6 +182,7 @@ final class Intercom: ObservableObject {
         do {
             try s.setCategory(.playAndRecord, mode: .voiceChat,
                               options: [.allowBluetooth, .defaultToSpeaker, .duckOthers])
+            try s.setPreferredIOBufferDuration(0.005)      // micro lu toutes les 5 ms
             try s.setActive(true)
         } catch { return }
         guard startAudio() else { return }
@@ -189,6 +191,8 @@ final class Intercom: ObservableObject {
         stream.onMessage = { [weak self] _, data in self?.received(data) }
         stream.connect(filter: topic)
         hello = Timer.scheduledTimer(withTimeInterval: 15, repeats: true) { [weak self] _ in self?.sendHello() }
+        direct.start(channel: String(LiveCrypto.channel(for: code).prefix(12)))
+        direct.onData = { [weak self] data in DispatchQueue.main.async { self?.received(data) } }
         VoiceAnnouncer.shared.speak("Intercom activé")
     }
 
@@ -199,6 +203,8 @@ final class Intercom: ObservableObject {
         pushed = false
         hello?.invalidate(); hello = nil
         stream.disconnect()
+        direct.stop()
+        lastSeq = [:]
         engine.inputNode.removeTap(onBus: 0)
         engine.stop()
         members = [:]
@@ -214,7 +220,7 @@ final class Intercom: ObservableObject {
         engine.connect(player, to: engine.mainMixerNode, format: playFormat)
         converter = AVAudioConverter(from: inFormat, to: playFormat)
         input.removeTap(onBus: 0)
-        input.installTap(onBus: 0, bufferSize: 1024, format: inFormat) { [weak self] buf, _ in self?.captured(buf) }
+        input.installTap(onBus: 0, bufferSize: 256, format: inFormat) { [weak self] buf, _ in self?.captured(buf) }
         do { try engine.start() } catch { return false }
         player.play()
         return true
@@ -247,9 +253,10 @@ final class Intercom: ObservableObject {
         }
         guard talking else { outBuffer.removeAll(); return }
         for i in 0..<n { outBuffer.append(MuLaw.encode(Int16(max(-1, min(1, ch[i])) * 32767))) }
-        if outBuffer.count >= 1600 {          // 200 ms
-            sendAudio(Array(outBuffer.prefix(1600)))
-            outBuffer.removeFirst(min(1600, outBuffer.count))
+        // Paquets de 20 ms : décalage minimal (avant : 200 ms)
+        while outBuffer.count >= Self.chunk {
+            sendAudio(Array(outBuffer.prefix(Self.chunk)))
+            outBuffer.removeFirst(Self.chunk)
         }
     }
 
@@ -258,13 +265,22 @@ final class Intercom: ObservableObject {
         if t != talking { talking = t }
     }
 
+    static let chunk = 160                // 20 ms à 8 kHz
+    private let direct = DirectLink()
+    private var lastSeq: [String: UInt16] = [:]
+    @Published private(set) var directPeers = 0
+
     private func sendAudio(_ samples: [UInt8]) {
         seq &+= 1
         var packet = Data([0x41])                                // 'A' = audio
         packet.append(contentsOf: Array(myID.utf8))
         packet.append(contentsOf: [UInt8(seq >> 8), UInt8(seq & 0xFF)])
         packet.append(contentsOf: samples)
-        if let sealed = try? AES.GCM.seal(packet, using: key).combined { stream.publish(topic, sealed) }
+        guard let sealed = try? AES.GCM.seal(packet, using: key).combined else { return }
+        // Envoyé en direct (téléphones proches) ET par internet (membres éloignés) ;
+        // le récepteur garde le premier arrivé.
+        direct.send(sealed)
+        stream.publish(topic, sealed)
     }
 
     private func sendHello() {
@@ -292,6 +308,14 @@ final class Intercom: ObservableObject {
             return
         }
         guard bytes[0] == 0x41, bytes.count > 9 else { return }
+        // Doublon (reçu en direct puis par internet) ou paquet en retard : ignoré
+        let seq = UInt16(bytes[7]) << 8 | UInt16(bytes[8])
+        if let last = lastSeq[sender] {
+            let diff = Int16(bitPattern: seq &- last)
+            if diff <= 0 { return }
+        }
+        lastSeq[sender] = seq
+        directPeers = direct.peerCount
         let samples = bytes[9...]
         guard let buf = AVAudioPCMBuffer(pcmFormat: playFormat, frameCapacity: AVAudioFrameCount(samples.count)),
               let ch = buf.floatChannelData?[0] else { return }
@@ -340,6 +364,7 @@ struct IntercomView: View {
                     Button { ic.start() } label: { Label("Activer l'intercom", systemImage: "person.wave.2.fill").bold() }
                 } else {
                     LabeledContent("Connexion", value: ic.online ? "en ligne" : "connexion…")
+                    LabeledContent("En direct (sans décalage)", value: ic.directPeers > 0 ? "\(ic.directPeers) téléphone(s) proche(s)" : "personne à portée")
                     LabeledContent("Dans le groupe", value: ic.members.isEmpty ? "personne pour l'instant" : ic.members.keys.sorted().joined(separator: ", "))
                     if let s = ic.speaking { Label("\(s) parle…", systemImage: "waveform").foregroundStyle(.green) }
                     if ic.mode == .push {
@@ -363,4 +388,66 @@ struct IntercomView: View {
         .themedList()
         .navigationTitle("Intercom")
     }
+}
+
+// MARK: - Liaison directe entre téléphones proches (Wi-Fi / Bluetooth, sans internet)
+
+/// Quand les membres roulent ensemble (jusqu'à ~50–100 m), la voix passe directement
+/// d'iPhone à iPhone : quelques dizaines de millisecondes au lieu de passer par un serveur.
+final class DirectLink: NSObject, MCSessionDelegate, MCNearbyServiceAdvertiserDelegate, MCNearbyServiceBrowserDelegate {
+    private static let service = "lynx-ic"
+    private let peer = MCPeerID(displayName: String(UUID().uuidString.prefix(8)))
+    private var session: MCSession?
+    private var advertiser: MCNearbyServiceAdvertiser?
+    private var browser: MCNearbyServiceBrowser?
+    private var channel = ""
+    var onData: ((Data) -> Void)?
+    var peerCount: Int { session?.connectedPeers.count ?? 0 }
+
+    func start(channel: String) {
+        stop()
+        self.channel = channel
+        let s = MCSession(peer: peer, securityIdentity: nil, encryptionPreference: .none)   // déjà chiffré (AES-GCM)
+        s.delegate = self
+        session = s
+        let a = MCNearbyServiceAdvertiser(peer: peer, discoveryInfo: ["c": channel], serviceType: Self.service)
+        a.delegate = self
+        a.startAdvertisingPeer()
+        advertiser = a
+        let b = MCNearbyServiceBrowser(peer: peer, serviceType: Self.service)
+        b.delegate = self
+        b.startBrowsingForPeers()
+        browser = b
+    }
+
+    func stop() {
+        advertiser?.stopAdvertisingPeer(); browser?.stopBrowsingForPeers()
+        session?.disconnect()
+        advertiser = nil; browser = nil; session = nil
+    }
+
+    func send(_ data: Data) {
+        guard let s = session, !s.connectedPeers.isEmpty else { return }
+        try? s.send(data, toPeers: s.connectedPeers, with: .unreliable)     // pas de renvoi = pas d'attente
+    }
+
+    // Seuls les téléphones du même groupe se connectent
+    func browser(_ browser: MCNearbyServiceBrowser, foundPeer peerID: MCPeerID, withDiscoveryInfo info: [String: String]?) {
+        guard info?["c"] == channel, let s = session, !s.connectedPeers.contains(peerID),
+              peer.displayName < peerID.displayName else { return }       // un seul des deux invite
+        browser.invitePeer(peerID, to: s, withContext: Data(channel.utf8), timeout: 10)
+    }
+    func browser(_ browser: MCNearbyServiceBrowser, lostPeer peerID: MCPeerID) {}
+
+    func advertiser(_ advertiser: MCNearbyServiceAdvertiser, didReceiveInvitationFromPeer peerID: MCPeerID,
+                    withContext context: Data?, invitationHandler: @escaping (Bool, MCSession?) -> Void) {
+        let ok = context.map { String(decoding: $0, as: UTF8.self) == channel } ?? false
+        invitationHandler(ok, ok ? session : nil)
+    }
+
+    func session(_ session: MCSession, didReceive data: Data, fromPeer peerID: MCPeerID) { onData?(data) }
+    func session(_ session: MCSession, peer peerID: MCPeerID, didChange state: MCSessionState) {}
+    func session(_ session: MCSession, didReceive stream: InputStream, withName streamName: String, fromPeer peerID: MCPeerID) {}
+    func session(_ session: MCSession, didStartReceivingResourceWithName resourceName: String, fromPeer peerID: MCPeerID, with progress: Progress) {}
+    func session(_ session: MCSession, didFinishReceivingResourceWithName resourceName: String, fromPeer peerID: MCPeerID, at localURL: URL?, withError error: Error?) {}
 }
