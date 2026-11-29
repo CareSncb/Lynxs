@@ -168,4 +168,10 @@ final class KingsongProtocol: WheelProtocol {
             return true
         }
     }
+
+    // MARK: - Commandes de l'appli officielle Kingsong (décompilée)
+
+    /// Calibrage de l'horizontale des pédales (HorizontalCorrectionAct : commande 0x89, sans paramètre).
+    /// À faire roue à l'arrêt, pédales bien à l'horizontale.
+    func calibrateCommands() -> [WheelCommand] { [WheelCommand(KingsongProtocol.frame(0x89))] }
 }

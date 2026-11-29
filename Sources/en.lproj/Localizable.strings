@@ -145,8 +145,10 @@
 "Calibrage du niveau" = "Level calibration";
 "Calibrage en cours… garde la roue immobile." = "Calibrating… keep the wheel still.";
 "Calibrage en cours… roule 3 à 5 min" = "Calibrating… ride 3 to 5 min";
+"Calibrage envoyé" = "Calibration sent";
 "Calibrage terminé ✓" = "Calibration complete ✓";
 "Calibrer (je roule seul, sans sac)" = "Calibrate (riding alone, no bag)";
+"Calibrer l'horizontale des pédales" = "Calibrate pedal level";
 "Calibrer le niveau (gyroscope)" = "Calibrate level (gyroscope)";
 "Calibrer les pédales (roue à l'arrêt, bien droite)" = "Calibrate pedals (wheel still, upright)";
 "Capacité apprise du pack" = "Learned pack capacity";
@@ -229,6 +231,7 @@
 "Connecte une Nosfet pour accéder à ses réglages." = "Connect a Nosfet to access its settings.";
 "Connecte une Nosfet." = "Connect a Nosfet.";
 "Connecte une roue Begode, Gotway ou Extreme Bull." = "Connect a Begode, Gotway or Extreme Bull wheel.";
+"Connecte une roue Kingsong." = "Connect a Kingsong wheel.";
 "Connecte une roue Leaperkim ou Nosfet récente pour accéder à ses réglages." = "Connect a recent Leaperkim or Nosfet wheel to access its settings.";
 "Connecte une roue Leaperkim ou Nosfet récente." = "Connect a recent Leaperkim or Nosfet wheel.";
 "Connecte une roue pour la voir ici." = "Connect a wheel to see it here.";
@@ -746,6 +749,7 @@
 "Roue seulement" = "Wheel only";
 "Roue sur la béquille (inclinée entre 40° et 90°), batterie au-dessus de 50 %, chargeur débranché. Garde l'iPhone près de la roue et l'appli ouverte jusqu'à la fin." = "Wheel on its kickstand (tilted between 40° and 90°), battery above 50 %, charger unplugged. Keep the iPhone close to the wheel and the app open until the end.";
 "Roue à l'arrêt, batterie au-dessus de 50 %, iPhone tout près. Ne coupe rien pendant le transfert." = "Wheel stopped, battery above 50 %, iPhone close by. Don't interrupt anything during the transfer.";
+"Roue à l'arrêt, pédales bien à l'horizontale (sur la béquille ou contre un mur), puis lance le calibrage." = "Wheel still, pedals level (on the kickstand or against a wall), then start calibration.";
 "Roues des clients" = "Customers' wheels";
 "Roues des clients (suivi à distance)" = "Customers' wheels (remote tracking)";
 "Roues suivies" = "Tracked wheels";
@@ -761,12 +765,14 @@
 "Réglage « bridge » : %lld" = "Bridge setting: %lld";
 "Réglages" = "Settings";
 "Réglages Begode" = "Begode settings";
+"Réglages Kingsong" = "Kingsong settings";
 "Réglages Nosfet" = "Nosfet settings";
 "Réglages appliqués ✓" = "Settings applied ✓";
 "Réglages avancés" = "Advanced settings";
 "Réglages avancés (montre, alarmes, diagnostic)" = "Advanced settings (watch, alarms, diagnostics)";
 "Réglages bruts (24 octets)" = "Raw settings (24 bytes)";
 "Réglages d'origine (Begode)" = "Factory settings (Begode)";
+"Réglages d'origine (Kingsong)" = "Factory settings (Kingsong)";
 "Réglages d'origine (Leaperkim / Nosfet)" = "Factory settings (Leaperkim / Nosfet)";
 "Réglages d'origine de la roue" = "Factory wheel settings";
 "Réglages de conduite et de la roue" = "Riding and wheel settings";

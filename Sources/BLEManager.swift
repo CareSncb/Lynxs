@@ -500,6 +500,13 @@ final class BLEManager: NSObject, ObservableObject {
     // MARK: Réglages Begode (appli officielle décompilée)
 
     var isBegode: Bool { proto is BegodeProtocol && state == .connected }
+    var isKingsong: Bool { proto is KingsongProtocol && state == .connected }
+
+    /// Calibrage des pédales Kingsong (commande de l'appli officielle).
+    func kingsongCalibrate() {
+        guard let p = proto as? KingsongProtocol, isKingsong, abs(data.speed) < 0.5 else { return }
+        send(p.calibrateCommands())
+    }
     var begodeProto: BegodeProtocol? { proto as? BegodeProtocol }
 
     /// Envoie une séquence de réglage Begode. Les réglages liés à la vitesse restent sous le bridage.

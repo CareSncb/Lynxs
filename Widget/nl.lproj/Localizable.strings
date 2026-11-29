@@ -145,8 +145,10 @@
 "Calibrage du niveau" = "Waterpaskalibratie";
 "Calibrage en cours… garde la roue immobile." = "Kalibratie bezig… houd het wiel stil.";
 "Calibrage en cours… roule 3 à 5 min" = "Kalibratie bezig… rij 3 à 5 min";
+"Calibrage envoyé" = "Kalibratie verzonden";
 "Calibrage terminé ✓" = "Kalibratie voltooid ✓";
 "Calibrer (je roule seul, sans sac)" = "Kalibreren (ik rij alleen, zonder tas)";
+"Calibrer l'horizontale des pédales" = "Horizontale van de pedalen kalibreren";
 "Calibrer le niveau (gyroscope)" = "Waterpas kalibreren (gyroscoop)";
 "Calibrer les pédales (roue à l'arrêt, bien droite)" = "Pedalen kalibreren (wiel stil, recht)";
 "Capacité apprise du pack" = "Geleerde capaciteit van het pack";
@@ -229,6 +231,7 @@
 "Connecte une Nosfet pour accéder à ses réglages." = "Verbind een Nosfet om de instellingen te openen.";
 "Connecte une Nosfet." = "Verbind een Nosfet.";
 "Connecte une roue Begode, Gotway ou Extreme Bull." = "Verbind een Begode-, Gotway- of Extreme Bull-wiel.";
+"Connecte une roue Kingsong." = "Verbind een Kingsong-wiel.";
 "Connecte une roue Leaperkim ou Nosfet récente pour accéder à ses réglages." = "Verbind een recent Leaperkim- of Nosfet-wiel om de instellingen te openen.";
 "Connecte une roue Leaperkim ou Nosfet récente." = "Verbind een recent Leaperkim- of Nosfet-wiel.";
 "Connecte une roue pour la voir ici." = "Verbind een wiel om het hier te zien.";
@@ -746,6 +749,7 @@
 "Roue seulement" = "Alleen wiel";
 "Roue sur la béquille (inclinée entre 40° et 90°), batterie au-dessus de 50 %, chargeur débranché. Garde l'iPhone près de la roue et l'appli ouverte jusqu'à la fin." = "Wiel op de standaard (gekanteld tussen 40° en 90°), batterij boven 50 %, lader losgekoppeld. Houd de iPhone dicht bij het wiel en de app open tot het einde.";
 "Roue à l'arrêt, batterie au-dessus de 50 %, iPhone tout près. Ne coupe rien pendant le transfert." = "Wiel stil, batterij boven 50 %, iPhone vlakbij. Onderbreek niets tijdens de overdracht.";
+"Roue à l'arrêt, pédales bien à l'horizontale (sur la béquille ou contre un mur), puis lance le calibrage." = "Wiel stil, pedalen mooi horizontaal (op de standaard of tegen een muur), start dan de kalibratie.";
 "Roues des clients" = "Wielen van klanten";
 "Roues des clients (suivi à distance)" = "Wielen van klanten (opvolging op afstand)";
 "Roues suivies" = "Opgevolgde wielen";
@@ -761,12 +765,14 @@
 "Réglage « bridge » : %lld" = "Bridge-instelling: %lld";
 "Réglages" = "Instellingen";
 "Réglages Begode" = "Begode-instellingen";
+"Réglages Kingsong" = "Kingsong-instellingen";
 "Réglages Nosfet" = "Nosfet-instellingen";
 "Réglages appliqués ✓" = "Instellingen toegepast ✓";
 "Réglages avancés" = "Geavanceerde instellingen";
 "Réglages avancés (montre, alarmes, diagnostic)" = "Geavanceerde instellingen (watch, alarmen, diagnose)";
 "Réglages bruts (24 octets)" = "Ruwe instellingen (24 bytes)";
 "Réglages d'origine (Begode)" = "Originele instellingen (Begode)";
+"Réglages d'origine (Kingsong)" = "Originele instellingen (Kingsong)";
 "Réglages d'origine (Leaperkim / Nosfet)" = "Originele instellingen (Leaperkim / Nosfet)";
 "Réglages d'origine de la roue" = "Originele instellingen van het wiel";
 "Réglages de conduite et de la roue" = "Rij- en wielinstellingen";

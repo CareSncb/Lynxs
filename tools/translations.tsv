@@ -984,3 +984,9 @@ Mise à jour annulée.	Update geannuleerd.	Update cancelled.
 Bluetooth coupé pendant l'envoi.	Bluetooth verbroken tijdens verzenden.	Bluetooth dropped while sending.
 La roue a interrompu la mise à jour (bloc %lld).	Het wiel onderbrak de update (blok %lld).	The wheel aborted the update (block %lld).
 Pas de confirmation au bloc %lld.	Geen bevestiging bij blok %lld.	No confirmation at block %lld.
+Réglages d'origine (Kingsong)	Originele instellingen (Kingsong)	Factory settings (Kingsong)
+Réglages Kingsong	Kingsong-instellingen	Kingsong settings
+Connecte une roue Kingsong.	Verbind een Kingsong-wiel.	Connect a Kingsong wheel.
+Calibrer l'horizontale des pédales	Horizontale van de pedalen kalibreren	Calibrate pedal level
+Roue à l'arrêt, pédales bien à l'horizontale (sur la béquille ou contre un mur), puis lance le calibrage.	Wiel stil, pedalen mooi horizontaal (op de standaard of tegen een muur), start dan de kalibratie.	Wheel still, pedals level (on the kickstand or against a wall), then start calibration.
+Calibrage envoyé	Kalibratie verzonden	Calibration sent

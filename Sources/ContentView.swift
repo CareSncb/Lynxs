@@ -870,6 +870,7 @@ struct AtelierHiddenView: View {
                     NavigationLink { BatteryCellsView() } label: { Label("Cellules de la batterie", systemImage: "battery.100percent") }
                     if ble.isLdAp { NavigationLink { NosfetHubView() } label: { Label("Réglages d'origine (Leaperkim / Nosfet)", systemImage: "slider.horizontal.below.square.filled.and.square") } }
                     if ble.isBegode { NavigationLink { BegodeSettingsView() } label: { Label("Réglages d'origine (Begode)", systemImage: "slider.horizontal.below.square.filled.and.square") } }
+                    if ble.isKingsong { NavigationLink { KingsongSettingsView() } label: { Label("Réglages d'origine (Kingsong)", systemImage: "slider.horizontal.below.square.filled.and.square") } }
                 } header: {
                     Text(Business.name)
                 }
