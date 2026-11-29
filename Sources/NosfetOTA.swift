@@ -233,6 +233,11 @@ final class EchoBuffer: @unchecked Sendable {
         }
         return false
     }
+    /// Renvoie le premier octet du tampon appartenant à l'ensemble (pour les accusés YModem).
+    func firstMatch(_ wanted: Set<UInt8>) -> UInt8? {
+        lock.lock(); defer { lock.unlock() }
+        return bytes.first(where: { wanted.contains($0) })
+    }
 }
 
 struct NosfetOTAView: View {

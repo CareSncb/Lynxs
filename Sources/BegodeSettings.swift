@@ -83,6 +83,10 @@ struct BegodeSettingsView: View {
                     Button("Afficher en miles") { if let p = bp { run(p.begodeUnits(miles: true), "miles") } }
                 } header: { Text("Divers") }
 
+                Section {
+                    NavigationLink { BegodeOTAView() } label: { Label("Mise à jour du firmware", systemImage: "arrow.down.app") }
+                } header: { Text("Firmware") }
+
                 if let message { Section { Text(message).font(.caption).foregroundStyle(.secondary) } }
             }
         }

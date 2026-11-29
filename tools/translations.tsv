@@ -964,3 +964,23 @@ Basculer le mode de conduite	Rijmodus wisselen	Toggle ride mode
 Afficher en km/h	Weergeven in km/u	Show in km/h
 Afficher en miles	Weergeven in mijl	Show in miles
 %@ envoyé	%@ verzonden	%@ sent
+Mise à jour Begode	Begode-update	Begode update
+Choisir le fichier firmware (.bin)	Firmwarebestand kiezen (.bin)	Choose firmware file (.bin)
+Télécharge le firmware .bin prévu pour CE modèle de roue (site/forum Begode), puis choisis-le ici.	Download het .bin-firmware voor DIT wielmodel (Begode-site/forum) en kies het hier.	Download the .bin firmware made for THIS wheel model (Begode site/forum), then choose it here.
+Roue à l'arrêt, batterie au-dessus de 50 %, iPhone tout près. Ne coupe rien pendant le transfert.	Wiel stil, batterij boven 50 %, iPhone vlakbij. Onderbreek niets tijdens de overdracht.	Wheel stopped, battery above 50 %, iPhone close by. Don't interrupt anything during the transfer.
+Choisis un firmware, puis lance la mise à jour.	Kies een firmware en start dan de update.	Choose a firmware, then start the update.
+Passage de la roue en mode mise à jour…	Wiel gaat naar updatemodus…	Putting the wheel in update mode…
+Envoi du firmware…	Firmware verzenden…	Sending firmware…
+Finalisation…	Afronden…	Finishing…
+Mise à jour réussie — redémarre la roue	Update geslaagd — herstart het wiel	Update successful — restart the wheel
+Mettre à jour le firmware de la roue ?	Firmware van het wiel updaten?	Update the wheel's firmware?
+Un firmware qui n'est pas celui de cette roue, ou un transfert coupé, peut rendre la roue inutilisable. Garde l'appli officielle à portée au cas où.	Een firmware die niet bij dit wiel hoort, of een onderbroken overdracht, kan het wiel onbruikbaar maken. Houd de officiële app bij de hand.	A firmware that isn't this wheel's, or an interrupted transfer, can brick the wheel. Keep the official app handy just in case.
+Fichier illisible ou trop petit.	Bestand onleesbaar of te klein.	File unreadable or too small.
+Choisis d'abord un fichier firmware .bin.	Kies eerst een .bin-firmwarebestand.	Choose a .bin firmware file first.
+Batterie sous 50 % : charge la roue avant la mise à jour.	Batterij onder 50 %: laad het wiel op vóór de update.	Battery below 50 %: charge the wheel before updating.
+La roue n'est pas passée en mode mise à jour. Vérifie le modèle et réessaie.	Het wiel is niet in updatemodus gegaan. Controleer het model en probeer opnieuw.	The wheel didn't enter update mode. Check the model and try again.
+La roue a refusé l'en-tête du firmware.	Het wiel weigerde de firmware-header.	The wheel rejected the firmware header.
+Mise à jour annulée.	Update geannuleerd.	Update cancelled.
+Bluetooth coupé pendant l'envoi.	Bluetooth verbroken tijdens verzenden.	Bluetooth dropped while sending.
+La roue a interrompu la mise à jour (bloc %lld).	Het wiel onderbrak de update (blok %lld).	The wheel aborted the update (block %lld).
+Pas de confirmation au bloc %lld.	Geen bevestiging bij blok %lld.	No confirmation at block %lld.

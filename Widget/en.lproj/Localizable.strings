@@ -114,10 +114,12 @@
 "Batterie nécessaire (aller)" = "Battery needed (one way)";
 "Batterie réelle" = "True battery";
 "Batterie réelle et vitesse économe" = "True battery and eco speed";
+"Batterie sous 50 % : charge la roue avant la mise à jour." = "Battery below 50 %: charge the wheel before updating.";
 "Bienvenue" = "Welcome";
 "Bips progressifs dans les écouteurs" = "Progressive beeps in your earphones";
 "Bleu : vitesse (km/h) · Orange : PWM (%) · Axe horizontal en minutes" = "Blue: speed (km/h) · Orange: PWM (%) · Horizontal axis in minutes";
 "Bloquée à 25 km/h" = "Limited to 25 km/h";
+"Bluetooth coupé pendant l'envoi." = "Bluetooth dropped while sending.";
 "Bluetooth coupé pendant l'envoi. Rapproche-toi et relance avec « Reprendre »." = "Bluetooth dropped while sending. Move closer and restart with « Resume ».";
 "Bouton au guidon" = "Handlebar button";
 "Bouton guidon" = "Handlebar button";
@@ -182,6 +184,9 @@
 "Chercher une roue" = "Search for a wheel";
 "Choisir la roue" = "Choose the wheel";
 "Choisir la vidéo filmée pendant ce trajet" = "Choose the video filmed during this ride";
+"Choisir le fichier firmware (.bin)" = "Choose firmware file (.bin)";
+"Choisis d'abord un fichier firmware .bin." = "Choose a .bin firmware file first.";
+"Choisis un firmware, puis lance la mise à jour." = "Choose a firmware, then start the update.";
 "Chute détectée ?" = "Fall detected?";
 "Chute totale" = "Total drop";
 "Classement" = "Leaderboard";
@@ -330,6 +335,7 @@
 "Entretien" = "Maintenance";
 "Entretien de la roue" = "Wheel maintenance";
 "Envoi du firmware à la roue…" = "Sending firmware to the wheel…";
+"Envoi du firmware…" = "Sending firmware…";
 "Envoi terminé, mais la nouvelle version n'est pas encore confirmée. Éteins et rallume la roue puis vérifie la version." = "Sending finished, but the new version isn't confirmed yet. Turn the wheel off and on, then check the version.";
 "Envoyer au client (e-mail, WhatsApp…)" = "Send to the customer (email, WhatsApp…)";
 "Envoyer autrement…" = "Send another way…";
@@ -363,9 +369,11 @@
 "Fiche diagnostic de la roue connectée" = "Diagnostic report for the connected wheel";
 "Fiches clients" = "Customer files";
 "Fichier firmware trop petit : téléchargement incomplet." = "Firmware file too small: incomplete download.";
+"Fichier illisible ou trop petit." = "File unreadable or too small.";
 "Figer les 60 dernières secondes" = "Freeze the last 60 seconds";
 "Filme ta sortie avec l'appareil photo de l'iPhone (sur le torse ou le guidon). L'appli retrouve les meilleurs moments (pointes de vitesse, accélérations, effort) grâce à l'heure de la vidéo, garde jusqu'à 10 passages de 6 s et incruste la vitesse, le PWM et la batterie." = "Film your ride with the iPhone camera (on your chest or handlebar). The app finds the best moments (top speed, accelerations, effort) using the video's time, keeps up to 10 clips of 6 s and overlays speed, PWM and battery.";
 "Fin" = "End";
+"Finalisation…" = "Finishing…";
 "Firmware" = "Firmware";
 "Firmware précis (code)" = "Specific firmware (code)";
 "Fixe une télécommande selfie Bluetooth au guidon et associe-la dans Réglages → Bluetooth. 1 appui = klaxon, 2 appuis rapides = phare, 3 appuis = parler à l’intercom. Bouton Flic : dans l'appli Flic, choisis l'action Raccourcis puis « Klaxonner » ou « Phare »." = "Mount a Bluetooth selfie remote on the handlebar and pair it in Settings → Bluetooth. 1 press = horn, 2 quick presses = headlight, 3 presses = talk on the intercom. Flic button: in the Flic app, choose the Shortcuts action then « Klaxonner » or « Phare ».";
@@ -423,10 +431,13 @@
 "La marge de sécurité est la réserve de puissance restante (100 % − PWM). Sous le seuil, les bips s'accélèrent et montent dans les aigus à mesure que la marge fond. Sans PWM envoyé par la roue, elle est estimée avec la vitesse max à pleine charge. Les alarmes vitesse et PWM de la roue utilisent les mêmes bips." = "The safety margin is the remaining power reserve (100 % − PWM). Below the threshold, beeps speed up and rise in pitch as the margin shrinks. Without PWM from the wheel, it's estimated from the top speed at full charge. The speed and PWM alarms use the same beeps.";
 "La position est mémorisée chaque fois qu'une roue se déconnecte (GPS actif pendant le trajet)." = "The location is saved every time a wheel disconnects (GPS active during the ride).";
 "La première photo prise pendant le trajet est ajoutée automatiquement si tu autorises l'accès aux photos." = "The first photo taken during the ride is added automatically if you allow access to photos.";
+"La roue a interrompu la mise à jour (bloc %lld)." = "The wheel aborted the update (block %lld).";
+"La roue a refusé l'en-tête du firmware." = "The wheel rejected the firmware header.";
 "La roue doit rester connectée à l'iPhone pendant la charge. L'alerte température prévient aussi quand la température monte vite." = "The wheel must stay connected to the iPhone while charging. The temperature alert also warns when the temperature rises quickly.";
 "La roue doit être à l'arrêt." = "The wheel must be stopped.";
 "La roue est repérée quand elle est allumée sans être connectée à un téléphone (garée, en charge, en vente). Garde aussi l'AirTag : les deux se complètent." = "The wheel is spotted when it is powered on without being connected to a phone (parked, charging, for sale). Keep the AirTag too: they complement each other.";
 "La roue est à jour" = "The wheel is up to date";
+"La roue n'est pas passée en mode mise à jour. Vérifie le modèle et réessaie." = "The wheel didn't enter update mode. Check the model and try again.";
 "La roue se verrouille seulement si elle est immobile depuis au moins 10 s et que tu es loin depuis 8 s. Elle se déverrouille quand le signal redevient fort ou quand tu te reconnectes. Jamais en roulant." = "The wheel only locks if it has been still for at least 10 s and you have been away for 8 s. It unlocks when the signal is strong again or when you reconnect. Never while riding.";
 "La vitesse maximale n'est pas réglable ici : elle reste fixée par le bridage 25 km/h de l'appli." = "Max speed can't be set here: it stays fixed by the app's 25 km/h limiter.";
 "Lancer" = "Start";
@@ -490,12 +501,16 @@
 "Mettre à jour" = "Update";
 "Mettre à jour la roue" = "Update the wheel";
 "Mettre à jour la roue ?" = "Update the wheel?";
+"Mettre à jour le firmware de la roue ?" = "Update the wheel's firmware?";
 "Mise à jour" = "Update";
+"Mise à jour Begode" = "Begode update";
 "Mise à jour Nosfet" = "Nosfet update";
+"Mise à jour annulée." = "Update cancelled.";
 "Mise à jour annulée. La roue est peut-être en mode démarrage : relance avec « Reprendre »." = "Update cancelled. The wheel may be in boot mode: restart with « Resume ».";
 "Mise à jour disponible" = "Update available";
 "Mise à jour du firmware" = "Firmware update";
 "Mise à jour réussie" = "Update successful";
+"Mise à jour réussie — redémarre la roue" = "Update successful — restart the wheel";
 "Mode" = "Mode";
 "Mode EDM : 25 km/h, vitesse maximale des engins de déplacement motorisés autorisés sur la voie publique en Belgique" = "PLEV mode: 25 km/h, the maximum speed for personal light electric vehicles on public roads in Belgium";
 "Mode atelier" = "Workshop mode";
@@ -602,6 +617,7 @@
 "Partager mes réglages (QR code)" = "Share my settings (QR code)";
 "Participants" = "Participants";
 "Participer au réseau anti-vol" = "Join the anti-theft network";
+"Pas de confirmation au bloc %lld." = "No confirmation at block %lld.";
 "Pas de relance" = "No reminder";
 "Pas encore assez de mesures." = "Not enough measurements yet.";
 "Pas encore calibré pour cette roue." = "Not calibrated for this wheel yet.";
@@ -729,6 +745,7 @@
 "Roue non connectée." = "Wheel not connected.";
 "Roue seulement" = "Wheel only";
 "Roue sur la béquille (inclinée entre 40° et 90°), batterie au-dessus de 50 %, chargeur débranché. Garde l'iPhone près de la roue et l'appli ouverte jusqu'à la fin." = "Wheel on its kickstand (tilted between 40° and 90°), battery above 50 %, charger unplugged. Keep the iPhone close to the wheel and the app open until the end.";
+"Roue à l'arrêt, batterie au-dessus de 50 %, iPhone tout près. Ne coupe rien pendant le transfert." = "Wheel stopped, battery above 50 %, iPhone close by. Don't interrupt anything during the transfer.";
 "Roues des clients" = "Customers' wheels";
 "Roues des clients (suivi à distance)" = "Customers' wheels (remote tracking)";
 "Roues suivies" = "Tracked wheels";
@@ -868,6 +885,7 @@
 "Trophées" = "Trophies";
 "Tu recevras une notification le jour venu, et le client apparaîtra dans « Relances clients »." = "You'll get a notification on the day, and the customer will appear in « Customer reminders ».";
 "Tunnel : en journée, si le GPS décroche d'un coup en roulant, le phare s'allume, puis s'éteint 5 s après la sortie. Groupe : pendant une sortie de groupe en direct, celui de devant entend « Karim est à 400 m derrière, ralentis » et celui qui décroche entend la direction prise par le groupe." = "Tunnel: in daytime, if the GPS suddenly drops while riding, the headlight turns on, then off 5 s after the exit. Group: during a live group ride, the rider in front hears « Karim is 400 m behind, slow down » and whoever falls behind hears which direction the group took.";
+"Télécharge le firmware .bin prévu pour CE modèle de roue (site/forum Begode), puis choisis-le ici." = "Download the .bin firmware made for THIS wheel model (Begode site/forum), then choose it here.";
 "Téléchargement…" = "Downloading…";
 "Télécharger ce firmware" = "Download this firmware";
 "Télécharger la nouvelle version (.ipa)" = "Download the new version (.ipa)";
@@ -878,6 +896,7 @@
 "Téléphone du contact (SMS)" = "Contact's phone (text)";
 "Téléphone seulement" = "Phone only";
 "Un code personnel s'ajoute au code atelier (les deux fonctionnent). Il protège le débridage, l'antivol et la vitesse maximale. Stocké dans le trousseau sécurisé de l'iPhone." = "A personal code adds to the workshop code (both work). It protects unlocking, the anti-theft and the max speed. Stored in the iPhone's secure keychain.";
+"Un firmware qui n'est pas celui de cette roue, ou un transfert coupé, peut rendre la roue inutilisable. Garde l'appli officielle à portée au cas où." = "A firmware that isn't this wheel's, or an interrupted transfer, can brick the wheel. Keep the official app handy just in case.";
 "Un gros choc en roulant (nid-de-poule, bordure) est ajouté sur la carte. En approchant d'un danger connu, l'appli te prévient à voix haute. Les dangers sont partagés avec ton club (ou avec tous les utilisateurs de l'appli sans club), sans ton nom, et s'effacent après 3 semaines." = "A hard impact while riding (pothole, kerb) is added to the map. When you approach a known hazard, the app warns you out loud. Hazards are shared with your club (or with all users without a club), without your name, and expire after 3 weeks.";
 "Un pneu perd environ 0,1 bar quand la température baisse de 10 °C. L'appli te prévient quand l'écart devient important." = "A tyre loses about 0.1 bar when the temperature drops by 10 °C. The app warns you when the difference becomes large.";
 "Une chaîne YouTube : https://www.youtube.com/feeds/videos.xml?channel_id=… — un sujet du forum ou un blog de marque : son adresse RSS." = "A YouTube channel: https://www.youtube.com/feeds/videos.xml?channel_id=… — a forum thread or brand blog: its RSS address.";
