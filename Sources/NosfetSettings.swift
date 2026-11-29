@@ -235,3 +235,82 @@ struct NosfetExpertView: View {
         .onAppear { ble.nosfetRequestConfig() }
     }
 }
+
+/// Toutes les fonctions de l'appli officielle Nosfet, regroupées dans le menu atelier.
+struct NosfetHubView: View {
+    @EnvironmentObject var ble: BLEManager
+    var body: some View {
+        List {
+            Section {
+                NavigationLink { NosfetSettingsView() } label: { Label("Réglages de conduite et de la roue", systemImage: "slider.horizontal.3") }
+                NavigationLink { NosfetExpertView() } label: { Label("Vitesse, alertes, moteur et charge", systemImage: "gauge.with.dots.needle.67percent") }
+                NavigationLink { NosfetLevelView() } label: { Label("Calibrage du niveau (gyroscope)", systemImage: "level") }
+                NavigationLink { NosfetOTAView() } label: { Label("Mise à jour du firmware", systemImage: "arrow.down.app") }
+                NavigationLink { EventLogView() } label: { Label("Journal d'erreurs de la roue", systemImage: "list.bullet.rectangle") }
+                NavigationLink { BatteryCellsView() } label: { Label("Cellules de la batterie", systemImage: "battery.100percent") }
+                NavigationLink { NosfetDataView() } label: { Label("Données internes (ingénieur)", systemImage: "waveform.path.ecg") }
+                Button { ble.nosfetSetTime() } label: { Label("Mettre la roue à l'heure", systemImage: "clock.arrow.circlepath") }
+            } footer: {
+                Text("Toutes les fonctions de l'appli officielle Nosfet. Les réglages de vitesse ne s'ouvrent que quand le casque a débridé la roue.")
+            }
+        }
+        .themedList()
+        .navigationTitle("Nosfet")
+        .onAppear { ble.nosfetRequestConfig() }
+    }
+}
+
+/// Toutes les mesures envoyées par la roue, y compris celles réservées aux ingénieurs dans l'appli officielle.
+struct NosfetDataView: View {
+    @EnvironmentObject var ble: BLEManager
+    private func row(_ t: LocalizedStringKey, _ v: Double?, _ f: String) -> some View {
+        LabeledContent(t, value: v.map { String(format: f, $0) } ?? "—")
+    }
+    var body: some View {
+        let d = ble.data
+        List {
+            Section("Batterie") {
+                row("Tension", d.voltage, "%.1f V")
+                row("Courant batterie", d.batteryCurrent, "%.1f A")
+                row("Charge (BMS de la roue)", d.bmsSOC, "%.0f %%")
+                row("Courant de charge", d.chargeCurrent, "%.1f A")
+                if let c = d.bmsCurrents, c.count == 2 {
+                    row("Courant BMS gauche", c[0], "%.1f A")
+                    row("Courant BMS droit", c[1], "%.1f A")
+                }
+                LabeledContent("En charge", value: d.isCharging ? String(localized: "Oui") : String(localized: "Non"))
+            }
+            Section("Moteur") {
+                row("Vitesse", d.speed, "%.1f km/h")
+                row("Courant moteur", d.phaseCurrent, "%.1f A")
+                row("Pic de courant moteur", d.phasePeak, "%.1f A")
+                row("PWM", d.pwm, "%.1f %%")
+                row("Température MOSFET", d.mosTemp, "%.1f °C")
+                row("Température de la puce", d.chipTemp, "%.1f °C")
+                row("Température du gyroscope", d.temperature, "%.1f °C")
+            }
+            Section("Équilibre") {
+                row("Angle des pédales", d.pitchAngle, "%.1f°")
+                row("Inclinaison latérale", d.rollAngle, "%.1f°")
+            }
+            Section("Limites lues dans la roue") {
+                row("Vitesse max (tiltback)", d.speedLimitKnown ? d.speedLimit : nil, "%.0f km/h")
+                row("Alerte de vitesse", d.speedAlert > 0 ? d.speedAlert : nil, "%.0f km/h")
+            }
+            Section("Divers") {
+                row("Prise USB (tension)", d.usbVoltage, "%.1f V")
+                row("Prise USB (courant)", d.usbCurrent, "%.2f A")
+                row("Trajet", d.tripDistance, "%.2f km")
+                row("Total", d.totalDistance, "%.1f km")
+                LabeledContent("Firmware", value: NosfetOTA.displayVersion(raw: d.firmwareRaw) ?? "—")
+            }
+            if let cfg = ble.nosfetConfig {
+                Section("Réglages bruts (24 octets)") {
+                    Text(cfg.map { String(format: "%02X", $0) }.joined(separator: " ")).font(.caption.monospaced())
+                }
+            }
+        }
+        .themedList()
+        .navigationTitle("Données internes")
+    }
+}

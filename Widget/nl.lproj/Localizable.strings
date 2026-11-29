@@ -43,6 +43,7 @@
 "Analyse de tes trajets…" = "Je ritten worden geanalyseerd…";
 "Ancienne commande texte" = "Oude tekstopdracht";
 "Angle actuel" = "Huidige hoek";
+"Angle des pédales" = "Pedaalhoek";
 "Annoncer les zones" = "Zones aankondigen";
 "Annonces dans les écouteurs" = "Meldingen in je oortjes";
 "Annonces vocales" = "Gesproken meldingen";
@@ -212,6 +213,8 @@
 "Correction de tension" = "Spanningscorrectie";
 "Couper l'intercom" = "Intercom uitschakelen";
 "Couper la sirène" = "Sirene uitzetten";
+"Courant BMS droit" = "Stroom BMS rechts";
+"Courant BMS gauche" = "Stroom BMS links";
 "Courant BMS gauche / droit" = "Stroom BMS links / rechts";
 "Courant batterie" = "Batterijstroom";
 "Courant de charge" = "Laadstroom";
@@ -251,7 +254,10 @@
 "Disponibles" = "Beschikbaar";
 "Distance" = "Afstand";
 "Distance prévue" = "Geplande afstand";
+"Divers" = "Diversen";
 "Documents" = "Documenten";
+"Données internes" = "Interne gegevens";
+"Données internes (ingénieur)" = "Interne gegevens (ingenieur)";
 "Dures" = "Hard";
 "Dureté" = "Hardheid";
 "Dès qu'une de ces roues s'allume, l'iPhone s'y connecte tout seul, même appli fermée ou téléphone verrouillé (sauf si tu as fermé l'appli en la balayant). La montre reçoit les données via l'iPhone : une roue n'accepte qu'une seule connexion Bluetooth." = "Zodra een van deze wielen aangaat, verbindt de iPhone automatisch, zelfs met de app gesloten of de telefoon vergrendeld (behalve als je de app hebt weggeveegd). De watch krijgt de gegevens via de iPhone: een wiel aanvaardt maar één Bluetooth-verbinding.";
@@ -279,6 +285,7 @@
 "Effacer" = "Wissen";
 "Effacer le journal" = "Logboek wissen";
 "Emprunteur" = "Lener";
+"En charge" = "Aan het laden";
 "En direct (sans décalage)" = "Rechtstreeks (zonder vertraging)";
 "Engin de déplacement motorisé — conforme à la réglementation belge" = "Gemotoriseerd voortbewegingstoestel — conform de Belgische regelgeving";
 "Enregistrer" = "Opslaan";
@@ -372,6 +379,7 @@
 "Je viens de gonfler mon pneu" = "Ik heb net mijn band opgepompt";
 "Journal d'erreurs" = "Foutenlogboek";
 "Journal d'erreurs (Leaperkim)" = "Foutenlogboek (Leaperkim)";
+"Journal d'erreurs de la roue" = "Foutenlogboek van het wiel";
 "Journal de bord" = "Logboek";
 "Journal technique" = "Technisch logboek";
 "Jours roulés" = "Gereden dagen";
@@ -425,6 +433,7 @@
 "Limite actuelle" = "Huidige limiet";
 "Limite envoyée à la roue quand le casque la débride. Sans casque, la roue reste à 25 km/h." = "Limiet die naar het wiel wordt gestuurd als de helm het ontgrendelt. Zonder helm blijft het wiel op 25 km/u.";
 "Limite lue sur la roue : 25 km/h" = "Limiet gelezen op het wiel: 25 km/u";
+"Limites lues dans la roue" = "Limieten gelezen in het wiel";
 "Lire le journal d'erreurs de la roue" = "Foutenlogboek van het wiel lezen";
 "Lisse" = "Glad";
 "Live Activity (Dynamic Island + montre)" = "Live Activity (Dynamic Island + watch)";
@@ -454,6 +463,7 @@
 "Mise à jour Nosfet" = "Nosfet-update";
 "Mise à jour annulée. La roue est peut-être en mode démarrage : relance avec « Reprendre »." = "Update geannuleerd. Het wiel staat misschien in opstartmodus: start opnieuw met « Hervatten ».";
 "Mise à jour disponible" = "Update beschikbaar";
+"Mise à jour du firmware" = "Firmware-update";
 "Mise à jour réussie" = "Update geslaagd";
 "Mode" = "Modus";
 "Mode EDM : 25 km/h, vitesse maximale des engins de déplacement motorisés autorisés sur la voie publique en Belgique" = "Modus GV: 25 km/u, maximumsnelheid voor gemotoriseerde voortbewegingstoestellen op de openbare weg in België";
@@ -491,9 +501,12 @@
 "Nom du casque" = "Naam van de helm";
 "Nom du client" = "Naam van de klant";
 "Nom du défi" = "Naam van de uitdaging";
+"Non" = "Nee";
 "Normale" = "Normaal";
+"Nosfet" = "Nosfet";
 "Nosfet : mise à jour du firmware" = "Nosfet: firmware-update";
 "Nosfet : réglages avancés" = "Nosfet: geavanceerde instellingen";
+"Nosfet : toutes les fonctions" = "Nosfet: alle functies";
 "Nosfet avancé" = "Nosfet geavanceerd";
 "Notification Brider / Débrider" = "Melding Begrenzen / Ontgrendelen";
 "Notification chaque matin" = "Elke ochtend een melding";
@@ -518,6 +531,7 @@
 "Organisée par" = "Georganiseerd door";
 "Ou touche la carte à l'endroit voulu. Les prises sont partagées avec ton club (chiffrées avec son code)." = "Of tik op de kaart op de gewenste plek. Stopcontacten worden gedeeld met je club (versleuteld met de clubcode).";
 "Oublier" = "Vergeten";
+"Oui" = "Ja";
 "Oui, elle a été volée" = "Ja, het is gestolen";
 "Outils" = "Hulpmiddelen";
 "Ouvrir l'itinéraire dans Plans" = "Route openen in Kaarten";
@@ -585,6 +599,8 @@
 "Pression des pneus" = "Bandenspanning";
 "Pression estimée aujourd'hui" = "Geschatte druk vandaag";
 "Prise USB" = "USB-aansluiting";
+"Prise USB (courant)" = "USB-aansluiting (stroom)";
+"Prise USB (tension)" = "USB-aansluiting (spanning)";
 "Prises partagées" = "Gedeelde stopcontacten";
 "Prises partagées du club" = "Gedeelde stopcontacten van de club";
 "Prix" = "Prijs";
@@ -689,6 +705,8 @@
 "Réglages appliqués ✓" = "Instellingen toegepast ✓";
 "Réglages avancés" = "Geavanceerde instellingen";
 "Réglages avancés (montre, alarmes, diagnostic)" = "Geavanceerde instellingen (watch, alarmen, diagnose)";
+"Réglages bruts (24 octets)" = "Ruwe instellingen (24 bytes)";
+"Réglages de conduite et de la roue" = "Rij- en wielinstellingen";
 "Réglages de la Nosfet" = "Instellingen van de Nosfet";
 "Réglages de la roue" = "Wielinstellingen";
 "Réglages lus dans la roue" = "Instellingen gelezen uit het wiel";
@@ -748,6 +766,7 @@
 "Temps réel" = "Realtime";
 "Température MOSFET" = "MOSFET-temperatuur";
 "Température de la puce" = "Chiptemperatuur";
+"Température du gyroscope" = "Temperatuur van de gyroscoop";
 "Températures : " = "Temperaturen: ";
 "Tension" = "Spanning";
 "Tension (V) et courant (A)" = "Spanning (V) en stroom (A)";
@@ -773,6 +792,7 @@
 "Ton prénom" = "Je voornaam";
 "Ton prénom (affiché sur la carte)" = "Je voornaam (getoond op de kaart)";
 "Ton prénom (dans le message)" = "Je voornaam (in het bericht)";
+"Total" = "Totaal";
 "Total HTVA" = "Totaal excl. btw";
 "Total TVAC" = "Totaal incl. btw";
 "Touche la carte pour placer une zone. En y entrant, la roue est bridée à 25 km/h au prochain arrêt. En sortant, elle retrouve sa limite habituelle au prochain arrêt." = "Tik op de kaart om een zone te plaatsen. Bij het binnenrijden wordt het wiel bij de volgende stop begrensd op 25 km/u. Bij het buitenrijden krijgt het bij de volgende stop zijn gewone limiet terug.";
@@ -784,10 +804,12 @@
 "Tous les utilisateurs de l'appli vont la rechercher autour d'eux. Pense aussi à porter plainte." = "Alle gebruikers van de app gaan het rondom zich zoeken. Doe ook aangifte bij de politie.";
 "Tout" = "Alles";
 "Tout marquer comme lu" = "Alles als gelezen markeren";
+"Toutes les fonctions de l'appli officielle Nosfet. Les réglages de vitesse ne s'ouvrent que quand le casque a débridé la roue." = "Alle functies van de officiële Nosfet-app. De snelheidsinstellingen openen alleen wanneer de helm het wiel heeft vrijgegeven.";
 "Toutes les news (sinon rumeurs et nouveaux modèles)" = "Al het nieuws (anders geruchten en nieuwe modellen)";
 "Toutes tes roues : dernière batterie connue et charge en cours." = "Al je wielen: laatst gekende batterij en laden.";
 "Tracé GPS" = "Gps-spoor";
 "Traduction en cours…" = "Bezig met vertalen…";
+"Trajet" = "Rit";
 "Trajets" = "Ritten";
 "Trajets de référence" = "Referentieritten";
 "Trajets récents" = "Recente ritten";
@@ -829,6 +851,7 @@
 "Vitesse max" = "Topsnelheid";
 "Vitesse max (tiltback)" = "Max. snelheid (tiltback)";
 "Vitesse maximale et débridage" = "Maximumsnelheid en ontgrendelen";
+"Vitesse, alertes, moteur et charge" = "Snelheid, alarmen, motor en laden";
 "Voir l'endroit" = "Plek bekijken";
 "Voir l'endroit sur Plans" = "Plek bekijken in Kaarten";
 "Volume" = "Volume";
@@ -872,6 +895,7 @@
 "Écran Contrôle (police)" = "Controlescherm (politie)";
 "Écran verrouillé et Apple Watch" = "Vergrendelscherm en Apple Watch";
 "Énergie par km (à vitesse égale)" = "Energie per km (bij gelijke snelheid)";
+"Équilibre" = "Balans";
 "Étapes" = "Stappen";
 "État" = "Status";
 "État au départ (rayures, pneu…)" = "Staat bij vertrek (krassen, band…)";

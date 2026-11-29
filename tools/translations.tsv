@@ -885,3 +885,30 @@ Débranche le chargeur pendant la mise à jour.	Koppel de lader los tijdens de u
 Mise à jour annulée. La roue est peut-être en mode démarrage : relance avec « Reprendre ».	Update geannuleerd. Het wiel staat misschien in opstartmodus: start opnieuw met « Hervatten ».	Update cancelled. The wheel may be in boot mode: restart with « Resume ».
 Bluetooth coupé pendant l'envoi. Rapproche-toi et relance avec « Reprendre ».	Bluetooth verbroken tijdens het verzenden. Kom dichterbij en start opnieuw met « Hervatten ».	Bluetooth dropped while sending. Move closer and restart with « Resume ».
 Envoi terminé, mais la nouvelle version n'est pas encore confirmée. Éteins et rallume la roue puis vérifie la version.	Verzenden klaar, maar de nieuwe versie is nog niet bevestigd. Zet het wiel uit en weer aan en controleer de versie.	Sending finished, but the new version isn't confirmed yet. Turn the wheel off and on, then check the version.
+Nosfet : toutes les fonctions	Nosfet: alle functies	Nosfet: all features
+Réglages de conduite et de la roue	Rij- en wielinstellingen	Riding and wheel settings
+Vitesse, alertes, moteur et charge	Snelheid, alarmen, motor en laden	Speed, alerts, motor and charging
+Mise à jour du firmware	Firmware-update	Firmware update
+Journal d'erreurs de la roue	Foutenlogboek van het wiel	Wheel error log
+Données internes (ingénieur)	Interne gegevens (ingenieur)	Internal data (engineer)
+Toutes les fonctions de l'appli officielle Nosfet. Les réglages de vitesse ne s'ouvrent que quand le casque a débridé la roue.	Alle functies van de officiële Nosfet-app. De snelheidsinstellingen openen alleen wanneer de helm het wiel heeft vrijgegeven.	All features of the official Nosfet app. Speed settings only open once the helmet has unlocked the wheel.
+Nosfet	Nosfet	Nosfet
+Batterie	Batterij	Battery
+Tension	Spanning	Voltage
+Courant BMS gauche	Stroom BMS links	Left BMS current
+Courant BMS droit	Stroom BMS rechts	Right BMS current
+En charge	Aan het laden	Charging
+Oui	Ja	Yes
+Non	Nee	No
+PWM	PWM	PWM
+Température du gyroscope	Temperatuur van de gyroscoop	Gyroscope temperature
+Équilibre	Balans	Balance
+Angle des pédales	Pedaalhoek	Pedal angle
+Limites lues dans la roue	Limieten gelezen in het wiel	Limits read from the wheel
+Divers	Diversen	Miscellaneous
+Prise USB (tension)	USB-aansluiting (spanning)	USB port (voltage)
+Prise USB (courant)	USB-aansluiting (stroom)	USB port (current)
+Trajet	Rit	Trip
+Total	Totaal	Total
+Réglages bruts (24 octets)	Ruwe instellingen (24 bytes)	Raw settings (24 bytes)
+Données internes	Interne gegevens	Internal data
