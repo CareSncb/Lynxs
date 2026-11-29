@@ -1,5 +1,6 @@
 import AVFoundation
 import CoreImage
+import MapKit
 import Photos
 import PhotosUI
 import SwiftUI
