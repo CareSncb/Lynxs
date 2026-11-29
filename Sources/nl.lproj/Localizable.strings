@@ -172,6 +172,7 @@
 "Connecte la roue pour voir son entretien." = "Verbind het wiel om het onderhoud te zien.";
 "Connecte ta roue pour comparer avec ta batterie actuelle." = "Verbind je wiel om te vergelijken met je huidige batterij.";
 "Connecte ta roue pour joindre son diagnostic automatiquement" = "Verbind je wiel om de diagnose automatisch toe te voegen";
+"Connecte une roue pour la voir ici." = "Verbind een wiel om het hier te zien.";
 "Connectée" = "Verbonden";
 "Connexion" = "Verbinding";
 "Connexion automatique" = "Automatisch verbinden";
@@ -208,6 +209,7 @@
 "Depuis" = "Sinds";
 "Dernier appui" = "Laatste druk";
 "Dernière roue volée croisée" = "Laatst gekruiste gestolen wiel";
+"Dernière vérification" = "Laatste controle";
 "Devis et factures" = "Offertes en facturen";
 "Diagnostic" = "Diagnose";
 "Diffuser" = "Uitzenden";
@@ -246,6 +248,7 @@
 "Engin de déplacement motorisé — conforme à la réglementation belge" = "Gemotoriseerd voortbewegingstoestel — conform de Belgische regelgeving";
 "Enregistrer" = "Opslaan";
 "Enregistrer / partager la vidéo" = "Video opslaan / delen";
+"Enregistrer cette adresse" = "Dit adres opslaan";
 "Enregistrer et créer le PDF" = "Opslaan en pdf maken";
 "Enregistrer la sauvegarde (Fichiers, AirDrop…)" = "Back-up bewaren (Bestanden, AirDrop…)";
 "Enregistrer la zone" = "Zone opslaan";
@@ -316,6 +319,7 @@
 "Je viens !" = "Ik kom!";
 "Journal d'erreurs" = "Foutenlogboek";
 "Journal d'erreurs (Leaperkim)" = "Foutenlogboek (Leaperkim)";
+"Journal de bord" = "Logboek";
 "Jours roulés" = "Gereden dagen";
 "Kilométrage" = "Kilometerstand";
 "Klaxon" = "Claxon";
@@ -363,6 +367,8 @@
 "Lisse" = "Glad";
 "Live Activity (Dynamic Island + montre)" = "Live Activity (Dynamic Island + watch)";
 "Lynx S : 36S (151,2 V). InMotion P6 : 56S (235,2 V). Corrigé automatiquement si la tension mesurée dépasse le pack choisi. Sur Begode, ce réglage sert aussi à calculer la tension. Le pourcentage est une estimation." = "Lynx S: 36S (151,2 V). InMotion P6: 56S (235,2 V). Automatisch gecorrigeerd als de gemeten spanning het gekozen pakket overschrijdt. Bij Begode dient deze instelling ook om de spanning te berekenen. Het percentage is een schatting.";
+"Ma maison" = "Mijn huis";
+"Ma maison = ma position actuelle" = "Mijn huis = mijn huidige positie";
 "Ma roue est retrouvée" = "Mijn wiel is teruggevonden";
 "Mains libres (détection de voix)" = "Handsfree (spraakdetectie)";
 "Maintenant" = "Nu";
@@ -383,6 +389,7 @@
 "Modèle" = "Model";
 "Modèle (firmware)" = "Model (firmware)";
 "Modèle, kilométrage, batterie, cellules, erreurs et débridages détectés, chiffrés. Jamais ta position." = "Model, kilometerstand, batterij, cellen, fouten en gedetecteerde ontgrendelingen, versleuteld. Nooit je locatie.";
+"Mon garage" = "Mijn garage";
 "Motif" = "Reden";
 "Moyennes" = "Gemiddeld";
 "Médiane du modèle" = "Mediaan van het model";
@@ -452,6 +459,7 @@
 "Pas encore assez de mesures." = "Nog niet genoeg metingen.";
 "Pas encore calibré pour cette roue." = "Nog niet gekalibreerd voor dit wiel.";
 "Pas encore de calibrage pour cette roue." = "Nog geen kalibratie voor dit wiel.";
+"Pas encore de trajet enregistré." = "Nog geen rit opgenomen.";
 "Pas encore repérée. Le réseau la cherche." = "Nog niet gevonden. Het netwerk zoekt.";
 "Passage du trajet" = "Fragment van de rit";
 "Pavés" = "Kasseien";
@@ -485,6 +493,7 @@
 "Promo" = "Promo";
 "Prénom et nom" = "Voor- en achternaam";
 "Préparer la demande" = "Aanvraag voorbereiden";
+"Prévenir si je ne peux pas rentrer" = "Waarschuwen als ik niet thuis geraak";
 "Prévenir si la charge est lourde" = "Waarschuwen bij zware last";
 "Prêts de roue" = "Uitleningen van wielen";
 "Publier la sortie" = "Rit publiceren";
@@ -493,6 +502,7 @@
 "Pédales souples automatiques sur les pavés" = "Automatisch zachte pedalen op kasseien";
 "Pédales sur route lisse" = "Pedalen op glad wegdek";
 "Quand" = "Wanneer";
+"Quand tu gares la roue loin de chez toi, l'appli calcule le trajet du retour et le compare à l'autonomie restante (avec 15 % de marge). Si ça ne suffit pas : notification et annonce vocale pour recharger avant de repartir." = "Als je het wiel ver van huis parkeert, berekent de app de terugweg en vergelijkt die met het resterende bereik (met 15 % marge). Is dat niet genoeg: melding en gesproken waarschuwing om eerst te laden.";
 "Quand un véhicule arrive par l'arrière : 2 bips, annonce vocale et alerte sur la montre. Bip aigu s'il est à moins de 20 m. Le radar ne doit pas être connecté en même temps à un compteur Garmin." = "Als er een voertuig van achteren komt: 2 piepjes, gesproken melding en waarschuwing op het horloge. Hoge piep als het op minder dan 20 m is. De radar mag niet tegelijk met een Garmin-teller verbonden zijn.";
 "Quitter la sortie" = "Rit verlaten";
 "Radar" = "Radar";
@@ -524,6 +534,8 @@
 "Restaurer une sauvegarde" = "Back-up herstellen";
 "Retirer la photo" = "Foto verwijderen";
 "Retour" = "Terug";
+"Retour à la maison" = "Terug naar huis";
+"Retour à la maison (autonomie)" = "Terug naar huis (bereik)";
 "Revenir à la disposition d'origine" = "Terug naar de oorspronkelijke indeling";
 "Revoir le guide de démarrage" = "Startgids opnieuw bekijken";
 "Revêtements" = "Wegdekken";
@@ -546,6 +558,7 @@
 "Rues chargées autour" = "Geladen straten in de buurt";
 "Rugueux" = "Ruw";
 "Rumeur" = "Gerucht";
+"Rédaction du journal…" = "Logboek wordt geschreven…";
 "Réglages" = "Instellingen";
 "Réglages appliqués ✓" = "Instellingen toegepast ✓";
 "Réglages avancés" = "Geavanceerde instellingen";
@@ -625,6 +638,7 @@
 "Tout" = "Alles";
 "Tout marquer comme lu" = "Alles als gelezen markeren";
 "Toutes les news (sinon rumeurs et nouveaux modèles)" = "Al het nieuws (anders geruchten en nieuwe modellen)";
+"Toutes tes roues : dernière batterie connue et charge en cours." = "Al je wielen: laatst gekende batterij en laden.";
 "Tracé GPS" = "Gps-spoor";
 "Traduction en cours…" = "Bezig met vertalen…";
 "Trajets" = "Ritten";
@@ -682,6 +696,7 @@
 "km/h" = "km/u";
 "le plus rapide" = "de snelste";
 "nom peu unique" = "weinig unieke naam";
+"ou son adresse" = "of het adres";
 "réel" = "echt";
 "trophées débloqués" = "trofeeën ontgrendeld";
 "« Dis Siri, allume le phare avec LynxDash »" = "« Hé Siri, allume le phare avec LynxDash »";

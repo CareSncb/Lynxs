@@ -172,6 +172,7 @@
 "Connecte la roue pour voir son entretien." = "Connect the wheel to see its maintenance.";
 "Connecte ta roue pour comparer avec ta batterie actuelle." = "Connect your wheel to compare with your current battery.";
 "Connecte ta roue pour joindre son diagnostic automatiquement" = "Connect your wheel to attach its diagnostics automatically";
+"Connecte une roue pour la voir ici." = "Connect a wheel to see it here.";
 "Connectée" = "Connected";
 "Connexion" = "Connection";
 "Connexion automatique" = "Automatic connection";
@@ -208,6 +209,7 @@
 "Depuis" = "Since";
 "Dernier appui" = "Last press";
 "Dernière roue volée croisée" = "Last stolen wheel passed";
+"Dernière vérification" = "Last check";
 "Devis et factures" = "Quotes and invoices";
 "Diagnostic" = "Diagnostics";
 "Diffuser" = "Broadcast";
@@ -246,6 +248,7 @@
 "Engin de déplacement motorisé — conforme à la réglementation belge" = "Personal light electric vehicle — compliant with Belgian regulations";
 "Enregistrer" = "Save";
 "Enregistrer / partager la vidéo" = "Save / share the video";
+"Enregistrer cette adresse" = "Save this address";
 "Enregistrer et créer le PDF" = "Save and create the PDF";
 "Enregistrer la sauvegarde (Fichiers, AirDrop…)" = "Save the backup (Files, AirDrop…)";
 "Enregistrer la zone" = "Save the zone";
@@ -316,6 +319,7 @@
 "Je viens !" = "I'm coming!";
 "Journal d'erreurs" = "Error log";
 "Journal d'erreurs (Leaperkim)" = "Error log (Leaperkim)";
+"Journal de bord" = "Logbook";
 "Jours roulés" = "Days ridden";
 "Kilométrage" = "Mileage";
 "Klaxon" = "Horn";
@@ -363,6 +367,8 @@
 "Lisse" = "Smooth";
 "Live Activity (Dynamic Island + montre)" = "Live Activity (Dynamic Island + watch)";
 "Lynx S : 36S (151,2 V). InMotion P6 : 56S (235,2 V). Corrigé automatiquement si la tension mesurée dépasse le pack choisi. Sur Begode, ce réglage sert aussi à calculer la tension. Le pourcentage est une estimation." = "Lynx S: 36S (151.2 V). InMotion P6: 56S (235.2 V). Corrected automatically if the measured voltage exceeds the chosen pack. On Begode, this setting is also used to calculate the voltage. The percentage is an estimate.";
+"Ma maison" = "My home";
+"Ma maison = ma position actuelle" = "My home = my current position";
 "Ma roue est retrouvée" = "My wheel has been found";
 "Mains libres (détection de voix)" = "Hands-free (voice detection)";
 "Maintenant" = "Now";
@@ -383,6 +389,7 @@
 "Modèle" = "Model";
 "Modèle (firmware)" = "Model (firmware)";
 "Modèle, kilométrage, batterie, cellules, erreurs et débridages détectés, chiffrés. Jamais ta position." = "Model, mileage, battery, cells, errors and detected unlocks, encrypted. Never your location.";
+"Mon garage" = "My garage";
 "Motif" = "Reason";
 "Moyennes" = "Medium";
 "Médiane du modèle" = "Model median";
@@ -452,6 +459,7 @@
 "Pas encore assez de mesures." = "Not enough measurements yet.";
 "Pas encore calibré pour cette roue." = "Not calibrated for this wheel yet.";
 "Pas encore de calibrage pour cette roue." = "No calibration for this wheel yet.";
+"Pas encore de trajet enregistré." = "No ride recorded yet.";
 "Pas encore repérée. Le réseau la cherche." = "Not spotted yet. The network is searching.";
 "Passage du trajet" = "Section of the ride";
 "Pavés" = "Cobbles";
@@ -485,6 +493,7 @@
 "Promo" = "Deal";
 "Prénom et nom" = "First and last name";
 "Préparer la demande" = "Prepare the request";
+"Prévenir si je ne peux pas rentrer" = "Warn me if I can't get home";
 "Prévenir si la charge est lourde" = "Warn if the load is heavy";
 "Prêts de roue" = "Wheel loans";
 "Publier la sortie" = "Publish ride";
@@ -493,6 +502,7 @@
 "Pédales souples automatiques sur les pavés" = "Automatic soft pedals on cobbles";
 "Pédales sur route lisse" = "Pedals on smooth roads";
 "Quand" = "When";
+"Quand tu gares la roue loin de chez toi, l'appli calcule le trajet du retour et le compare à l'autonomie restante (avec 15 % de marge). Si ça ne suffit pas : notification et annonce vocale pour recharger avant de repartir." = "When you park the wheel far from home, the app calculates the way back and compares it with the remaining range (with a 15 % margin). If it's not enough: a notification and voice warning to charge before leaving.";
 "Quand un véhicule arrive par l'arrière : 2 bips, annonce vocale et alerte sur la montre. Bip aigu s'il est à moins de 20 m. Le radar ne doit pas être connecté en même temps à un compteur Garmin." = "When a vehicle approaches from behind: 2 beeps, voice announcement and a watch alert. High beep if it is closer than 20 m. The radar must not be connected to a Garmin computer at the same time.";
 "Quitter la sortie" = "Leave the ride";
 "Radar" = "Radar";
@@ -524,6 +534,8 @@
 "Restaurer une sauvegarde" = "Restore a backup";
 "Retirer la photo" = "Remove the photo";
 "Retour" = "Back";
+"Retour à la maison" = "Back home";
+"Retour à la maison (autonomie)" = "Back home (range)";
 "Revenir à la disposition d'origine" = "Restore the original layout";
 "Revoir le guide de démarrage" = "See the getting-started guide again";
 "Revêtements" = "Road surfaces";
@@ -546,6 +558,7 @@
 "Rues chargées autour" = "Streets loaded nearby";
 "Rugueux" = "Rough";
 "Rumeur" = "Rumour";
+"Rédaction du journal…" = "Writing the logbook…";
 "Réglages" = "Settings";
 "Réglages appliqués ✓" = "Settings applied ✓";
 "Réglages avancés" = "Advanced settings";
@@ -625,6 +638,7 @@
 "Tout" = "All";
 "Tout marquer comme lu" = "Mark all as read";
 "Toutes les news (sinon rumeurs et nouveaux modèles)" = "All news (otherwise rumours and new models)";
+"Toutes tes roues : dernière batterie connue et charge en cours." = "All your wheels: last known battery and charging.";
 "Tracé GPS" = "GPS track";
 "Traduction en cours…" = "Translating…";
 "Trajets" = "Rides";
@@ -682,6 +696,7 @@
 "km/h" = "km/h";
 "le plus rapide" = "fastest";
 "nom peu unique" = "not a unique name";
+"ou son adresse" = "or its address";
 "réel" = "true";
 "trophées débloqués" = "trophies unlocked";
 "« Dis Siri, allume le phare avec LynxDash »" = "« Hey Siri, allume le phare avec LynxDash »";

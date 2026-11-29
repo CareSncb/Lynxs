@@ -72,6 +72,9 @@ struct SettingsView: View {
                             Button("Oublier", role: .destructive) { ble.forgetWheel(id) }
                         }
                     }
+                    NavigationLink { ReturnHomeView() } label: {
+                        Label("Retour à la maison (autonomie)", systemImage: "house.and.flag.fill")
+                    }
                     NavigationLink { PayloadView() } label: {
                         Label("Poids embarqué (sac, courses…)", systemImage: "scalemass.fill")
                     }

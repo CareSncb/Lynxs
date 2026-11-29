@@ -698,3 +698,18 @@ Calibrer (je roule seul, sans sac)	Kalibreren (ik rij alleen, zonder tas)	Calibr
 Calibrage en cours… roule 3 à 5 min	Kalibratie bezig… rij 3 à 5 min	Calibrating… ride 3 to 5 min
 Prévenir si la charge est lourde	Waarschuwen bij zware last	Warn if the load is heavy
 Pour calibrer : sans sac, sur du plat, roule normalement avec quelques accélérations. Ensuite, à chaque sortie, l'appli compare l'effort du moteur pour accélérer et en déduit les kilos en plus (sac, courses, enfant sur les épaules…). Précision de l'ordre de ±5 kg : c'est une indication.	Om te kalibreren: zonder tas, op vlak terrein, rij normaal met enkele versnellingen. Daarna vergelijkt de app bij elke rit de motorinspanning bij het optrekken en leidt daaruit de extra kilo's af (tas, boodschappen…). Nauwkeurigheid ongeveer ±5 kg: het is een indicatie.	To calibrate: no bag, on flat ground, ride normally with a few accelerations. Afterwards, on every ride, the app compares the motor effort when accelerating and deduces the extra kilos (bag, shopping…). Accuracy around ±5 kg: it is an indication.
+Journal de bord	Logboek	Logbook
+Rédaction du journal…	Logboek wordt geschreven…	Writing the logbook…
+Pas encore de trajet enregistré.	Nog geen rit opgenomen.	No ride recorded yet.
+Retour à la maison (autonomie)	Terug naar huis (bereik)	Back home (range)
+Retour à la maison	Terug naar huis	Back home
+Prévenir si je ne peux pas rentrer	Waarschuwen als ik niet thuis geraak	Warn me if I can't get home
+Ma maison	Mijn huis	My home
+Ma maison = ma position actuelle	Mijn huis = mijn huidige positie	My home = my current position
+ou son adresse	of het adres	or its address
+Enregistrer cette adresse	Dit adres opslaan	Save this address
+Dernière vérification	Laatste controle	Last check
+Quand tu gares la roue loin de chez toi, l'appli calcule le trajet du retour et le compare à l'autonomie restante (avec 15 % de marge). Si ça ne suffit pas : notification et annonce vocale pour recharger avant de repartir.	Als je het wiel ver van huis parkeert, berekent de app de terugweg en vergelijkt die met het resterende bereik (met 15 % marge). Is dat niet genoeg: melding en gesproken waarschuwing om eerst te laden.	When you park the wheel far from home, the app calculates the way back and compares it with the remaining range (with a 15 % margin). If it's not enough: a notification and voice warning to charge before leaving.
+Mon garage	Mijn garage	My garage
+Toutes tes roues : dernière batterie connue et charge en cours.	Al je wielen: laatst gekende batterij en laden.	All your wheels: last known battery and charging.
+Connecte une roue pour la voir ici.	Verbind een wiel om het hier te zien.	Connect a wheel to see it here.

@@ -88,6 +88,10 @@ enum Trophies {
     }
 
     /// À appeler après un trajet : notifie les trophées nouvellement débloqués.
+    static func unlockDates() -> [String: Date] {
+        (UserDefaults.standard.dictionary(forKey: "trophiesDates") as? [String: Double] ?? [:]).mapValues { Date(timeIntervalSince1970: $0) }
+    }
+
     static func checkNew() {
         let key = "trophiesUnlocked"
         var known = Set(UserDefaults.standard.stringArray(forKey: key) ?? [])
@@ -97,6 +101,9 @@ enum Trophies {
         guard !fresh.isEmpty else { return }
         fresh.forEach { known.insert($0.id) }
         UserDefaults.standard.set(Array(known), forKey: key)
+        var dates = UserDefaults.standard.dictionary(forKey: "trophiesDates") as? [String: Double] ?? [:]
+        for tr in fresh where dates[tr.id] == nil { dates[tr.id] = Date().timeIntervalSince1970 }
+        UserDefaults.standard.set(dates, forKey: "trophiesDates")
         // Première ouverture : on enregistre sans inonder de notifications
         guard !first else { return }
         for tr in fresh.prefix(3) {

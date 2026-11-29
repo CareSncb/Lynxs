@@ -7,6 +7,7 @@ struct LynxWidgetBundle: WidgetBundle {
     var body: some Widget {
         LynxLiveActivity()
         LynxHomeWidget()
+        GarageWidget()
         HornControl()
         LightControl()
         ShareControl()
@@ -264,5 +265,81 @@ struct HomeWidgetView: View {
             Text("\(Int(s.battery))%").font(.headline.monospacedDigit())
         }
         .frame(width: 64, height: 64)
+    }
+}
+
+// MARK: - Mon garage
+
+struct GarageEntry: TimelineEntry {
+    var date: Date
+    var wheels: [GarageWheel]
+}
+
+struct GarageProvider: TimelineProvider {
+    func placeholder(in context: Context) -> GarageEntry {
+        GarageEntry(date: Date(), wheels: [
+            GarageWheel(name: "Lynx S", battery: 82, updated: Date()),
+            GarageWheel(name: "P6", battery: 41, updated: Date().addingTimeInterval(-7200), charging: true, chargeEnd: Date().addingTimeInterval(3600)),
+            GarageWheel(name: "Aeon", battery: 64, updated: Date().addingTimeInterval(-86400)),
+        ])
+    }
+    func getSnapshot(in context: Context, completion: @escaping (GarageEntry) -> Void) {
+        completion(context.isPreview ? placeholder(in: context) : GarageEntry(date: Date(), wheels: GarageStore.load()))
+    }
+    func getTimeline(in context: Context, completion: @escaping (Timeline<GarageEntry>) -> Void) {
+        completion(Timeline(entries: [GarageEntry(date: Date(), wheels: GarageStore.load())], policy: .after(Date().addingTimeInterval(1800))))
+    }
+}
+
+struct GarageWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "GarageWidget", provider: GarageProvider()) { entry in
+            GarageWidgetView(entry: entry)
+                .containerBackground(for: .widget) { Color.black }
+        }
+        .configurationDisplayName("Mon garage")
+        .description("Toutes tes roues : dernière batterie connue et charge en cours.")
+        .supportedFamilies([.systemMedium, .systemLarge, .accessoryRectangular])
+    }
+}
+
+struct GarageWidgetView: View {
+    @Environment(\.widgetFamily) private var family
+    let entry: GarageEntry
+
+    var body: some View {
+        if entry.wheels.isEmpty {
+            Text("Connecte une roue pour la voir ici.").font(.caption).foregroundStyle(.secondary)
+        } else if family == .accessoryRectangular {
+            VStack(alignment: .leading, spacing: 1) {
+                ForEach(entry.wheels.prefix(3)) { w in
+                    Text("\(w.name) \(Int(w.battery)) %\(w.charging ? " ⚡" : "")").font(.caption).lineLimit(1)
+                }
+            }
+        } else {
+            VStack(alignment: .leading, spacing: 8) {
+                Label("Mon garage", systemImage: "house.fill").font(.caption.bold()).foregroundStyle(.orange)
+                ForEach(entry.wheels.prefix(family == .systemLarge ? 7 : 3)) { w in
+                    HStack(spacing: 8) {
+                        Image(systemName: w.charging ? "bolt.fill" : "circle.fill")
+                            .font(.caption2)
+                            .foregroundStyle(w.charging ? .yellow : (w.connected ? .green : .secondary))
+                        Text(w.name).font(.subheadline.bold()).lineLimit(1)
+                        Spacer()
+                        VStack(alignment: .trailing, spacing: 0) {
+                            Text("\(Int(w.battery)) %").font(.subheadline.monospacedDigit())
+                                .foregroundStyle(w.battery < 20 ? .red : (w.battery < 40 ? .orange : .white))
+                            if w.charging, let end = w.chargeEnd {
+                                Text("pleine à \(end.formatted(date: .omitted, time: .shortened))").font(.caption2).foregroundStyle(.yellow)
+                            } else {
+                                Text(w.updated, style: .relative).font(.caption2).foregroundStyle(.secondary)
+                            }
+                        }
+                    }
+                    Gauge(value: w.battery, in: 0...100) {}.gaugeStyle(.accessoryLinearCapacity).tint(w.battery < 20 ? .red : .orange)
+                }
+            }
+            .foregroundStyle(.white)
+        }
     }
 }

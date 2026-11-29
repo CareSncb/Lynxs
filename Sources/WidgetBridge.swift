@@ -26,6 +26,11 @@ final class WidgetBridge {
             + TripRecorder.shared.currentDistance
         s.updated = now
         s.save()
+        if let name = manager.connectedName {
+            let ch = ChargeAssistant.shared
+            GarageStore.upsert(GarageWheel(name: name, battery: BatteryGauge.shared.percent ?? d.batteryPercent, updated: now,
+                                           charging: ch.charging, chargeEnd: ch.charging ? ch.eta : nil, connected: true))
+        }
 
         // Rafraîchissement limité (iOS impose un budget) : changement de 5 % ou toutes les 15 min
         let battery = Int(d.batteryPercent / 5)
@@ -41,6 +46,11 @@ final class WidgetBridge {
         s.connected = false
         s.speed = 0
         s.save()
+        if var g = GarageStore.load().first(where: { $0.name == BLEManager.shared.connectedName }) {
+            g.connected = false
+            g.updated = Date()
+            GarageStore.upsert(g)
+        }
         WidgetCenter.shared.reloadAllTimelines()
     }
 }

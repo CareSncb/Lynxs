@@ -17,6 +17,7 @@ struct LynxDashApp: App {
         NewsStore.schedule()
         HazardReporter.shared.start()
         TheftNetwork.shared.start()
+        DispatchQueue.main.asyncAfter(deadline: .now() + 10) { Journal.checkNewMonth() }
     }
 
     var body: some Scene {
