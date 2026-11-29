@@ -16,6 +16,8 @@ final class VeteranDecoder: WheelProtocol {
     /// Dernier niveau de charge donné par le BMS (page 2, octet 50) et réglages (page 8).
     private(set) var bmsSOC: Double?
     private(set) var config: [Int]?
+    /// La roue parle le nouveau protocole LdAp (firmware récent Leaperkim/Nosfet).
+    var newProtocolActive: Bool { last.newProtocol }
     private var page4: (mos: Double, chip: Double, roll: Double, charge: Double, peak: Double)?
     private var bmsCur: [Double]?
     private var usb: (v: Double, a: Double)?

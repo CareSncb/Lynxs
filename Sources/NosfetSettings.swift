@@ -70,8 +70,8 @@ struct NosfetSettingsView: View {
 
     var body: some View {
         List {
-            if !ble.isNosfet {
-                Section { Text("Connecte une Nosfet pour accéder à ses réglages.").foregroundStyle(.secondary) }
+            if !ble.isLdAp {
+                Section { Text("Connecte une roue Leaperkim ou Nosfet récente pour accéder à ses réglages.").foregroundStyle(.secondary) }
             } else if cfg == nil {
                 Section {
                     HStack { ProgressView(); Text("Lecture des réglages de la roue…") }
@@ -189,10 +189,10 @@ struct NosfetExpertView: View {
 
     var body: some View {
         List {
-            if !ble.isNosfet || ble.nosfetConfig == nil {
+            if !ble.isLdAp || ble.nosfetConfig == nil {
                 Section {
-                    Text(ble.isNosfet ? "Lecture des réglages…" : "Connecte une Nosfet.").foregroundStyle(.secondary)
-                    if ble.isNosfet { Button("Relire") { ble.nosfetRequestConfig() } }
+                    Text(ble.isLdAp ? "Lecture des réglages…" : "Connecte une roue Leaperkim ou Nosfet récente.").foregroundStyle(.secondary)
+                    if ble.isLdAp { Button("Relire") { ble.nosfetRequestConfig() } }
                 }
             } else {
                 let locked = ble.isLimited || ble.isPermanentlyLimited
@@ -251,11 +251,11 @@ struct NosfetHubView: View {
                 NavigationLink { NosfetDataView() } label: { Label("Données internes (ingénieur)", systemImage: "waveform.path.ecg") }
                 Button { ble.nosfetSetTime() } label: { Label("Mettre la roue à l'heure", systemImage: "clock.arrow.circlepath") }
             } footer: {
-                Text("Toutes les fonctions de l'appli officielle Nosfet. Les réglages de vitesse ne s'ouvrent que quand le casque a débridé la roue.")
+                Text("Toutes les fonctions de l'appli officielle de la roue. Les réglages de vitesse ne s'ouvrent que quand le casque a débridé la roue.")
             }
         }
         .themedList()
-        .navigationTitle("Nosfet")
+        .navigationTitle(ble.ldApBrand)
         .onAppear { ble.nosfetRequestConfig() }
     }
 }

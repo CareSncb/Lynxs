@@ -70,6 +70,7 @@
 "Aucun client pour l'instant : les fiches diagnostic, factures, rendez-vous et prêts apparaîtront ici, regroupés par client." = "Nog geen klanten: diagnosefiches, facturen, afspraken en uitleningen verschijnen hier, gegroepeerd per klant.";
 "Aucun client à relancer dans les 2 semaines. Fixe la prochaine révision dans la fiche diagnostic." = "Geen klanten om binnen 2 weken te herinneren. Stel de volgende onderhoudsbeurt in op de diagnosefiche.";
 "Aucun débridage détecté sur cet iPhone." = "Geen ontgrendeling gedetecteerd op deze iPhone.";
+"Aucun firmware trouvé sur le serveur (code %lld)." = "Geen firmware gevonden op de server (code %lld).";
 "Aucun firmware trouvé sur le serveur Nosfet (code %lld)." = "Geen firmware gevonden op de Nosfet-server (code %lld).";
 "Aucun incident enregistré" = "Geen incidenten opgeslagen";
 "Aucun trajet enregistré cette année." = "Dit jaar geen ritten opgenomen.";
@@ -200,6 +201,8 @@
 "Connecte ta roue pour joindre son diagnostic automatiquement" = "Verbind je wiel om de diagnose automatisch toe te voegen";
 "Connecte une Nosfet pour accéder à ses réglages." = "Verbind een Nosfet om de instellingen te openen.";
 "Connecte une Nosfet." = "Verbind een Nosfet.";
+"Connecte une roue Leaperkim ou Nosfet récente pour accéder à ses réglages." = "Verbind een recent Leaperkim- of Nosfet-wiel om de instellingen te openen.";
+"Connecte une roue Leaperkim ou Nosfet récente." = "Verbind een recent Leaperkim- of Nosfet-wiel.";
 "Connecte une roue pour la voir ici." = "Verbind een wiel om het hier te zien.";
 "Connectée" = "Verbonden";
 "Connexion" = "Verbinding";
@@ -642,6 +645,7 @@
 "Recherche des roues… Allume ta roue." = "Wielen zoeken… Zet je wiel aan.";
 "Recherche des rues éclairées…" = "Verlichte straten zoeken…";
 "Recherche sur le serveur Nosfet…" = "Zoeken op de Nosfet-server…";
+"Recherche sur le serveur du fabricant…" = "Zoeken op de server van de fabrikant…";
 "Recommencer" = "Opnieuw";
 "Recommencer le calibrage" = "Kalibratie opnieuw starten";
 "Reconnecter mes roues" = "Mijn wielen opnieuw verbinden";
@@ -706,6 +710,8 @@
 "Réglages avancés" = "Geavanceerde instellingen";
 "Réglages avancés (montre, alarmes, diagnostic)" = "Geavanceerde instellingen (watch, alarmen, diagnose)";
 "Réglages bruts (24 octets)" = "Ruwe instellingen (24 bytes)";
+"Réglages d'origine (Leaperkim / Nosfet)" = "Originele instellingen (Leaperkim / Nosfet)";
+"Réglages d'origine de la roue" = "Originele instellingen van het wiel";
 "Réglages de conduite et de la roue" = "Rij- en wielinstellingen";
 "Réglages de la Nosfet" = "Instellingen van de Nosfet";
 "Réglages de la roue" = "Wielinstellingen";
@@ -734,6 +740,7 @@
 "Selon le modèle de la roue" = "Volgens het model van het wiel";
 "Sensibilité" = "Gevoeligheid";
 "Serveur Nosfet injoignable : %@" = "Nosfet-server onbereikbaar: %@";
+"Serveur du fabricant injoignable : %@" = "Server van de fabrikant onbereikbaar: %@";
 "Session en cours" = "Huidige sessie";
 "Si la roue reste bloquée après un échec (plus de données, écran figé), reconnecte-la puis reprends : l'appli renvoie le dernier firmware téléchargé sans redémarrer la roue." = "Als het wiel na een mislukking vast blijft (geen gegevens meer, scherm bevroren), verbind het opnieuw en hervat: de app stuurt de laatst gedownloade firmware opnieuw zonder het wiel te herstarten.";
 "Si une chute est détectée la nuit, le phare de la roue clignote en SOS (· · · — — — · · ·) jusqu'à « Je vais bien », 15 min maximum. Nécessite la détection de chute activée." = "Als 's nachts een val wordt gedetecteerd, knippert de koplamp van het wiel SOS (· · · — — — · · ·) tot « Alles goed », maximaal 15 min. Valdetectie moet aan staan.";
@@ -805,6 +812,7 @@
 "Tout" = "Alles";
 "Tout marquer comme lu" = "Alles als gelezen markeren";
 "Toutes les fonctions de l'appli officielle Nosfet. Les réglages de vitesse ne s'ouvrent que quand le casque a débridé la roue." = "Alle functies van de officiële Nosfet-app. De snelheidsinstellingen openen alleen wanneer de helm het wiel heeft vrijgegeven.";
+"Toutes les fonctions de l'appli officielle de la roue. Les réglages de vitesse ne s'ouvrent que quand le casque a débridé la roue." = "Alle functies van de officiële app van het wiel. De snelheidsinstellingen openen alleen wanneer de helm het wiel heeft vrijgegeven.";
 "Toutes les news (sinon rumeurs et nouveaux modèles)" = "Al het nieuws (anders geruchten en nieuwe modellen)";
 "Toutes tes roues : dernière batterie connue et charge en cours." = "Al je wielen: laatst gekende batterij en laden.";
 "Tracé GPS" = "Gps-spoor";

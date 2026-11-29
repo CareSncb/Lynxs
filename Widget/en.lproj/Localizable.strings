@@ -70,6 +70,7 @@
 "Aucun client pour l'instant : les fiches diagnostic, factures, rendez-vous et prêts apparaîtront ici, regroupés par client." = "No customers yet: diagnostic reports, invoices, appointments and loans will appear here, grouped by customer.";
 "Aucun client à relancer dans les 2 semaines. Fixe la prochaine révision dans la fiche diagnostic." = "No customers to remind within 2 weeks. Set the next service on the diagnostic report.";
 "Aucun débridage détecté sur cet iPhone." = "No unlocking detected on this iPhone.";
+"Aucun firmware trouvé sur le serveur (code %lld)." = "No firmware found on the server (code %lld).";
 "Aucun firmware trouvé sur le serveur Nosfet (code %lld)." = "No firmware found on the Nosfet server (code %lld).";
 "Aucun incident enregistré" = "No incidents recorded";
 "Aucun trajet enregistré cette année." = "No rides recorded this year.";
@@ -200,6 +201,8 @@
 "Connecte ta roue pour joindre son diagnostic automatiquement" = "Connect your wheel to attach its diagnostics automatically";
 "Connecte une Nosfet pour accéder à ses réglages." = "Connect a Nosfet to access its settings.";
 "Connecte une Nosfet." = "Connect a Nosfet.";
+"Connecte une roue Leaperkim ou Nosfet récente pour accéder à ses réglages." = "Connect a recent Leaperkim or Nosfet wheel to access its settings.";
+"Connecte une roue Leaperkim ou Nosfet récente." = "Connect a recent Leaperkim or Nosfet wheel.";
 "Connecte une roue pour la voir ici." = "Connect a wheel to see it here.";
 "Connectée" = "Connected";
 "Connexion" = "Connection";
@@ -642,6 +645,7 @@
 "Recherche des roues… Allume ta roue." = "Searching for wheels… Turn on your wheel.";
 "Recherche des rues éclairées…" = "Looking for lit streets…";
 "Recherche sur le serveur Nosfet…" = "Searching the Nosfet server…";
+"Recherche sur le serveur du fabricant…" = "Searching the manufacturer's server…";
 "Recommencer" = "Start over";
 "Recommencer le calibrage" = "Restart calibration";
 "Reconnecter mes roues" = "Reconnect my wheels";
@@ -706,6 +710,8 @@
 "Réglages avancés" = "Advanced settings";
 "Réglages avancés (montre, alarmes, diagnostic)" = "Advanced settings (watch, alarms, diagnostics)";
 "Réglages bruts (24 octets)" = "Raw settings (24 bytes)";
+"Réglages d'origine (Leaperkim / Nosfet)" = "Factory settings (Leaperkim / Nosfet)";
+"Réglages d'origine de la roue" = "Factory wheel settings";
 "Réglages de conduite et de la roue" = "Riding and wheel settings";
 "Réglages de la Nosfet" = "Nosfet settings";
 "Réglages de la roue" = "Wheel settings";
@@ -734,6 +740,7 @@
 "Selon le modèle de la roue" = "Based on the wheel model";
 "Sensibilité" = "Sensitivity";
 "Serveur Nosfet injoignable : %@" = "Nosfet server unreachable: %@";
+"Serveur du fabricant injoignable : %@" = "Manufacturer server unreachable: %@";
 "Session en cours" = "Current session";
 "Si la roue reste bloquée après un échec (plus de données, écran figé), reconnecte-la puis reprends : l'appli renvoie le dernier firmware téléchargé sans redémarrer la roue." = "If the wheel stays stuck after a failure (no data, frozen screen), reconnect it and resume: the app resends the last downloaded firmware without restarting the wheel.";
 "Si une chute est détectée la nuit, le phare de la roue clignote en SOS (· · · — — — · · ·) jusqu'à « Je vais bien », 15 min maximum. Nécessite la détection de chute activée." = "If a fall is detected at night, the wheel's headlight flashes SOS (· · · — — — · · ·) until « I'm OK », 15 min maximum. Fall detection must be enabled.";
@@ -805,6 +812,7 @@
 "Tout" = "All";
 "Tout marquer comme lu" = "Mark all as read";
 "Toutes les fonctions de l'appli officielle Nosfet. Les réglages de vitesse ne s'ouvrent que quand le casque a débridé la roue." = "All features of the official Nosfet app. Speed settings only open once the helmet has unlocked the wheel.";
+"Toutes les fonctions de l'appli officielle de la roue. Les réglages de vitesse ne s'ouvrent que quand le casque a débridé la roue." = "All features of the wheel's official app. Speed settings only open once the helmet has unlocked the wheel.";
 "Toutes les news (sinon rumeurs et nouveaux modèles)" = "All news (otherwise rumours and new models)";
 "Toutes tes roues : dernière batterie connue et charge en cours." = "All your wheels: last known battery and charging.";
 "Tracé GPS" = "GPS track";

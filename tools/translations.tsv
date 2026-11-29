@@ -912,3 +912,12 @@ Trajet	Rit	Trip
 Total	Totaal	Total
 Réglages bruts (24 octets)	Ruwe instellingen (24 bytes)	Raw settings (24 bytes)
 Données internes	Interne gegevens	Internal data
+Réglages d'origine (Leaperkim / Nosfet)	Originele instellingen (Leaperkim / Nosfet)	Factory settings (Leaperkim / Nosfet)
+Réglages d'origine de la roue	Originele instellingen van het wiel	Factory wheel settings
+Connecte une roue Leaperkim ou Nosfet récente pour accéder à ses réglages.	Verbind een recent Leaperkim- of Nosfet-wiel om de instellingen te openen.	Connect a recent Leaperkim or Nosfet wheel to access its settings.
+Connecte une roue Leaperkim ou Nosfet récente.	Verbind een recent Leaperkim- of Nosfet-wiel.	Connect a recent Leaperkim or Nosfet wheel.
+Toutes les fonctions de l'appli officielle de la roue. Les réglages de vitesse ne s'ouvrent que quand le casque a débridé la roue.	Alle functies van de officiële app van het wiel. De snelheidsinstellingen openen alleen wanneer de helm het wiel heeft vrijgegeven.	All features of the wheel's official app. Speed settings only open once the helmet has unlocked the wheel.
+Mise à jour du firmware	Firmware-update	Firmware update
+Serveur du fabricant injoignable : %@	Server van de fabrikant onbereikbaar: %@	Manufacturer server unreachable: %@
+Aucun firmware trouvé sur le serveur (code %lld).	Geen firmware gevonden op de server (code %lld).	No firmware found on the server (code %lld).
+Recherche sur le serveur du fabricant…	Zoeken op de server van de fabrikant…	Searching the manufacturer's server…

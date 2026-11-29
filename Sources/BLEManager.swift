@@ -497,9 +497,17 @@ final class BLEManager: NSObject, ObservableObject {
 
     var supportsLock: Bool { proto?.supportsLock ?? false }
 
-    // MARK: Nosfet (protocole de l'appli officielle Nosfet 2.0)
+    // MARK: Protocole LdAp (Leaperkim & Nosfet, firmware récent — appli officielle « laoniao »)
 
-    var isNosfet: Bool { (connectedName ?? "").uppercased().hasPrefix("NF") && proto is VeteranDecoder }
+    /// Roue qui parle le protocole LdAp : Nosfet, ou Leaperkim/Veteran à firmware récent (Lynx, Lynx S…).
+    var isLdAp: Bool {
+        guard let vd = proto as? VeteranDecoder else { return false }
+        return vd.newProtocolActive || vd.config != nil || (connectedName ?? "").uppercased().hasPrefix("NF")
+    }
+    /// Pour compat : les anciens appels « Nosfet » couvrent maintenant toutes les roues LdAp.
+    var isNosfet: Bool { isLdAp }
+    /// Nom de marque à afficher pour les écrans LdAp.
+    var ldApBrand: String { (connectedName ?? "").uppercased().hasPrefix("NF") ? "Nosfet" : "Leaperkim" }
     var nosfetConfig: [Int]? { (proto as? VeteranDecoder)?.config }
 
     /// Demande à la roue d'envoyer ses réglages (page 8).

@@ -83,7 +83,7 @@ final class NosfetOTA: ObservableObject {
             let (data, resp) = try await URLSession.shared.data(from: url)
             let code = (resp as? HTTPURLResponse)?.statusCode ?? 0
             guard code == 200 else {
-                phase = .failed(String(localized: "Aucun firmware trouvé sur le serveur Nosfet (code \(code))."))
+                phase = .failed(String(localized: "Aucun firmware trouvé sur le serveur (code \(code))."))
                 return
             }
             guard data.count >= 1024 else {
@@ -105,7 +105,7 @@ final class NosfetOTA: ObservableObject {
             let current = Self.displayVersion(raw: ble.data.firmwareRaw)
             if manualCode == nil, let v = latestVersion, v == current { phase = .upToDate } else { phase = .ready }
         } catch {
-            phase = .failed(String(localized: "Serveur Nosfet injoignable : \(error.localizedDescription)"))
+            phase = .failed(String(localized: "Serveur du fabricant injoignable : \(error.localizedDescription)"))
         }
     }
 
@@ -255,7 +255,7 @@ struct NosfetOTAView: View {
                 Button { Task { await ota.check(ble) } } label: {
                     Label("Vérifier la mise à jour", systemImage: "arrow.triangle.2.circlepath")
                 }
-                .disabled(busy || !ble.isNosfet)
+                .disabled(busy || !ble.isLdAp)
             } header: { Text("Firmware") }
 
             if let notes = ota.releaseNotes, !notes.isEmpty {
@@ -309,7 +309,7 @@ struct NosfetOTAView: View {
             }
         }
         .themedList()
-        .navigationTitle("Mise à jour Nosfet")
+        .navigationTitle("Mise à jour du firmware")
         .interactiveDismissDisabled(busy)
         .navigationBarBackButtonHidden(busy && ota.phase != .checking)
         .confirmationDialog("Mettre à jour la roue ?", isPresented: $confirm, titleVisibility: .visible) {
@@ -329,7 +329,7 @@ struct NosfetOTAView: View {
     @ViewBuilder private var status: some View {
         switch ota.phase {
         case .idle: Text("Touche « Vérifier la mise à jour ».").foregroundStyle(.secondary)
-        case .checking: HStack { ProgressView(); Text("Recherche sur le serveur Nosfet…") }
+        case .checking: HStack { ProgressView(); Text("Recherche sur le serveur du fabricant…") }
         case .ready: Label("Mise à jour disponible", systemImage: "sparkles").foregroundStyle(.green)
         case .upToDate: Label("La roue est à jour", systemImage: "checkmark.seal").foregroundStyle(.green)
         case .downloading: Text("Téléchargement…")

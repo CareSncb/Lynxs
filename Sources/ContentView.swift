@@ -868,7 +868,7 @@ struct AtelierHiddenView: View {
                     NavigationLink { TamperLogView() } label: { Label("Débridages détectés", systemImage: "exclamationmark.shield") }
                     NavigationLink { LoanView() } label: { Label("Roue de prêt", systemImage: "arrow.left.arrow.right.circle") }
                     NavigationLink { BatteryCellsView() } label: { Label("Cellules de la batterie", systemImage: "battery.100percent") }
-                    NavigationLink { NosfetHubView() } label: { Label("Nosfet : toutes les fonctions", systemImage: "slider.horizontal.below.square.filled.and.square") }
+                    if ble.isLdAp { NavigationLink { NosfetHubView() } label: { Label("Réglages d'origine (Leaperkim / Nosfet)", systemImage: "slider.horizontal.below.square.filled.and.square") } }
                 } header: {
                     Text(Business.name)
                 }
