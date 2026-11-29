@@ -16,9 +16,10 @@ enum ModelCompare {
     static func slug(_ ble: BLEManager) -> String? {
         let raw = (ble.data.model?.isEmpty == false ? ble.data.model! : (ble.connectedName ?? ""))
         // « LK2345 » / « Lynx S-01AB » → lettres et chiffres du modèle, sans numéro de série
-        let letters = raw.lowercased().replacingOccurrences(of: "[^a-z0-9 ]", with: " ", options: .regularExpression)
+        let letters_ = raw.lowercased().replacingOccurrences(of: "[^a-z0-9 ]", with: " ", options: .regularExpression)
             .split(separator: " ").filter { w in !(w.count >= 4 && w.allSatisfy { $0.isNumber || $0.isHexDigit } && w.contains(where: \.isNumber)) }
             .joined(separator: "-")
+        let letters = String(letters_)
         let s = "\(ble.activeBrand.rawValue)-\(letters)"
         return letters.isEmpty ? nil : s
     }
@@ -116,7 +117,7 @@ struct ModelCompareView: View {
 
 // MARK: - Sorties de groupe
 
-struct GroupRide: Codable, Identifiable, Hashable {
+struct ClubRide: Codable, Identifiable, Hashable {
     var id: String
     var title: String
     var date: Date
@@ -138,7 +139,7 @@ struct RideParticipant: Codable, Hashable {
 final class GroupRides: ObservableObject {
     static let shared = GroupRides()
 
-    @Published private(set) var rides: [GroupRide] = []
+    @Published private(set) var rides: [ClubRide] = []
     @Published private(set) var participants: [String: [String: RideParticipant]] = [:]
     @Published private(set) var loading = false
     @AppStorage("ridesJoined") private var joinedRaw = ""
@@ -159,12 +160,12 @@ final class GroupRides: ObservableObject {
         let key = code
         f.fetch(filter: "\(base)/#", seconds: 4) { [weak self] results, _ in
             guard let self else { return }
-            var rides: [GroupRide] = []
+            var rides: [ClubRide] = []
             var parts: [String: [String: RideParticipant]] = [:]
             for (topic, payload) in results {
                 guard let text = String(data: payload, encoding: .utf8), let clear = Leaderboard.decrypt(text, code: key) else { continue }
                 let comps = topic.split(separator: "/").map(String.init)
-                if topic.hasSuffix("/info"), let r = try? JSONDecoder().decode(GroupRide.self, from: clear) {
+                if topic.hasSuffix("/info"), let r = try? JSONDecoder().decode(ClubRide.self, from: clear) {
                     rides.append(r)
                 } else if comps.count >= 2, comps[comps.count - 2] == "p", let p = try? JSONDecoder().decode(RideParticipant.self, from: clear) {
                     let rideID = comps[comps.count - 3]
@@ -183,18 +184,18 @@ final class GroupRides: ObservableObject {
         MQTTPublisher.shared.publish(topic: topic, payload: Data(sealed.utf8), retain: true) { _ in }
     }
 
-    func create(_ r: GroupRide) {
+    func create(_ r: ClubRide) {
         publish(r, topic: "\(base)/\(r.id)/info")
         rides.append(r); rides.sort { $0.date < $1.date }
         join(r)
     }
 
-    func cancel(_ r: GroupRide) {
+    func cancel(_ r: ClubRide) {
         MQTTPublisher.shared.publish(topic: "\(base)/\(r.id)/info", payload: Data(), retain: true) { _ in }
         rides.removeAll { $0.id == r.id }
     }
 
-    func join(_ r: GroupRide) {
+    func join(_ r: ClubRide) {
         joinedRaw = (joined.union([r.id])).joined(separator: ",")
         sendStatus(r, coming: true)
         // Rappel 1 h avant (et vérification de la batterie)
@@ -209,13 +210,13 @@ final class GroupRides: ObservableObject {
         }
     }
 
-    func leave(_ r: GroupRide) {
+    func leave(_ r: ClubRide) {
         joinedRaw = joined.subtracting([r.id]).joined(separator: ",")
         sendStatus(r, coming: false)
         UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ["ride-\(r.id)"])
     }
 
-    func sendStatus(_ r: GroupRide, coming: Bool) {
+    func sendStatus(_ r: ClubRide, coming: Bool) {
         let ble = BLEManager.shared
         let connected = ble.state == .connected
         let battery = connected ? (BatteryGauge.shared.percent ?? ble.data.batteryPercent) : nil
@@ -296,7 +297,7 @@ struct CreateRideView: View {
                         }
                     }
                     guard let c = coord else { error = "Lieu introuvable"; busy = false; return }
-                    GroupRides.shared.create(GroupRide(id: String(UUID().uuidString.prefix(8)).lowercased(), title: title, date: date,
+                    GroupRides.shared.create(ClubRide(id: String(UUID().uuidString.prefix(8)).lowercased(), title: title, date: date,
                                                        meetName: name, lat: c.latitude, lon: c.longitude, distanceKm: distance,
                                                        organizer: GroupRides.shared.myName))
                     dismiss()
@@ -310,7 +311,7 @@ struct CreateRideView: View {
 }
 
 struct GroupRideDetail: View {
-    let ride: GroupRide
+    let ride: ClubRide
     @ObservedObject private var store = GroupRides.shared
 
     private var people: [(String, RideParticipant)] {
