@@ -861,6 +861,7 @@ struct AtelierHiddenView: View {
                     NavigationLink { TripHistoryView() } label: { Label("Historique des trajets", systemImage: "map") }
                     NavigationLink { AdvancedSettingsView() } label: { Label("Réglages avancés (montre, alarmes, diagnostic)", systemImage: "gearshape.2") }
                     NavigationLink { ZonesView() } label: { Label("Zones de bridage GPS", systemImage: "mappin.and.ellipse") }
+                    NavigationLink { PedestrianZonesView() } label: { Label("Zones piétonnes et de rencontre (auto)", systemImage: "figure.walk") }
                     NavigationLink { SpeedCalibrationView() } label: { Label("Calibrage GPS de la vitesse (25 km/h réels)", systemImage: "location.north.line") }
                     NavigationLink { ClientFileListView() } label: { Label("Fiches clients", systemImage: "person.crop.rectangle.stack") }
                     NavigationLink { FleetView() } label: { Label("Roues des clients (suivi à distance)", systemImage: "dot.radiowaves.left.and.right") }

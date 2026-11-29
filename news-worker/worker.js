@@ -18,7 +18,10 @@ const EUC_WORDS = ["unicycle", "gyroroue", "monowheel", "monoroue", "euc", "eenw
 const has = (t, words) => words.some(w => t.includes(w));
 
 function classify(text) {
-  const t = text.toLowerCase();
+  const t = " " + text.toLowerCase() + " ";
+  if (has(t, ["recall", "rappel de", "rappel produit", "safety notice", "safety warning", "safety issue", "cut-out", "cutout",
+              "caught fire", "battery fire", " fire ", "incendie", "prend feu", "défaut", "defect", "do not update",
+              "ne pas mettre à jour", "dangerous", "dangereux", "faulty", "défectueu"])) return "recall";
   if (has(t, ["leak", "rumor", "rumour", "teaser", "tease", "prototype", "spotted", "upcoming", "coming soon", "sneak peek",
               "rumeur", "fuite", "bientôt", "prochain", "render", "insider"])) return "rumor";
   if (has(t, ["firmware", "update", "mise à jour", "fw "])) return "firmware";
@@ -27,7 +30,7 @@ function classify(text) {
   if (has(t, ["sale", "discount", "black friday", "deal", "coupon", "promo", "soldes", "réduction"])) return "deal";
   return "other";
 }
-const LABEL = { rumor: "Rumeur", launch: "Nouveau modèle", firmware: "Firmware", deal: "Promo", other: "Actu" };
+const LABEL = { recall: "Rappel sécurité", rumor: "Rumeur", launch: "Nouveau modèle", firmware: "Firmware", deal: "Promo", other: "Actu" };
 
 const brandIn = text => BRANDS.find(b => text.toLowerCase().includes(b.toLowerCase())) || null;
 
@@ -113,9 +116,9 @@ async function collect(env) {
 
   // Notifications : rumeurs et nouveaux modèles (pas au tout premier passage)
   if (!firstRun) {
-    const important = fresh.filter(i => i.tag === "rumor" || i.tag === "launch").slice(0, 5);
+    const important = fresh.filter(i => i.tag === "recall" || i.tag === "rumor" || i.tag === "launch").slice(0, 6);
     for (const it of important) {
-      const head = `${it.tag === "rumor" ? "🤫" : "🆕"} ${LABEL[it.tag]}${it.brand ? " · " + it.brand : ""}`;
+      const head = `${it.tag === "rumor" ? "🤫" : it.tag === "recall" ? "⚠️" : "🆕"} ${LABEL[it.tag]}${it.brand ? " · " + it.brand : ""}`;
       await fetch("https://ntfy.sh/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },

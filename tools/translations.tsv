@@ -662,3 +662,26 @@ Retirer la photo	Foto verwijderen	Remove the photo
 Partager (Instagram, WhatsApp…)	Delen (Instagram, WhatsApp…)	Share (Instagram, WhatsApp…)
 Création de la carte postale…	Postkaart wordt gemaakt…	Creating the postcard…
 La première photo prise pendant le trajet est ajoutée automatiquement si tu autorises l'accès aux photos.	De eerste foto die tijdens de rit genomen is, wordt automatisch toegevoegd als je toegang tot je foto's geeft.	The first photo taken during the ride is added automatically if you allow access to photos.
+Partager mes réglages (QR code)	Mijn instellingen delen (QR-code)	Share my settings (QR code)
+Partager mes réglages	Mijn instellingen delen	Share my settings
+Inclure les profils de conduite	Rijprofielen meenemen	Include riding profiles
+Mes réglages	Mijn instellingen	My settings
+Fais scanner ce QR code avec LynxDash sur un autre iPhone. Il contient les alarmes, annonces, klaxon, son moteur et profils, jamais le bridage, le code atelier, ton contact d'urgence ni ton club.	Laat deze QR-code scannen met LynxDash op een andere iPhone. Hij bevat alarmen, meldingen, claxon, motorgeluid en profielen, nooit de begrenzing, de werkplaatscode, je noodcontact of je club.	Have this QR code scanned with LynxDash on another iPhone. It contains alarms, announcements, horn, engine sound and profiles, never the speed limit, the workshop code, your emergency contact or your club.
+Scanner les réglages d'un autre	Instellingen van iemand anders scannen	Scan someone else's settings
+Réglages appliqués ✓	Instellingen toegepast ✓	Settings applied ✓
+Ces réglages vont être remplacés	Deze instellingen worden vervangen	These settings will be replaced
+Appliquer	Toepassen	Apply
+Réglages reçus	Ontvangen instellingen	Received settings
+Zones piétonnes et de rencontre (auto)	Voetgangers- en woonerfzones (auto)	Pedestrian and shared zones (auto)
+Zones piétonnes	Voetgangerszones	Pedestrian zones
+Annoncer les zones	Zones aankondigen	Announce zones
+Brider automatiquement dans les zones	Automatisch begrenzen in zones	Limit automatically in zones
+Zone de rencontre	Woonerf	Shared zone
+Ici	Hier	Here
+Rues chargées autour	Geladen straten in de buurt	Streets loaded nearby
+Code de la route : zone piétonne = allure du pas, zone de rencontre = 20 km/h. La limite plus basse n'est envoyée à la roue que quand tu roules déjà assez lentement (jamais de freinage brutal) ; en sortant de la zone, la roue revient à 25 km/h. La roue peut refuser une limite sous son minimum. Données : OpenStreetMap.	Wegcode: voetgangerszone = stapvoets, woonerf = 20 km/u. De lagere grens wordt pas naar het wiel gestuurd als je al traag genoeg rijdt (nooit bruusk remmen); bij het verlaten van de zone gaat het wiel terug naar 25 km/u. Het wiel kan een grens onder zijn minimum weigeren. Gegevens: OpenStreetMap.	Highway code: pedestrian zone = walking pace, shared zone = 20 km/h. The lower limit is only sent to the wheel once you are already riding slowly enough (never harsh braking); when leaving the zone, the wheel returns to 25 km/h. The wheel may refuse a limit below its minimum. Data: OpenStreetMap.
+Cause probable	Waarschijnlijke oorzaak	Probable cause
+Reconstitution 3D	3D-reconstructie	3D reconstruction
+Analyse automatique des 5 secondes avant et 10 secondes après l'incident. C'est une aide au diagnostic, pas une expertise.	Automatische analyse van de 5 seconden voor en 10 seconden na het incident. Het is een hulpmiddel bij de diagnose, geen expertise.	Automatic analysis of the 5 seconds before and 10 seconds after the incident. It is a diagnostic aid, not an expert report.
+0 s = incident	0 s = incident	0 s = incident
+Rappel sécurité	Veiligheidsterugroeping	Safety recall

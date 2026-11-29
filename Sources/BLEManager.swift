@@ -118,6 +118,33 @@ final class BLEManager: NSObject, ObservableObject {
 
     /// Si la limite a été remontée hors de LynxDash (appli du fabricant…), on rebride au prochain arrêt.
     private var lastBlindReassert = Date.distantPast
+    /// Limite plus basse demandée par une zone (piétonne, de rencontre…). nil = pas de zone.
+    private(set) var zoneLimit: Int?
+    private var zoneApplied: Int?
+    private var lastZoneSend = Date.distantPast
+
+    func setZoneLimit(_ kmh: Int?) {
+        zoneLimit = kmh.map { max(speedLimitRange.lowerBound, min(restrictedTarget, $0)) }
+    }
+
+    /// Applique la limite de zone SEULEMENT quand on roule déjà à cette vitesse (sinon la roue
+    /// basculerait brutalement en arrière). Le retour à 25 km/h se fait tout de suite.
+    private func enforceZoneLimit(_ d: WheelData) {
+        guard let p = proto, state == .connected, !limiterBusy else { return }
+        let now = Date()
+        guard now.timeIntervalSince(lastZoneSend) > 3 else { return }
+        if let z = zoneLimit {
+            guard zoneApplied != z || (d.speedLimitKnown && d.speedLimit > Double(z) + 0.5) else { return }
+            guard abs(d.speed) <= Double(z) + 2 else { return }
+            lastZoneSend = now
+            zoneApplied = z
+            send(p.speedLimitCommands(kmh: z))
+        } else if zoneApplied != nil {
+            lastZoneSend = now
+            zoneApplied = nil
+            send(p.speedLimitCommands(kmh: restrictedTarget))
+        }
+    }
     private var lastEnforceNotice = Date.distantPast
 
     /// Vitesse sous laquelle on peut renvoyer 25 km/h sans risque : la roue roule déjà
@@ -128,6 +155,7 @@ final class BLEManager: NSObject, ObservableObject {
     /// fait sur la roue…), on renvoie 25 km/h aussitôt — tout de suite sous 23 km/h,
     /// sinon dès que la vitesse redescend sous 23 km/h.
     private func enforcePermanentLimit(_ d: WheelData) {
+        enforceZoneLimit(d)
         guard isPermanentlyLimited, let p = proto, connectionBlockReason == nil, !limiterBusy else { return }
         let now = Date()
         let slowEnough = abs(d.speed) < BLEManager.safeRebridleSpeed
@@ -136,7 +164,7 @@ final class BLEManager: NSObject, ObservableObject {
         if activeBrand == .inmotion {
             if slowEnough, now.timeIntervalSince(lastBlindReassert) > 15 {
                 lastBlindReassert = now
-                send(p.speedLimitCommands(kmh: restrictedTarget))
+                send(p.speedLimitCommands(kmh: zoneApplied ?? restrictedTarget))
             }
             return
         }

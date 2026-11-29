@@ -44,7 +44,7 @@ final class SafetyAlarms: ObservableObject {
         if let load = Self.load(d, cells: manager.cellCount) {
             let m = max(0, 100 - load)
             margin = m
-            let threshold = Prefs.marginAlarm
+            let threshold = Prefs.marginAlarm > 0 ? Prefs.marginAlarm + WinterMode.shared.extraMargin : 0
             if threshold > 0, m < threshold, abs(d.speed) > 5 {
                 level = max(level, min(1, (threshold - m) / threshold))
             }
@@ -54,9 +54,10 @@ final class SafetyAlarms: ObservableObject {
 
         // 2. Seuils fixes (vitesse, PWM) réglés dans l'appli
         let speedHit = manager.speedAlarm > 0 && abs(d.speed) >= manager.speedAlarm
-        let pwmHit = d.hasPWM && manager.pwmAlarm > 0 && d.pwm >= manager.pwmAlarm
+        let pwmAlarm = manager.pwmAlarm > 0 ? max(40, manager.pwmAlarm - WinterMode.shared.extraMargin) : 0
+        let pwmHit = d.hasPWM && pwmAlarm > 0 && d.pwm >= pwmAlarm
         if speedHit || pwmHit { level = max(level, 0.35) }
-        if pwmHit { level = max(level, min(1, 0.35 + (d.pwm - manager.pwmAlarm) / 30)) }
+        if pwmHit { level = max(level, min(1, 0.35 + (d.pwm - pwmAlarm) / 30)) }
 
         severity = level
         if level > 0 { beepIfDue(level: level, now: now) }

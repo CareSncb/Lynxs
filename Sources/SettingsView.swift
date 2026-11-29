@@ -72,6 +72,9 @@ struct SettingsView: View {
                             Button("Oublier", role: .destructive) { ble.forgetWheel(id) }
                         }
                     }
+                    NavigationLink { SettingsShareView() } label: {
+                        Label("Partager mes réglages (QR code)", systemImage: "qrcode")
+                    }
                     NavigationLink { AccessoriesView() } label: {
                         Label("Accessoires : radar, bouton guidon, volume, Siri", systemImage: "dot.radiowaves.right")
                     }

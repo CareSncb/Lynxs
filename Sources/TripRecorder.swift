@@ -311,6 +311,7 @@ final class TripRecorder: NSObject, ObservableObject, CLLocationManagerDelegate 
             lastGPS = loc
             lastLocation = loc
             ZoneManager.shared.check(loc)
+            PedestrianZones.shared.check(loc)
         }
     }
 

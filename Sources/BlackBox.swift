@@ -254,6 +254,7 @@ struct BlackBoxDetailView: View {
                                ? String(format: "%.1f V (%.2f V/cell.)", record.minVoltage, record.minVoltage / Double(record.cells))
                                : String(format: "%.1f V", record.minVoltage))
             }
+            IncidentAnalysisSection(record: record)
             Section {
                 Picker("Mesure", selection: $metric) {
                     ForEach(Metric.allCases) { Text($0.rawValue).tag($0) }

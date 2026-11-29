@@ -21,9 +21,10 @@ struct NewsSource: Codable, Identifiable, Hashable {
 }
 
 struct NewsItem: Codable, Identifiable, Hashable {
-    enum Tag: String, Codable, CaseIterable { case rumor, launch, firmware, deal, other
+    enum Tag: String, Codable, CaseIterable { case recall, rumor, launch, firmware, deal, other
         var label: String {
             switch self {
+            case .recall: return "Rappel sécurité"
             case .rumor: return "Rumeur"
             case .launch: return "Nouveau modèle"
             case .firmware: return "Firmware"
@@ -33,6 +34,7 @@ struct NewsItem: Codable, Identifiable, Hashable {
         }
         var color: Color {
             switch self {
+            case .recall: return .red
             case .rumor: return .purple
             case .launch: return Theme.ember
             case .firmware: return .blue
@@ -163,8 +165,11 @@ final class NewsStore: ObservableObject {
     // MARK: Classement
 
     static func classify(_ text: String) -> NewsItem.Tag {
-        let t = text.lowercased()
+        let t = " " + text.lowercased() + " "
         func has(_ words: [String]) -> Bool { words.contains { t.contains($0) } }
+        if has(["recall", "rappel de", "rappel produit", "safety notice", "safety warning", "safety issue", "cut-out", "cutout",
+                "caught fire", "battery fire", " fire ", "incendie", "prend feu", "défaut", "defect", "do not update",
+                "ne pas mettre à jour", "dangerous", "dangereux", "faulty", "défectueu"]) { return .recall }
         if has(["leak", "rumor", "rumour", "teaser", "tease", "prototype", "spotted", "upcoming", "coming soon", "sneak peek",
                 "rumeur", "fuite", "bientôt", "prochain", "render", "insider"]) { return .rumor }
         if has(["firmware", "update", "mise à jour", "fw "]) { return .firmware }
@@ -330,10 +335,16 @@ final class NewsStore: ObservableObject {
         guard !pending.isEmpty else { return }
         for i in items.indices where !items[i].notified { items[i].notified = true }
         save()
+        // Rappels de sécurité sur mes marques : toujours prévenus, en premier (même alertes coupées)
+        let recalls = pending.filter { $0.tag == .recall && Self.concernsMyWheels($0) }
+        for it in recalls.prefix(3) {
+            SafetyMonitor.shared.notify(title: "⚠️ Rappel sécurité\(it.brand.map { " · \($0)" } ?? "")",
+                                        body: (it.titleFR ?? it.title) + " — concerne peut-être ta roue : ouvre l'onglet News.")
+        }
         guard notify else { return }
-        let important = pending.filter { notifyAll || $0.tag == .rumor || $0.tag == .launch }
+        let important = pending.filter { !recalls.contains($0) && (notifyAll || $0.tag == .rumor || $0.tag == .launch || $0.tag == .recall) }
         for it in important.prefix(3) {
-            let head = "\(it.tag == .rumor ? "🤫" : "🆕") \(it.tag.label)\(it.brand.map { " · \($0)" } ?? "")"
+            let head = "\(it.tag == .rumor ? "🤫" : (it.tag == .recall ? "⚠️" : "🆕")) \(it.tag.label)\(it.brand.map { " · \($0)" } ?? "")"
             let body = it.titleFR ?? (it.brand.map { "Nouvelle info sur \($0) : ouvre l'onglet News pour la lire." }
                                      ?? "Nouvelle info gyroroue : ouvre l'onglet News pour la lire.")
             SafetyMonitor.shared.notify(title: head, body: body)
@@ -341,6 +352,28 @@ final class NewsStore: ObservableObject {
         if important.count > 3 {
             SafetyMonitor.shared.notify(title: "News gyroroues", body: "\(important.count - 3) autres nouveautés à lire dans l'appli")
         }
+    }
+
+    /// Marques de mes roues (d'après mes trajets et la roue connectée).
+    static func myBrands() -> Set<String> {
+        var families = Set(TripStore.shared.trips.prefix(200).map(\.brand.lowercased()))
+        families.insert(BLEManager.shared.activeBrand.rawValue)
+        var names: Set<String> = []
+        for f in families {
+            switch f {
+            case "leaperkim": names.formUnion(["Leaperkim", "Veteran", "Nosfet"])
+            case "begode": names.formUnion(["Begode", "Gotway", "Extreme Bull"])
+            case "kingsong": names.insert("KingSong")
+            case "inmotion": names.insert("InMotion")
+            default: break
+            }
+        }
+        return names
+    }
+
+    static func concernsMyWheels(_ it: NewsItem) -> Bool {
+        guard let b = it.brand else { return false }
+        return myBrands().contains { $0.lowercased() == b.lowercased() }
     }
 
     static func looksFrench(_ s: String) -> Bool {
@@ -404,7 +437,7 @@ struct NewsView: View {
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack {
                             chip("Tout", selected: filter == nil && brand == nil) { filter = nil; brand = nil }
-                            ForEach([NewsItem.Tag.rumor, .launch, .firmware, .deal], id: \.self) { t in
+                            ForEach([NewsItem.Tag.recall, .rumor, .launch, .firmware, .deal], id: \.self) { t in
                                 chip(t.label, selected: filter == t, color: t.color) { filter = filter == t ? nil : t }
                             }
                             ForEach(brands, id: \.self) { b in
